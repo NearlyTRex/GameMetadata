@@ -1,0 +1,18 @@
+{
+    "disc": {
+        "appid": "87eb16c9-cd8b-4347-8ebe-2f82d7ced8aa",
+        "appname": "zeus_master_of_olympus",
+        "buildid": "1.0",
+        "keys": [],
+        "name": "Zeus - Master of Olympus",
+        "paths": [
+            "GAME_INSTALL_DIR/*.inf",
+            "GAME_INSTALL_DIR/Save",
+            "GAME_INSTALL_DIR/Zeus.ini"
+        ]
+    },
+    "files": [
+        "Zeus - Master of Olympus (USA).chd"
+    ],
+    "transform_file": "Zeus - Master of Olympus (USA).chd"
+}

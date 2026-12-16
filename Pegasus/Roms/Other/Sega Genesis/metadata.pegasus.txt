@@ -24,6 +24,13 @@ x-co-op: Yes
 x-playable: Yes
 
 
+game: Adventures of Batman & Robin, The (USA) (Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/Adventures of Batman & Robin, The (USA) (Demo) (Sega Channel)/Adventures of Batman & Robin, The (USA) (Demo) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: After Burner II (USA, Europe)
 file: Roms/Other/Sega Genesis/After Burner II (USA, Europe)/After Burner II (USA, Europe).json
 developer: Sega
@@ -44,6 +51,13 @@ release: 1987-10-01
 players: 1
 assets.boxfront: BoxFront/After Burner II (USA, Europe).jpg
 assets.video: Video/After Burner II (USA, Europe).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Al Unser Jr.'s Road to the Top (USA) (Proto)
+file: Roms/Other/Sega Genesis/Al Unser Jr.'s Road to the Top (USA) (Proto)/Al Unser Jr.'s Road to the Top (USA) (Proto).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -313,6 +327,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Battle Frenzy (USA) (En,Fr,De,Es) (Sega Channel)
+file: Roms/Other/Sega Genesis/Battle Frenzy (USA) (En,Fr,De,Es) (Sega Channel)/Battle Frenzy (USA) (En,Fr,De,Es) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Beavis and Butt-Head (USA)
 file: Roms/Other/Sega Genesis/Beavis and Butt-Head (USA)/Beavis and Butt-Head (USA).json
 developer: Radical Entertainment
@@ -376,6 +397,13 @@ players: 2
 assets.boxfront: BoxFront/Bio Hazard Battle (USA, Europe).jpg
 assets.video: Video/Bio Hazard Battle (USA, Europe).mp4
 x-co-op: Yes
+x-playable: Yes
+
+
+game: Body Count (USA) (Sega Channel)
+file: Roms/Other/Sega Genesis/Body Count (USA) (Sega Channel)/Body Count (USA) (Sega Channel).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 
@@ -488,6 +516,13 @@ description:
 release: 1996-01-01
 players: 1
 assets.boxfront: BoxFront/Brave Battle Saga - Legend of the Magic Warrior (Taiwan) (Unl).jpg
+x-co-op: No
+x-playable: Yes
+
+
+game: BreakThru! (USA) (Proto)
+file: Roms/Other/Sega Genesis/BreakThru! (USA) (Proto)/BreakThru! (USA) (Proto).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -719,6 +754,20 @@ release: 1995-08-02
 players: 1
 assets.boxfront: BoxFront/Comix Zone (USA).jpg
 assets.video: Video/Comix Zone (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Comix Zone (USA) (Demo 1) (Sega Channel)
+file: Roms/Other/Sega Genesis/Comix Zone (USA) (Demo 1) (Sega Channel)/Comix Zone (USA) (Demo 1) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Comix Zone (USA) (Demo 2) (Sega Channel)
+file: Roms/Other/Sega Genesis/Comix Zone (USA) (Demo 2) (Sega Channel)/Comix Zone (USA) (Demo 2) (Sega Channel).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -977,6 +1026,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Dan Marino's Power Play Football (USA) (Proto)
+file: Roms/Other/Sega Genesis/Dan Marino's Power Play Football (USA) (Proto)/Dan Marino's Power Play Football (USA) (Proto).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Desert Strike - Return to the Gulf (USA, Europe)
 file: Roms/Other/Sega Genesis/Desert Strike - Return to the Gulf (USA, Europe)/Desert Strike - Return to the Gulf (USA, Europe).json
 developer: Electronic Arts
@@ -1118,6 +1174,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Earthworm Jim (USA) (Demo) (Test Drive) (Sega Channel)
+file: Roms/Other/Sega Genesis/Earthworm Jim (USA) (Demo) (Test Drive) (Sega Channel)/Earthworm Jim (USA) (Demo) (Test Drive) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Earthworm Jim 2 (USA)
 file: Roms/Other/Sega Genesis/Earthworm Jim 2 (USA)/Earthworm Jim 2 (USA).json
 developer: Shiny Entertainment
@@ -1135,6 +1198,20 @@ release: 1995-11-01
 players: 1
 assets.boxfront: BoxFront/Earthworm Jim 2 (USA).jpg
 assets.video: Video/Earthworm Jim 2 (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Earthworm Jim VideoHints 1 (USA) (Auto Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/Earthworm Jim VideoHints 1 (USA) (Auto Demo) (Sega Channel)/Earthworm Jim VideoHints 1 (USA) (Auto Demo) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Earthworm Jim VideoHints 2 (USA) (Auto Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/Earthworm Jim VideoHints 2 (USA) (Auto Demo) (Sega Channel)/Earthworm Jim VideoHints 2 (USA) (Auto Demo) (Sega Channel).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -1330,6 +1407,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Flintstones, The (USA) (En-US,En-GB,Fr,De,Es,It) (Ocean) (Sega Channel)
+file: Roms/Other/Sega Genesis/Flintstones, The (USA) (En-US,En-GB,Fr,De,Es,It) (Ocean) (Sega Channel)/Flintstones, The (USA) (En-US,En-GB,Fr,De,Es,It) (Ocean) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Gain Ground (USA)
 file: Roms/Other/Sega Genesis/Gain Ground (USA)/Gain Ground (USA).json
 developer: Sanritsu Denki
@@ -1387,6 +1471,13 @@ release: 1991-09-13
 players: 1
 assets.boxfront: BoxFront/Galaxy Force II (World) (Rev B).jpg
 assets.video: Video/Galaxy Force II (World) (Rev B).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Garfield - The Lost Levels (USA) (Sega Channel)
+file: Roms/Other/Sega Genesis/Garfield - The Lost Levels (USA) (Sega Channel)/Garfield - The Lost Levels (USA) (Sega Channel).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -1504,6 +1595,13 @@ release: 1990-04-20
 players: 1
 assets.boxfront: BoxFront/Granada (Japan, USA) (En).jpg
 assets.video: Video/Granada (Japan, USA) (En).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Great Earthworm Jim Race (USA) (Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/Great Earthworm Jim Race (USA) (Demo) (Sega Channel)/Great Earthworm Jim Race (USA) (Demo) (Sega Channel).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -1629,6 +1727,13 @@ players: 2
 assets.boxfront: BoxFront/Herzog Zwei (USA, Europe).jpg
 assets.video: Video/Herzog Zwei (USA, Europe).mp4
 x-co-op: Yes
+x-playable: Yes
+
+
+game: Iron Hammer (USA) (Sega Channel)
+file: Roms/Other/Sega Genesis/Iron Hammer (USA) (Sega Channel)/Iron Hammer (USA) (Sega Channel).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 
@@ -1796,6 +1901,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Light Crusader (USA) (Beta 1)
+file: Roms/Other/Sega Genesis/Light Crusader (USA) (Beta 1)/Light Crusader (USA) (Beta 1).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Lightening Force - Quest for the Darkstar (USA)
 file: Roms/Other/Sega Genesis/Lightening Force - Quest for the Darkstar (USA)/Lightening Force - Quest for the Darkstar (USA).json
 developer: TechnoSoft
@@ -1815,6 +1927,34 @@ release: 1992-07-24
 players: 1
 assets.boxfront: BoxFront/Lightening Force - Quest for the Darkstar (USA).jpg
 assets.video: Video/Lightening Force - Quest for the Darkstar (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Lost World, The - Jurassic Park (USA) (Demo) (Part One) (Sega Channel)
+file: Roms/Other/Sega Genesis/Lost World, The - Jurassic Park (USA) (Demo) (Part One) (Sega Channel)/Lost World, The - Jurassic Park (USA) (Demo) (Part One) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Lost World, The - Jurassic Park (USA) (Demo) (Part Two) (Sega Channel)
+file: Roms/Other/Sega Genesis/Lost World, The - Jurassic Park (USA) (Demo) (Part Two) (Sega Channel)/Lost World, The - Jurassic Park (USA) (Demo) (Part Two) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Lost World, The - Jurassic Park (USA) (Demo) (Test Drive) (Sega Channel)
+file: Roms/Other/Sega Genesis/Lost World, The - Jurassic Park (USA) (Demo) (Test Drive) (Sega Channel)/Lost World, The - Jurassic Park (USA) (Demo) (Test Drive) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Magic School Bus, The - Space Exploration Game (USA) (Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/Magic School Bus, The - Space Exploration Game (USA) (Demo) (Sega Channel)/Magic School Bus, The - Space Exploration Game (USA) (Demo) (Sega Channel).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -1943,6 +2083,20 @@ x-co-op: Yes
 x-playable: Yes
 
 
+game: Mortal Kombat 3 (USA) (Demo) (Part A) (Sega Channel)
+file: Roms/Other/Sega Genesis/Mortal Kombat 3 (USA) (Demo) (Part A) (Sega Channel)/Mortal Kombat 3 (USA) (Demo) (Part A) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Mortal Kombat 3 (USA) (Demo) (Part B) (Sega Channel)
+file: Roms/Other/Sega Genesis/Mortal Kombat 3 (USA) (Demo) (Part B) (Sega Channel)/Mortal Kombat 3 (USA) (Demo) (Part B) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Mortal Kombat II (World)
 file: Roms/Other/Sega Genesis/Mortal Kombat II (World)/Mortal Kombat II (World).json
 developer: Probe Entertainment
@@ -2008,6 +2162,27 @@ players: 2
 assets.boxfront: BoxFront/Mutant League Football (USA, Europe).jpg
 assets.video: Video/Mutant League Football (USA, Europe).mp4
 x-co-op: Yes
+x-playable: Yes
+
+
+game: NCAA Final Four Special Edition (USA) (Demo 1) (Sega Channel)
+file: Roms/Other/Sega Genesis/NCAA Final Four Special Edition (USA) (Demo 1) (Sega Channel)/NCAA Final Four Special Edition (USA) (Demo 1) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: NCAA Final Four Special Edition (USA) (Demo 2) (Sega Channel)
+file: Roms/Other/Sega Genesis/NCAA Final Four Special Edition (USA) (Demo 2) (Sega Channel)/NCAA Final Four Special Edition (USA) (Demo 2) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Nick Faldo's Championship Golf (Europe) (Proto)
+file: Roms/Other/Sega Genesis/Nick Faldo's Championship Golf (Europe) (Proto)/Nick Faldo's Championship Golf (Europe) (Proto).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 
@@ -2466,6 +2641,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Popeye in High Seas High-Jinks (USA) (Proto)
+file: Roms/Other/Sega Genesis/Popeye in High Seas High-Jinks (USA) (Proto)/Popeye in High Seas High-Jinks (USA) (Proto).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Populous (Japan)
 file: Roms/Other/Sega Genesis/Populous (Japan)/Populous (Japan).json
 developer: Bullfrog Productions
@@ -2495,6 +2677,20 @@ release: 1989-08-08
 players: 1
 assets.boxfront: BoxFront/Populous (USA) (Unl).jpg
 assets.video: Video/Populous (USA) (Unl).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Power Drive (USA) (En,Fr,De,Es,Pt) (Sega Channel)
+file: Roms/Other/Sega Genesis/Power Drive (USA) (En,Fr,De,Es,Pt) (Sega Channel)/Power Drive (USA) (En,Fr,De,Es,Pt) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Primal Rage (USA) (Demo 2) (Sega Channel) (Rental)
+file: Roms/Other/Sega Genesis/Primal Rage (USA) (Demo 2) (Sega Channel) (Rental)/Primal Rage (USA) (Demo 2) (Sega Channel) (Rental).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -2546,6 +2742,20 @@ release: 1994-09-14
 players: 2
 assets.boxfront: BoxFront/Probotector (World) (Contra Anniversary Collection).jpg
 x-co-op: Yes
+x-playable: Yes
+
+
+game: Pulseman (Japan) (Beta)
+file: Roms/Other/Sega Genesis/Pulseman (Japan) (Beta)/Pulseman (Japan) (Beta).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: QuackShot Starring Donald Duck (USA) (En,Ja) (Sega Channel)
+file: Roms/Other/Sega Genesis/QuackShot Starring Donald Duck (USA) (En,Ja) (Sega Channel)/QuackShot Starring Donald Duck (USA) (En,Ja) (Sega Channel).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 
@@ -2674,6 +2884,13 @@ description:
 release: 1989-12-02
 players: 1
 assets.boxfront: BoxFront/Revenge of Shinobi, The (World) (Rev B) (Virtual Console).jpg
+x-co-op: No
+x-playable: Yes
+
+
+game: Richard Scarry's Busytown (USA) (Sega Channel)
+file: Roms/Other/Sega Genesis/Richard Scarry's Busytown (USA) (Sega Channel)/Richard Scarry's Busytown (USA) (Sega Channel).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -2897,6 +3114,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: SegaSonic Bros. (World) (Proto) (Aftermarket) (Unl)
+file: Roms/Other/Sega Genesis/SegaSonic Bros. (World) (Proto) (Aftermarket) (Unl)/SegaSonic Bros. (World) (Proto) (Aftermarket) (Unl).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Shadow Dancer - The Secret of Shinobi (USA, Europe) (PC Rerelease)
 file: Roms/Other/Sega Genesis/Shadow Dancer - The Secret of Shinobi (USA, Europe) (PC Rerelease)/Shadow Dancer - The Secret of Shinobi (USA, Europe) (PC Rerelease).json
 developer: Sega
@@ -2981,6 +3205,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Shadows of the Wind (Europe) (Proto)
+file: Roms/Other/Sega Genesis/Shadows of the Wind (Europe) (Proto)/Shadows of the Wind (Europe) (Proto).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Shining Force (USA)
 file: Roms/Other/Sega Genesis/Shining Force (USA)/Shining Force (USA).json
 developer: Climax Entertainment
@@ -3032,6 +3263,13 @@ release: 1993-10-01
 players: 1
 assets.boxfront: BoxFront/Shining Force II (USA).jpg
 assets.video: Video/Shining Force II (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Shining Force II (USA) (Sega Channel)
+file: Roms/Other/Sega Genesis/Shining Force II (USA) (Sega Channel)/Shining Force II (USA) (Sega Channel).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -3236,6 +3474,20 @@ release: 2011-09-28
 players: 3
 assets.boxfront: BoxFront/Sonic 2 Heroes (World) (Unl).jpg
 x-co-op: Yes
+x-playable: Yes
+
+
+game: Sonic 3D Blast (USA) (Demo) (Part One) (Sega Channel)
+file: Roms/Other/Sega Genesis/Sonic 3D Blast (USA) (Demo) (Part One) (Sega Channel)/Sonic 3D Blast (USA) (Demo) (Part One) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Sonic 3D Blast (USA) (Demo) (Part Two) (Sega Channel)
+file: Roms/Other/Sega Genesis/Sonic 3D Blast (USA) (Demo) (Part Two) (Sega Channel)/Sonic 3D Blast (USA) (Demo) (Part Two) (Sega Channel).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 
@@ -3452,6 +3704,13 @@ players: 2
 assets.boxfront: BoxFront/Sonic The Hedgehog 3 (USA).jpg
 assets.video: Video/Sonic The Hedgehog 3 (USA).mp4
 x-co-op: Yes
+x-playable: Yes
+
+
+game: Sonic the Hedgehog Megamix (World) (Unl)
+file: Roms/Other/Sega Genesis/Sonic the Hedgehog Megamix (World) (Unl)/Sonic the Hedgehog Megamix (World) (Unl).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 
@@ -3985,6 +4244,20 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Super Hang-On (USA) (En,Ja) (Sega Smash Pack 2)
+file: Roms/Other/Sega Genesis/Super Hang-On (USA) (En,Ja) (Sega Smash Pack 2)/Super Hang-On (USA) (En,Ja) (Sega Smash Pack 2).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Super Street Fighter II (USA) (Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/Super Street Fighter II (USA) (Demo) (Sega Channel)/Super Street Fighter II (USA) (Demo) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Super Street Fighter II - The New Challengers (Japan)
 file: Roms/Other/Sega Genesis/Super Street Fighter II - The New Challengers (Japan)/Super Street Fighter II - The New Challengers (Japan).json
 developer: Capcom
@@ -4331,6 +4604,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Triple Play 96 Special Edition (USA) (Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/Triple Play 96 Special Edition (USA) (Demo) (Sega Channel)/Triple Play 96 Special Edition (USA) (Demo) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Valis (USA)
 file: Roms/Other/Sega Genesis/Valis (USA)/Valis (USA).json
 developer: Riot
@@ -4452,6 +4732,20 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Virtua Fighter 2 (USA) (Demo) (Part A) (Sega Channel)
+file: Roms/Other/Sega Genesis/Virtua Fighter 2 (USA) (Demo) (Part A) (Sega Channel)/Virtua Fighter 2 (USA) (Demo) (Part A) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Virtua Fighter 2 (USA) (Demo) (Part B) (Sega Channel)
+file: Roms/Other/Sega Genesis/Virtua Fighter 2 (USA) (Demo) (Part B) (Sega Channel)/Virtua Fighter 2 (USA) (Demo) (Part B) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Virtua Fighter 2 (USA, Europe)
 file: Roms/Other/Sega Genesis/Virtua Fighter 2 (USA, Europe)/Virtua Fighter 2 (USA, Europe).json
 developer: Gaibrain
@@ -4513,6 +4807,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Wacky Worlds Creativity Studio (USA) (Sega Channel)
+file: Roms/Other/Sega Genesis/Wacky Worlds Creativity Studio (USA) (Sega Channel)/Wacky Worlds Creativity Studio (USA) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Warsong (USA)
 file: Roms/Other/Sega Genesis/Warsong (USA)/Warsong (USA).json
 developer: NCS
@@ -4532,6 +4833,20 @@ release: 1991-04-25
 players: 1
 assets.boxfront: BoxFront/Warsong (USA).jpg
 assets.video: Video/Warsong (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Waterworld (USA) (Sega Channel)
+file: Roms/Other/Sega Genesis/Waterworld (USA) (Sega Channel)/Waterworld (USA) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: WildSnake (USA) (Proto 1)
+file: Roms/Other/Sega Genesis/WildSnake (USA) (Proto 1)/WildSnake (USA) (Proto 1).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -4594,6 +4909,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: World Series Baseball '96 (USA) (Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/World Series Baseball '96 (USA) (Demo) (Sega Channel)/World Series Baseball '96 (USA) (Demo) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea)
 file: Roms/Other/Sega Genesis/World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea)/World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea).json
 developer: Sega
@@ -4615,6 +4937,13 @@ players: 2
 assets.boxfront: BoxFront/World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea).jpg
 assets.video: Video/World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea).mp4
 x-co-op: Yes
+x-playable: Yes
+
+
+game: Wrath of the Demon (USA) (Proto)
+file: Roms/Other/Sega Genesis/Wrath of the Demon (USA) (Proto)/Wrath of the Demon (USA) (Proto).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 
@@ -4665,6 +4994,20 @@ players: 2
 assets.boxfront: BoxFront/X-Men (USA).jpg
 assets.video: Video/X-Men (USA).mp4
 x-co-op: Yes
+x-playable: Yes
+
+
+game: X-Men 2 - Clone Wars (USA) (Demo) (Sega Channel)
+file: Roms/Other/Sega Genesis/X-Men 2 - Clone Wars (USA) (Demo) (Sega Channel)/X-Men 2 - Clone Wars (USA) (Demo) (Sega Channel).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: X-Men 2 - Clone Wars (USA) (Sega Channel)
+file: Roms/Other/Sega Genesis/X-Men 2 - Clone Wars (USA) (Sega Channel)/X-Men 2 - Clone Wars (USA) (Sega Channel).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 

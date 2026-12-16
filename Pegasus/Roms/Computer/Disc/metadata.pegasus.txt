@@ -21,6 +21,35 @@ x-co-op: No
 x-playable: Yes
 
 
+game: 3D Ultra Minigolf Adventures - Reloaded 2 (USA)
+file: Roms/Computer/Disc/#-0/3D Ultra Minigolf Adventures - Reloaded 2 (USA)/3D Ultra Minigolf Adventures - Reloaded 2 (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: 3D Ultra Minigolf Adventures - Reloaded 2(USA)
+file: Roms/Computer/Disc/#-0/3D Ultra Minigolf Adventures - Reloaded 2(USA)/3D Ultra Minigolf Adventures - Reloaded 2(USA).json
+players: 1
+assets.boxfront: BoxFront/3D Ultra Minigolf Adventures - Reloaded 2(USA).jpg
+assets.boxback: BoxBack/3D Ultra Minigolf Adventures - Reloaded 2(USA).jpg
+x-co-op: No
+x-playable: Yes
+
+
+game: 40 Best Windows 95 Games (USA)
+file: Roms/Computer/Disc/#-0/40 Best Windows 95 Games (USA)/40 Best Windows 95 Games (USA).json
+genre: Action;Adventure;Puzzle
+description:
+  No overview is currently available for this title, please feel free to add one.
+release: 1996-01-01
+players: 1
+assets.boxfront: BoxFront/40 Best Windows 95 Games (USA).jpg
+assets.boxback: BoxBack/40 Best Windows 95 Games (USA).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: AM2R - Another Metroid 2 Remake (USA)
 file: Roms/Computer/Disc/A/AM2R - Another Metroid 2 Remake (USA)/AM2R - Another Metroid 2 Remake (USA).json
 developer: Milton Guasti (DoctorM64)
@@ -93,6 +122,20 @@ players: 2
 assets.boxfront: BoxFront/Action 52 Owns (USA).jpg
 assets.video: Video/Action 52 Owns (USA).mp4
 x-co-op: Yes
+x-playable: Yes
+
+
+game: Addiction Pinball (USA)
+file: Roms/Computer/Disc/A/Addiction Pinball (USA)/Addiction Pinball (USA).json
+developer: Micropose
+genre: Platform
+description:
+  pinball
+release: 1970-01-01
+players: 1
+assets.boxfront: BoxFront/Addiction Pinball (USA).jpg
+assets.boxback: BoxBack/Addiction Pinball (USA).jpg
+x-co-op: No
 x-playable: Yes
 
 
@@ -270,6 +313,47 @@ release: 2000-03-28
 players: 1
 assets.boxfront: BoxFront/Aliens Versus Predator Gold (USA).jpg
 assets.video: Video/Aliens Versus Predator Gold (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Aliens vs. Predator 2 (USA) (MacPlay)
+file: Roms/Computer/Disc/A/Aliens vs. Predator 2 (USA) (MacPlay)/Aliens vs. Predator 2 (USA) (MacPlay).json
+developer: Rebellion
+publisher: Sega
+genre: Action;Shooter
+description:
+  In the all-new Aliens vs. Predator for PC players will have the chance to take
+  the role of the three infamous species; the Colonial Marine, the Predator and
+  the Alien. Each of the three species has its very own distinct story-driven
+  single-player campaign mode that interweaves with the campaigns of the other two
+  species. Aliens vs. Predator on PC will also feature unique 3-way online
+  multiplayer, allowing gamers to pit the three species against each other in the
+  ultimate battle for survival and for the right to be crowned the deadliest
+  species.
+  .
+  Aliens vs Predator for PC features:
+  .
+  * On planet BG-386 a colonist mining group discovers an ancient pyramid
+  containing a dark and horrible secret. Across the stars a race of warriors is
+  alerted to the discovery of their pyramid and a hunting party is dispatched to
+  ensure that it remains sealed at all costs, whilst deep inside the ruined
+  pyramid a malevolent intelligence awakes from centuries of dormancy.
+  .
+  * The Marine's story is an incredible fight against the odds, and the horrors
+  lurking in the dark. Beset on all sides yet armed to the teeth, the Colonial
+  Marine represents humanity's last stand with the firepower to fight back.
+  .
+  * As the Alien, players will discover what it's like to be the most murderous
+  and lethal creature in the universe, with the ability to traverse any surface
+  with awesome agility in order to get close enough to unleash its deadly teeth
+  and claws.
+  .
+  * A master of the hunt, the Predator grants the player a suite of exotic
+  weaponry and equipment with which to stalk its unknowing prey. Earn the greatest
+  honour by ambushing prey up-close and butchering them for a gory trophy kill.
+release: 2010-02-16
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -619,6 +703,15 @@ x-co-op: Yes
 x-playable: Yes
 
 
+game: Atomic Arcade (USA)
+file: Roms/Computer/Disc/A/Atomic Arcade (USA)/Atomic Arcade (USA).json
+players: 1
+assets.boxfront: BoxFront/Atomic Arcade (USA).jpg
+assets.boxback: BoxBack/Atomic Arcade (USA).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Atomic Bomberman (USA)
 file: Roms/Computer/Disc/A/Atomic Bomberman (USA)/Atomic Bomberman (USA).json
 developer: Interplay
@@ -671,6 +764,15 @@ release: 2015-05-14
 players: 1
 assets.boxfront: BoxFront/Axiom Verge (USA).jpg
 assets.video: Video/Axiom Verge (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Aztech Strategy Games (USA)
+file: Roms/Computer/Disc/A/Aztech Strategy Games (USA)/Aztech Strategy Games (USA).json
+players: 1
+assets.boxfront: BoxFront/Aztech Strategy Games (USA).jpg
+assets.boxback: BoxBack/Aztech Strategy Games (USA).jpg
 x-co-op: No
 x-playable: Yes
 
@@ -1325,6 +1427,15 @@ x-co-op: No
 x-playable: Yes
 
 
+game: City of Heroes and City of Villians - Good Versus Evil Edition (USA)
+file: Roms/Computer/Disc/C/City of Heroes and City of Villians - Good Versus Evil Edition (USA)/City of Heroes and City of Villians - Good Versus Evil Edition (USA).json
+players: 1
+assets.boxfront: BoxFront/City of Heroes and City of Villians - Good Versus Evil Edition (USA).jpg
+assets.boxback: BoxBack/City of Heroes and City of Villians - Good Versus Evil Edition (USA).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Codename Nina - Global Terrorism Strike Force (USA)
 file: Roms/Computer/Disc/C/Codename Nina - Global Terrorism Strike Force (USA)/Codename Nina - Global Terrorism Strike Force (USA).json
 developer: City Interactive
@@ -1690,6 +1801,15 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Duke Nukem 3D Complete Version (USA)
+file: Roms/Computer/Disc/D/Duke Nukem 3D Complete Version (USA)/Duke Nukem 3D Complete Version (USA).json
+players: 1
+assets.boxfront: BoxFront/Duke Nukem 3D Complete Version (USA).jpg
+assets.boxback: BoxBack/Duke Nukem 3D Complete Version (USA).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Dungeon Keeper 2 (USA)
 file: Roms/Computer/Disc/D/Dungeon Keeper 2 (USA)/Dungeon Keeper 2 (USA).json
 developer: Bullfrog Productions
@@ -1877,6 +1997,13 @@ players: 1
 assets.boxfront: BoxFront/Enemy Zero (USA).jpg
 assets.boxback: BoxBack/Enemy Zero (USA).jpg
 assets.video: Video/Enemy Zero (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Energizer Spider-Man 2 PC Game Demo (USA)
+file: Roms/Computer/Disc/E/Energizer Spider-Man 2 PC Game Demo (USA)/Energizer Spider-Man 2 PC Game Demo (USA).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -2476,6 +2603,15 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Galaxy Of Win Games 95 & 98 (USA)
+file: Roms/Computer/Disc/G/Galaxy Of Win Games 95 & 98 (USA)/Galaxy Of Win Games 95 & 98 (USA).json
+players: 1
+assets.boxfront: BoxFront/Galaxy Of Win Games 95 & 98 (USA).jpg
+assets.boxback: BoxBack/Galaxy Of Win Games 95 & 98 (USA).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: GameShark PC Code Browser CD-ROM for Game Boy (USA)
 file: Roms/Computer/Disc/G/GameShark PC Code Browser CD-ROM for Game Boy (USA)/GameShark PC Code Browser CD-ROM for Game Boy (USA).json
 developer: InterAct
@@ -2565,6 +2701,13 @@ release: 2004-05-10
 players: 1
 assets.boxfront: BoxFront/Gish (USA).jpg
 assets.video: Video/Gish (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Gladiators of Rome, The (USA)
+file: Roms/Computer/Disc/G/Gladiators of Rome, The (USA)/Gladiators of Rome, The (USA).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -3129,6 +3272,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Journey to Wild Divine (USA)
+file: Roms/Computer/Disc/J/Journey to Wild Divine (USA)/Journey to Wild Divine (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Justice League Task Force 2 (USA)
 file: Roms/Computer/Disc/J/Justice League Task Force 2 (USA)/Justice League Task Force 2 (USA).json
 developer: ZVitor
@@ -3239,6 +3389,23 @@ x-co-op: No
 x-playable: Yes
 
 
+game: LEGO Racers (USA)
+file: Roms/Computer/Disc/L/LEGO Racers (USA)/LEGO Racers (USA).json
+developer: High Voltage Software, Inc.
+publisher: Lego Media
+genre: Racing
+description:
+  Customize your own unique LEGO Car and LEGO Driver, then challenge up to five
+  other drivers in landscapes based on four LEGO System themes. A unique power-up
+  system provides players with numerous ways to gain the upper hand. Discover
+  hidden shortcuts and secret pathways that will help you defeat your Champion
+  challengers and become the best in the ultimate racing test!
+release: 1999-07-31
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Land of the Dead - Road to Fiddler's Green (USA)
 file: Roms/Computer/Disc/L/Land of the Dead - Road to Fiddler's Green (USA)/Land of the Dead - Road to Fiddler's Green (USA).json
 developer: Brainbox Games
@@ -3340,6 +3507,15 @@ release: 2020-11-27
 players: 1
 assets.boxfront: BoxFront/Legend of Zelda, The - The Wand of Gamelon - Remastered (USA).jpg
 assets.video: Video/Legend of Zelda, The - The Wand of Gamelon - Remastered (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Legend of the Rings (USA)
+file: Roms/Computer/Disc/L/Legend of the Rings (USA)/Legend of the Rings (USA).json
+players: 1
+assets.boxfront: BoxFront/Legend of the Rings (USA).jpg
+assets.boxback: BoxBack/Legend of the Rings (USA).jpg
 x-co-op: No
 x-playable: Yes
 
@@ -4125,6 +4301,18 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Nancy Drew - Message in a Haunted Mansion (USA)
+file: Roms/Computer/Disc/N/Nancy Drew - Message in a Haunted Mansion (USA)/Nancy Drew - Message in a Haunted Mansion (USA).json
+developer: Her Interactive
+genre: Adventure
+description:
+  No overview is currently available for this title, please feel free to add one.
+release: 2000-11-01
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Necronomicon (USA)
 file: Roms/Computer/Disc/N/Necronomicon (USA)/Necronomicon (USA).json
 developer: Wanadoo FTG
@@ -4193,6 +4381,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Nehan - Complete Duology (USA)
+file: Roms/Computer/Disc/N/Nehan - Complete Duology (USA)/Nehan - Complete Duology (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Next Penelope, The (USA)
 file: Roms/Computer/Disc/N/Next Penelope, The (USA)/Next Penelope, The (USA).json
 developer: Aurelien Regard
@@ -4222,6 +4417,13 @@ assets.boxfront: BoxFront/Next Penelope, The (USA).jpg
 assets.boxback: BoxBack/Next Penelope, The (USA).jpg
 assets.video: Video/Next Penelope, The (USA).mp4
 x-co-op: Yes
+x-playable: Yes
+
+
+game: Nightshift Code, The (USA)
+file: Roms/Computer/Disc/N/Nightshift Code, The (USA)/Nightshift Code, The (USA).json
+players: 1
+x-co-op: No
 x-playable: Yes
 
 
@@ -4680,6 +4882,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Project Ultibyte (USA)
+file: Roms/Computer/Disc/P/Project Ultibyte (USA)/Project Ultibyte (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Punch Club (USA)
 file: Roms/Computer/Disc/P/Punch Club (USA)/Punch Club (USA).json
 developer: Lazy Bear Games
@@ -4791,6 +5000,20 @@ players: 1
 assets.boxfront: BoxFront/Quest For Infamy (USA).jpg
 assets.boxback: BoxBack/Quest For Infamy (USA).jpg
 assets.video: Video/Quest For Infamy (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Re-Kinder (USA)
+file: Roms/Computer/Disc/R/Re-Kinder (USA)/Re-Kinder (USA).json
+developer: Parun
+genre: Horror
+description:
+  Re:Kinder is a freeware horror game by Parun (Horafuki Yokochou) made in RPG
+  Maker VX. It's a remake of Kinder, originally released in 2003 with RPG Maker
+  2003.
+release: 2010-07-17
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -5552,6 +5775,15 @@ players: 1
 assets.boxfront: BoxFront/SimCity Box, The (USA).jpg
 assets.boxback: BoxBack/SimCity Box, The (USA).jpg
 assets.video: Video/SimCity Box, The (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: SimCity Enhanced CD-ROM (USA) (Rerelease)
+file: Roms/Computer/Disc/S/SimCity Enhanced CD-ROM (USA) (Rerelease)/SimCity Enhanced CD-ROM (USA) (Rerelease).json
+players: 1
+assets.boxfront: BoxFront/SimCity Enhanced CD-ROM (USA) (Rerelease).jpg
+assets.boxback: BoxBack/SimCity Enhanced CD-ROM (USA) (Rerelease).jpg
 x-co-op: No
 x-playable: Yes
 
@@ -7080,6 +7312,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Vile - Exhumed (USA)
+file: Roms/Computer/Disc/V/Vile - Exhumed (USA)/Vile - Exhumed (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: War for the Overworld - Underlord Edition (USA)
 file: Roms/Computer/Disc/W/War for the Overworld - Underlord Edition (USA)/War for the Overworld - Underlord Edition (USA).json
 developer: Subterranean Games
@@ -7320,6 +7559,25 @@ release: 2014-07-04
 players: 1
 assets.boxfront: BoxFront/Z - The Game (USA).jpg
 assets.video: Video/Z - The Game (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Zeus - Master of Olympus (USA)
+file: Roms/Computer/Disc/Z/Zeus - Master of Olympus (USA)/Zeus - Master of Olympus (USA).json
+developer: Impressions
+publisher: Sierra
+genre: Strategy
+description:
+  Zeus: Master of Olympus is the fifth full title of the City Building Series
+  developed by Impressions  Games and published by Sierra Entertainment.
+  .
+  Like previous titles, Zeus focuses on the building and development of a city in
+  ancient times, this time in Ancient Greece. It features some changes to the
+  Caesar III engine, most notably the new housing blocks, now dividing "common"
+  and "elite" housing from the start, and more detailed walkers.Try New Games
+release: 2000-09-29
+players: 1
 x-co-op: No
 x-playable: Yes
 

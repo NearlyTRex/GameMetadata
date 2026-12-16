@@ -4780,6 +4780,36 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Legend of Zelda, The - Echoes of Wisdom (World)
+file: Roms/Nintendo/Nintendo Switch/Legend of Zelda, The - Echoes of Wisdom (World)/Legend of Zelda, The - Echoes of Wisdom (World).json
+developer: Grezzo
+publisher: Nintendo
+genre: Action;Adventure
+description:
+  Save the kingdom of Hyrule - this time with the wisdom of Princess Zelda - in
+  The Legend of Zelda: Echoes of Wisdom for  Nintendo Switch.
+  .
+  The people of Hyrule are being stolen away by strange rifts that have appeared,
+  and with a certain swordsman among those missing, it's up to Princess Zelda to
+  save her kingdom.
+  .
+  Team up with the mysterious fairy, Tri, and use the power of the Tri Rod to
+  learn how to create echoes, imitations of things found in the environment. You
+  can then recreate those echoes whenever you like to solve puzzles and defeat
+  enemies.
+  .
+  Create echoes like water blocks to reach new heights, make bridges out of old
+  beds, throw rocks at foes, or find your own creative combination of echoes to do
+  things your way. You can even create echoes of monsters to fight at your side in
+  combat!Read Game Reviews
+release: 2024-09-26
+players: 1
+assets.boxfront: BoxFront/Legend of Zelda, The - Echoes of Wisdom (World).jpg
+assets.boxback: BoxBack/Legend of Zelda, The - Echoes of Wisdom (World).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Legend of Zelda, The - Link's Awakening (World)
 file: Roms/Nintendo/Nintendo Switch/Legend of Zelda, The - Link's Awakening (World)/Legend of Zelda, The - Link's Awakening (World).json
 developer: Grezzo
@@ -5037,6 +5067,15 @@ release: 2018-11-01
 players: 1
 assets.boxfront: BoxFront/Machinarium (Europe).jpg
 assets.boxback: BoxBack/Machinarium (Europe).jpg
+x-co-op: No
+x-playable: Yes
+
+
+game: Marvel vs. Capcom Fighting Collection - Arcade Classics (USA)
+file: Roms/Nintendo/Nintendo Switch/Marvel vs. Capcom Fighting Collection - Arcade Classics (USA)/Marvel vs. Capcom Fighting Collection - Arcade Classics (USA).json
+players: 1
+assets.boxfront: BoxFront/Marvel vs. Capcom Fighting Collection - Arcade Classics (USA).jpg
+assets.boxback: BoxBack/Marvel vs. Capcom Fighting Collection - Arcade Classics (USA).jpg
 x-co-op: No
 x-playable: Yes
 
@@ -7729,6 +7768,13 @@ x-co-op: Yes
 x-playable: Yes
 
 
+game: Suikoden I and II HD Remaster (USA)
+file: Roms/Nintendo/Nintendo Switch/Suikoden I and II HD Remaster (USA)/Suikoden I and II HD Remaster (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Super Bomberman R (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ru)
 file: Roms/Nintendo/Nintendo Switch/Super Bomberman R (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ru)/Super Bomberman R (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ru).json
 developer: Konami
@@ -9060,6 +9106,13 @@ release: 2020-06-26
 players: 1
 assets.boxfront: BoxFront/Yes, Your Grace (Europe).jpg
 assets.boxback: BoxBack/Yes, Your Grace (Europe).jpg
+x-co-op: No
+x-playable: Yes
+
+
+game: Ys Memoire - The Oath in Felghana (USA)
+file: Roms/Nintendo/Nintendo Switch/Ys Memoire - The Oath in Felghana (USA)/Ys Memoire - The Oath in Felghana (USA).json
+players: 1
 x-co-op: No
 x-playable: Yes
 

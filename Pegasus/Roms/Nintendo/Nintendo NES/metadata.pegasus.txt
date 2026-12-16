@@ -2696,6 +2696,30 @@ x-co-op: No
 x-playable: Yes
 
 
+game: SimCity (USA) (Proto)
+file: Roms/Nintendo/Nintendo NES/SimCity (USA) (Proto)/SimCity (USA) (Proto).json
+developer: Maxis
+genre: Construction and Management Simulation
+description:
+  A sophisticated city simulator where the future depends on your decisions!
+  .
+  Tired off traffic  jams, crime, and soaring taxes? Enter into SimCity and, as
+  mayor, take control!
+  .
+  NOTE: This  game was never officially released and has been rescued thanks to
+  the work of the Video  Game History Foundation
+  .
+  https://gamehistory.org/simcity/
+  .
+  Try New Games
+release: 1990-12-20
+players: 1
+assets.boxfront: BoxFront/SimCity (USA) (Proto).jpg
+assets.boxback: BoxBack/SimCity (USA) (Proto).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Sky Kid (World) (Namcot Collection, Namco Museum Archives Vol 1)
 file: Roms/Nintendo/Nintendo NES/Sky Kid (World) (Namcot Collection, Namco Museum Archives Vol 1)/Sky Kid (World) (Namcot Collection, Namco Museum Archives Vol 1).json
 developer: Namco

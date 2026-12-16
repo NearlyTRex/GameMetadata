@@ -168,6 +168,34 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Castlevania - Resurrection (World) (E3 Pre-Demo)
+file: Roms/Other/Sega Dreamcast/Castlevania - Resurrection (World) (E3 Pre-Demo)/Castlevania - Resurrection (World) (E3 Pre-Demo).json
+developer: Konami
+publisher: Konami
+genre: Action
+description:
+  Castlevania: Resurrection, canceled in March 2000, was intended to be the
+  seventeenth title of the Castlevania series for the short lived Sega Dreamcast
+  console. This would also be the third Castlevania  game, at the time, to enter
+  the 3D realm.
+  .
+  The game was to focus on Sonia Belmont and a new character, Victor Belmont, an
+  1800s vampire hunter who had abandoned his lineage. The story is set in 1666,
+  directly before Simon Belmont's adventure in the original Castlevania.
+  .
+  Greg Orduyan, the art director for the game, is so far the only staff member on
+  the project to speak of how it would have worked out. Its cancelation is
+  credited to many things, including disagreements between the Japanese and
+  American Konami teams, and the death of the Dreamcast to the announcement of the
+  Sony PlayStation 2.Try New Games
+release: 1999-11-05
+players: 1
+assets.boxfront: BoxFront/Castlevania - Resurrection (World) (E3 Pre-Demo).jpg
+assets.boxback: BoxBack/Castlevania - Resurrection (World) (E3 Pre-Demo).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Cool Herders (USA) (Unl)
 file: Roms/Other/Sega Dreamcast/Cool Herders (USA) (Unl)/Cool Herders (USA) (Unl).json
 developer: HarmlessLion
@@ -240,6 +268,14 @@ players: 1
 assets.boxfront: BoxFront/D2 (USA).jpg
 assets.boxback: BoxBack/D2 (USA).jpg
 assets.video: Video/D2 (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Dead or Alive 2 (USA) (Demo)
+file: Roms/Other/Sega Dreamcast/Dead or Alive 2 (USA) (Demo)/Dead or Alive 2 (USA) (Demo).json
+players: 1
+assets.boxfront: BoxFront/Dead or Alive 2 (USA) (Demo).jpg
 x-co-op: No
 x-playable: Yes
 

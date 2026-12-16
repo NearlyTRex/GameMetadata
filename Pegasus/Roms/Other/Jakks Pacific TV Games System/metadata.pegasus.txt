@@ -1,0 +1,578 @@
+collection: Jakks Pacific TV Games System
+launch: {env.JOYBOX_LAUNCH_JSON} -c "Other" -s "Jakks Pacific TV Games System" -n {file.basename}
+
+
+game: 1 Vs 100 (USA) (jak_1vs)
+file: Roms/Other/Jakks Pacific TV Games System/1 Vs 100 (USA) (jak_1vs)/1 Vs 100 (USA) (jak_1vs).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Amazing Spider-Man and The Masked Menace, The (USA) (jak_spmm)
+file: Roms/Other/Jakks Pacific TV Games System/Amazing Spider-Man and The Masked Menace, The (USA) (jak_spmm)/Amazing Spider-Man and The Masked Menace, The (USA) (jak_spmm).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Amazing Spider-Man in Villain Round-Up, The (USA) (jak_spdv)
+file: Roms/Other/Jakks Pacific TV Games System/Amazing Spider-Man in Villain Round-Up, The (USA) (jak_spdv)/Amazing Spider-Man in Villain Round-Up, The (USA) (jak_spdv).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Amazing Spider-Man, The - Great Math Caper (USA) (jsc_spid)
+file: Roms/Other/Jakks Pacific TV Games System/Amazing Spider-Man, The - Great Math Caper (USA) (jsc_spid)/Amazing Spider-Man, The - Great Math Caper (USA) (jsc_spid).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Are You Smarter than a 5th Grader (USA) (jak_5thg)
+file: Roms/Other/Jakks Pacific TV Games System/Are You Smarter than a 5th Grader (USA) (jak_5thg)/Are You Smarter than a 5th Grader (USA) (jak_5thg).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Avatar - The Last Airbender - Book One Challenges (USA) (jak_avtr)
+file: Roms/Other/Jakks Pacific TV Games System/Avatar - The Last Airbender - Book One Challenges (USA) (jak_avtr)/Avatar - The Last Airbender - Book One Challenges (USA) (jak_avtr).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Batman, The (USA) (jak_batm)
+file: Roms/Other/Jakks Pacific TV Games System/Batman, The (USA) (jak_batm)/Batman, The (USA) (jak_batm).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Bejeweled Deluxe (USA) (jak_bj)
+file: Roms/Other/Jakks Pacific TV Games System/Bejeweled Deluxe (USA) (jak_bj)/Bejeweled Deluxe (USA) (jak_bj).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Big Buck Hunter Pro (USA) (jak_bbh)
+file: Roms/Other/Jakks Pacific TV Games System/Big Buck Hunter Pro (USA) (jak_bbh)/Big Buck Hunter Pro (USA) (jak_bbh).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Big Buck Safari (USA) (jak_bbsf)
+file: Roms/Other/Jakks Pacific TV Games System/Big Buck Safari (USA) (jak_bbsf)/Big Buck Safari (USA) (jak_bbsf).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Blue's Room - Coloring With Blue (USA) (jak_blue)
+file: Roms/Other/Jakks Pacific TV Games System/Blue's Room - Coloring With Blue (USA) (jak_blue)/Blue's Room - Coloring With Blue (USA) (jak_blue).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Bob the Builder - Project - Build It (USA) (2006-02-28) (jak_bobbo)
+file: Roms/Other/Jakks Pacific TV Games System/Bob the Builder - Project - Build It (USA) (2006-02-28) (jak_bobbo)/Bob the Builder - Project - Build It (USA) (2006-02-28) (jak_bobbo).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Bob the Builder - Project - Build It (USA) (2006-06-02) (jak_bobb)
+file: Roms/Other/Jakks Pacific TV Games System/Bob the Builder - Project - Build It (USA) (2006-06-02) (jak_bobb)/Bob the Builder - Project - Build It (USA) (2006-06-02) (jak_bobb).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Camp Rock - Guitar Video Game (USA) (jak_camp)
+file: Roms/Other/Jakks Pacific TV Games System/Camp Rock - Guitar Video Game (USA) (jak_camp)/Camp Rock - Guitar Video Game (USA) (jak_camp).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Capcom 3-in-1 - 1942, Commando, Ghosts'n Goblins (USA) (jak_capc)
+file: Roms/Other/Jakks Pacific TV Games System/Capcom 3-in-1 - 1942, Commando, Ghosts'n Goblins (USA) (jak_capc)/Capcom 3-in-1 - 1942, Commando, Ghosts'n Goblins (USA) (jak_capc).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Care Bears TV Games (USA) (jak_care)
+file: Roms/Other/Jakks Pacific TV Games System/Care Bears TV Games (USA) (jak_care)/Care Bears TV Games (USA) (jak_care).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Cars 2 (USA) (jak_car2)
+file: Roms/Other/Jakks Pacific TV Games System/Cars 2 (USA) (jak_car2)/Cars 2 (USA) (jak_car2).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Cheetah Girls, The - Passport to Fame (USA) (jak_ctah)
+file: Roms/Other/Jakks Pacific TV Games System/Cheetah Girls, The - Passport to Fame (USA) (jak_ctah)/Cheetah Girls, The - Passport to Fame (USA) (jak_ctah).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Cinderella - Once Upon a Midnight (USA) (jak_cind)
+file: Roms/Other/Jakks Pacific TV Games System/Cinderella - Once Upon a Midnight (USA) (jak_cind)/Cinderella - Once Upon a Midnight (USA) (jak_cind).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Classic Arcade Pinball (USA) (jak_capb)
+file: Roms/Other/Jakks Pacific TV Games System/Classic Arcade Pinball (USA) (jak_capb)/Classic Arcade Pinball (USA) (jak_capb).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: DC Super Heroes The Watchtower Hero Portal (USA) (jak_dchp)
+file: Roms/Other/Jakks Pacific TV Games System/DC Super Heroes The Watchtower Hero Portal (USA) (jak_dchp)/DC Super Heroes The Watchtower Hero Portal (USA) (jak_dchp).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Disney (USA) (2004-05-28) (jak_diso)
+file: Roms/Other/Jakks Pacific TV Games System/Disney (USA) (2004-05-28) (jak_diso)/Disney (USA) (2004-05-28) (jak_diso).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Disney (USA) (2005-02-08) (jak_disn)
+file: Roms/Other/Jakks Pacific TV Games System/Disney (USA) (2005-02-08) (jak_disn)/Disney (USA) (2005-02-08) (jak_disn).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Disney Friends (USA) (jak_disf)
+file: Roms/Other/Jakks Pacific TV Games System/Disney Friends (USA) (jak_disf)/Disney Friends (USA) (jak_disf).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Disney Princess (USA) (jak_dpr)
+file: Roms/Other/Jakks Pacific TV Games System/Disney Princess (USA) (jak_dpr)/Disney Princess (USA) (jak_dpr).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Disney Princesses (USA) (jak_dprs)
+file: Roms/Other/Jakks Pacific TV Games System/Disney Princesses (USA) (jak_dprs)/Disney Princesses (USA) (jak_dprs).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Dora the Explorer - Nursery Rhyme Adventure (USA) (jak_dora)
+file: Roms/Other/Jakks Pacific TV Games System/Dora the Explorer - Nursery Rhyme Adventure (USA) (jak_dora)/Dora the Explorer - Nursery Rhyme Adventure (USA) (jak_dora).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Dora the Explorer - Race to Play Park (USA) (jak_dorr)
+file: Roms/Other/Jakks Pacific TV Games System/Dora the Explorer - Race to Play Park (USA) (jak_dorr)/Dora the Explorer - Race to Play Park (USA) (jak_dorr).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Dragon Ball Z (USA) (jak_dbz)
+file: Roms/Other/Jakks Pacific TV Games System/Dragon Ball Z (USA) (jak_dbz)/Dragon Ball Z (USA) (jak_dbz).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: DreamWorks Dragons Hero Portal (USA) (jak_ddhp)
+file: Roms/Other/Jakks Pacific TV Games System/DreamWorks Dragons Hero Portal (USA) (jak_ddhp)/DreamWorks Dragons Hero Portal (USA) (jak_ddhp).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Dreamworks Movie Night (USA) (Program) (jak_dwmno)
+file: Roms/Other/Jakks Pacific TV Games System/Dreamworks Movie Night (USA) (Program) (jak_dwmno)/Dreamworks Movie Night (USA) (Program) (jak_dwmno).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Dreamworks Movie Night (USA) (Proto) (jak_dwmn)
+file: Roms/Other/Jakks Pacific TV Games System/Dreamworks Movie Night (USA) (Proto) (jak_dwmn)/Dreamworks Movie Night (USA) (Proto) (jak_dwmn).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Duck Commander (USA) (jak_duck)
+file: Roms/Other/Jakks Pacific TV Games System/Duck Commander (USA) (jak_duck)/Duck Commander (USA) (jak_duck).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (Rev 1) (easports)
+file: Roms/Other/Jakks Pacific TV Games System/EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (Rev 1) (easports)/EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (Rev 1) (easports).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (easportsa)
+file: Roms/Other/Jakks Pacific TV Games System/EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (easportsa)/EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (easportsa).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: EA Sports Classics - NHL 95 & Madden 95 (USA) (easportsu)
+file: Roms/Other/Jakks Pacific TV Games System/EA Sports Classics - NHL 95 & Madden 95 (USA) (easportsu)/EA Sports Classics - NHL 95 & Madden 95 (USA) (easportsu).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Fantastic Four (USA) (jak_fan4)
+file: Roms/Other/Jakks Pacific TV Games System/Fantastic Four (USA) (jak_fan4)/Fantastic Four (USA) (jak_fan4).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Go, Diego, Go! Rainforest Animal Rescue (USA) (jak_gdg)
+file: Roms/Other/Jakks Pacific TV Games System/Go, Diego, Go! Rainforest Animal Rescue (USA) (jak_gdg)/Go, Diego, Go! Rainforest Animal Rescue (USA) (jak_gdg).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Golden Tee Golf (USA) (jak_gtg)
+file: Roms/Other/Jakks Pacific TV Games System/Golden Tee Golf (USA) (jak_gtg)/Golden Tee Golf (USA) (jak_gtg).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2)
+file: Roms/Other/Jakks Pacific TV Games System/Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2)/Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA) (jak_hmhsm)
+file: Roms/Other/Jakks Pacific TV Games System/Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA) (jak_hmhsm)/Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA) (jak_hmhsm).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Hannah Montana Pop Tour - Guitar Video Game (USA) (jak_hmpt)
+file: Roms/Other/Jakks Pacific TV Games System/Hannah Montana Pop Tour - Guitar Video Game (USA) (jak_hmpt)/Hannah Montana Pop Tour - Guitar Video Game (USA) (jak_hmpt).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2)
+file: Roms/Other/Jakks Pacific TV Games System/High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2)/High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Justice League (USA) (jak_just)
+file: Roms/Other/Jakks Pacific TV Games System/Justice League (USA) (jak_just)/Justice League (USA) (jak_just).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Mortal Kombat (USA) (jak_mk)
+file: Roms/Other/Jakks Pacific TV Games System/Mortal Kombat (USA) (jak_mk)/Mortal Kombat (USA) (jak_mk).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Ms. Pac-Man Collection 5-in-1 (USA) (jak_mpac)
+file: Roms/Other/Jakks Pacific TV Games System/Ms. Pac-Man Collection 5-in-1 (USA) (jak_mpac)/Ms. Pac-Man Collection 5-in-1 (USA) (jak_mpac).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Ms. Pac-Man Collection 7-in-1 (USA) (jak_mpacw)
+file: Roms/Other/Jakks Pacific TV Games System/Ms. Pac-Man Collection 7-in-1 (USA) (jak_mpacw)/Ms. Pac-Man Collection 7-in-1 (USA) (jak_mpacw).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Nicktoons (USA) (jak_nick)
+file: Roms/Other/Jakks Pacific TV Games System/Nicktoons (USA) (jak_nick)/Nicktoons (USA) (jak_nick).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Phineas and Ferb - Best Game Ever! (USA) (jak_pf)
+file: Roms/Other/Jakks Pacific TV Games System/Phineas and Ferb - Best Game Ever! (USA) (jak_pf)/Phineas and Ferb - Best Game Ever! (USA) (jak_pf).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Power Rangers Force In Time (USA) (jak_prft)
+file: Roms/Other/Jakks Pacific TV Games System/Power Rangers Force In Time (USA) (jak_prft)/Power Rangers Force In Time (USA) (jak_prft).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Power Rangers Super Megaforce Hero Portal (USA) (jak_prhp)
+file: Roms/Other/Jakks Pacific TV Games System/Power Rangers Super Megaforce Hero Portal (USA) (jak_prhp)/Power Rangers Super Megaforce Hero Portal (USA) (jak_prhp).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Price Is Right, The (USA) (jak_tpir)
+file: Roms/Other/Jakks Pacific TV Games System/Price Is Right, The (USA) (jak_tpir)/Price Is Right, The (USA) (jak_tpir).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Scooby-Doo! and the Mystery of the Castle (USA) (jak_sdoo)
+file: Roms/Other/Jakks Pacific TV Games System/Scooby-Doo! and the Mystery of the Castle (USA) (jak_sdoo)/Scooby-Doo! and the Mystery of the Castle (USA) (jak_sdoo).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Sing Scene Pop (USA) (jak_sspop)
+file: Roms/Other/Jakks Pacific TV Games System/Sing Scene Pop (USA) (jak_sspop)/Sing Scene Pop (USA) (jak_sspop).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Spider-Man (USA) (New Stick) (jak_spdmoa)
+file: Roms/Other/Jakks Pacific TV Games System/Spider-Man (USA) (New Stick) (jak_spdmoa)/Spider-Man (USA) (New Stick) (jak_spdmoa).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Spider-Man (USA) (Old Stick) (jak_spdmo)
+file: Roms/Other/Jakks Pacific TV Games System/Spider-Man (USA) (Old Stick) (jak_spdmo)/Spider-Man (USA) (Old Stick) (jak_spdmo).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Spider-Man (USA) (jak_spdm)
+file: Roms/Other/Jakks Pacific TV Games System/Spider-Man (USA) (jak_spdm)/Spider-Man (USA) (jak_spdm).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Spider-Man Web Master (USA) (jak_smwm)
+file: Roms/Other/Jakks Pacific TV Games System/Spider-Man Web Master (USA) (jak_smwm)/Spider-Man Web Master (USA) (jak_smwm).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: SpongeBob SquarePants - The Fry Cook Games (USA) (jak_sbfc)
+file: Roms/Other/Jakks Pacific TV Games System/SpongeBob SquarePants - The Fry Cook Games (USA) (jak_sbfc)/SpongeBob SquarePants - The Fry Cook Games (USA) (jak_sbfc).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: SpongeBob SquarePants Bikini Bottom 500 (USA) (jak_s500)
+file: Roms/Other/Jakks Pacific TV Games System/SpongeBob SquarePants Bikini Bottom 500 (USA) (jak_s500)/SpongeBob SquarePants Bikini Bottom 500 (USA) (jak_s500).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: SpongeBob SquarePants Jellyfish Dodge (USA) (jak_sbjd)
+file: Roms/Other/Jakks Pacific TV Games System/SpongeBob SquarePants Jellyfish Dodge (USA) (jak_sbjd)/SpongeBob SquarePants Jellyfish Dodge (USA) (jak_sbjd).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Star Wars - Original Trilogy (USA) (jak_swot)
+file: Roms/Other/Jakks Pacific TV Games System/Star Wars - Original Trilogy (USA) (jak_swot)/Star Wars - Original Trilogy (USA) (jak_swot).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Star Wars - Revenge of the Sith (USA) (Proto) (jak_sithp)
+file: Roms/Other/Jakks Pacific TV Games System/Star Wars - Revenge of the Sith (USA) (Proto) (jak_sithp)/Star Wars - Revenge of the Sith (USA) (Proto) (jak_sithp).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Star Wars - Revenge of the Sith (USA) (jak_sith)
+file: Roms/Other/Jakks Pacific TV Games System/Star Wars - Revenge of the Sith (USA) (jak_sith)/Star Wars - Revenge of the Sith (USA) (jak_sith).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Star Wars Blaster Strike (USA) (jak_swbstrik)
+file: Roms/Other/Jakks Pacific TV Games System/Star Wars Blaster Strike (USA) (jak_swbstrik)/Star Wars Blaster Strike (USA) (jak_swbstrik).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Star Wars Clone Trooper (USA) (jak_swc)
+file: Roms/Other/Jakks Pacific TV Games System/Star Wars Clone Trooper (USA) (jak_swc)/Star Wars Clone Trooper (USA) (jak_swc).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Teenage Mutant Ninja Turtles Hero Portal (USA) (jak_tmnthp)
+file: Roms/Other/Jakks Pacific TV Games System/Teenage Mutant Ninja Turtles Hero Portal (USA) (jak_tmnthp)/Teenage Mutant Ninja Turtles Hero Portal (USA) (jak_tmnthp).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Tele-Doodle (USA) (jak_dood)
+file: Roms/Other/Jakks Pacific TV Games System/Tele-Doodle (USA) (jak_dood)/Tele-Doodle (USA) (jak_dood).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Thomas & Friends - Right on Time (UK) (jak_thomp)
+file: Roms/Other/Jakks Pacific TV Games System/Thomas & Friends - Right on Time (UK) (jak_thomp)/Thomas & Friends - Right on Time (UK) (jak_thomp).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Thomas & Friends - Right on Time (USA) (jak_thom)
+file: Roms/Other/Jakks Pacific TV Games System/Thomas & Friends - Right on Time (USA) (jak_thom)/Thomas & Friends - Right on Time (USA) (jak_thom).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Tinker Bell and the Lost Treasure (USA) (jak_tink)
+file: Roms/Other/Jakks Pacific TV Games System/Tinker Bell and the Lost Treasure (USA) (jak_tink)/Tinker Bell and the Lost Treasure (USA) (jak_tink).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Toy Story - Toys on the Move (USA) (jak_totm)
+file: Roms/Other/Jakks Pacific TV Games System/Toy Story - Toys on the Move (USA) (jak_totm)/Toy Story - Toys on the Move (USA) (jak_totm).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Toy Story Mania (USA) (jak_tsm)
+file: Roms/Other/Jakks Pacific TV Games System/Toy Story Mania (USA) (jak_tsm)/Toy Story Mania (USA) (jak_tsm).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Triple Header Sports (USA) (jak_ths)
+file: Roms/Other/Jakks Pacific TV Games System/Triple Header Sports (USA) (jak_ths)/Triple Header Sports (USA) (jak_ths).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Ultimotion - Disney Fairies Sleeping Beauty & TinkerBell (USA) (jak_umdf)
+file: Roms/Other/Jakks Pacific TV Games System/Ultimotion - Disney Fairies Sleeping Beauty & TinkerBell (USA) (jak_umdf)/Ultimotion - Disney Fairies Sleeping Beauty & TinkerBell (USA) (jak_umdf).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: WWE (USA) (jak_wwe)
+file: Roms/Other/Jakks Pacific TV Games System/WWE (USA) (jak_wwe)/WWE (USA) (jak_wwe).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Walking Dead, The - Battleground (USA) (jak_wdbg)
+file: Roms/Other/Jakks Pacific TV Games System/Walking Dead, The - Battleground (USA) (jak_wdbg)/Walking Dead, The - Battleground (USA) (jak_wdbg).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Walking Dead, The - Zombie Hunter (USA) (jak_wdzh)
+file: Roms/Other/Jakks Pacific TV Games System/Walking Dead, The - Zombie Hunter (USA) (jak_wdzh)/Walking Dead, The - Zombie Hunter (USA) (jak_wdzh).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Wall-E (USA) (jak_wall)
+file: Roms/Other/Jakks Pacific TV Games System/Wall-E (USA) (jak_wall)/Wall-E (USA) (jak_wall).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Wheel of Fortune (USA) (jak_wof)
+file: Roms/Other/Jakks Pacific TV Games System/Wheel of Fortune (USA) (jak_wof)/Wheel of Fortune (USA) (jak_wof).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Winnie the Pooh - Piglet's Special Day (USA) (jak_pooh)
+file: Roms/Other/Jakks Pacific TV Games System/Winnie the Pooh - Piglet's Special Day (USA) (jak_pooh)/Winnie the Pooh - Piglet's Special Day (USA) (jak_pooh).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: X-Men - Mutant Reign (USA) (Proto) (jak_xmenp)
+file: Roms/Other/Jakks Pacific TV Games System/X-Men - Mutant Reign (USA) (Proto) (jak_xmenp)/X-Men - Mutant Reign (USA) (Proto) (jak_xmenp).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
