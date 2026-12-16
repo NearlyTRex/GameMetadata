@@ -456,12 +456,17 @@ x-playable: Yes
 
 game: NekoBuro - Cats Block (USA)
 file: Roms/Sony/Sony PlayStation Network - PlayStation Vita/NekoBuro - Cats Block (USA)/NekoBuro - Cats Block (USA).json
-developer: Arc System Works
-publisher: Arc System Works
+developer: FK Digital
+publisher: Neko Entertainment
 genre: Puzzle;Matching
 description:
-  NekoBuro: Cats Block is a Puzzle game, developed and published by Arc System
-  Works, which was released in Korea in 2014.
+  NekoBuro: Cats Block is a match-three puzzle game in which the player lines up
+  three or more square-shaped cats horizontally, vertically or diagonally to clear
+  them. Power-ups clear larger areas such as 3x3 blocks or whole rows and columns.
+  .
+  In the story mode the player helps a group of alien cats find their friends, and
+  finishing levels unlocks furniture, toys and character profiles to decorate the
+  cats' room.
 release: 2015-07-07
 players: 1
 assets.boxfront: BoxFront/NekoBuro - Cats Block (USA).jpg
@@ -506,9 +511,16 @@ developer: SCEE
 publisher: SCEA
 genre: Miscellaneous;Application
 description:
-  Paint Park Plus is a Miscellaneous game, developed by SCEE and published by
-  SCEI, which was released in Japan in 2012.
-release: 2012-12-26
+  Paint Park Plus is a free drawing application for PlayStation Vita and an
+  updated version of Sony's earlier Paint Park. Players draw and paint with the
+  touch screen, and those who are less confident can use join-the-dots pictures
+  and colouring pages instead.
+  .
+  The Plus update added new pens, colours and stickers, plus Twitter integration:
+  finished pictures can be posted to Twitter, drawings by other users appear in
+  hashtag-based feeds, and themed drawing challenges are run. Some tools can be
+  unlocked through small purchases.
+release: 2013-06-04
 players: 1
 assets.boxfront: BoxFront/Paint Park Plus (USA).jpg
 x-co-op: No
@@ -814,8 +826,12 @@ developer: Namazu Studios
 publisher: Namazu Studios
 genre: Action
 description:
-  Vitamin Z is an Action game, developed and published by Namazu Studios, which
-  was released in 2015.
+  Vitamin Z is a free-to-play arena shooter for PlayStation Vita in which the
+  player battles waves of zombie fruits and vegetables. The arena sits on an
+  elevator platform that descends floor by floor as each wave is cleared.
+  .
+  Defeated enemies drop Z currency, which buys upgrades and items such as extra
+  lives and shields; boosts can also be bought with real money.
 release: 2015-05-27
 players: 1
 assets.boxfront: BoxFront/Vitamin Z (USA).jpg

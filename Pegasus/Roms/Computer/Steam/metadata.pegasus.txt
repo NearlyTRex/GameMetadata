@@ -4496,9 +4496,15 @@ developer: Digital Eclipse
 publisher: Capcom
 genre: Miscellaneous;Compilation
 description:
-  The Disney Afternoon Collection is a Miscellaneous game, developed by Digital
-  Eclipse and published by Capcom, which was released in 2017.
-release: 2017-04-17
+  The Disney Afternoon Collection is a compilation of six Capcom NES platformers
+  based on shows from The Disney Afternoon television block: DuckTales, Chip 'n
+  Dale Rescue Rangers, TaleSpin, Darkwing Duck, DuckTales 2 and Chip 'n Dale
+  Rescue Rangers 2, originally released between 1989 and 1994.
+  .
+  Digital Eclipse's emulation adds a rewind feature, Boss Rush and Time Attack
+  modes with online leaderboards, and a museum of concept art, music and other
+  material from the original games.
+release: 2017-04-18
 players: 2
 assets.boxfront: BoxFront/Disney Afternoon Collection, The (USA).jpg
 assets.video: Video/Disney Afternoon Collection, The (USA).mp4

@@ -39,9 +39,13 @@ x-playable: Yes
 
 game: 40 Best Windows 95 Games (USA)
 file: Roms/Computer/Disc/#-0/40 Best Windows 95 Games (USA)/40 Best Windows 95 Games (USA).json
+developer: Limelight Publishing
+publisher: SoftKey
 genre: Action;Adventure;Puzzle
 description:
-  No overview is currently available for this title, please feel free to add one.
+  A 1996 SoftKey compilation CD-ROM of 40 small games for Windows 95. Most of the
+  titles are shareware, with a few freeware games, covering arcade, card, board
+  and puzzle styles.
 release: 1996-01-01
 players: 1
 assets.boxfront: BoxFront/40 Best Windows 95 Games (USA).jpg
@@ -127,11 +131,14 @@ x-playable: Yes
 
 game: Addiction Pinball (USA)
 file: Roms/Computer/Disc/A/Addiction Pinball (USA)/Addiction Pinball (USA).json
-developer: Micropose
-genre: Platform
+developer: Team17
+publisher: MicroProse
+genre: Pinball
 description:
-  pinball
-release: 1970-01-01
+  A pinball simulation from Team17 with two tables themed on the studio's own
+  games: World Rally Fever and Worms. Each table has its own ramps, missions and
+  dot-matrix style display, and the PC release supports high resolutions.
+release: 1998-05-12
 players: 1
 assets.boxfront: BoxFront/Addiction Pinball (USA).jpg
 assets.boxback: BoxBack/Addiction Pinball (USA).jpg
@@ -963,6 +970,29 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Black & White Platinum Pack (USA) (MacPlay)
+file: Roms/Computer/Disc/B/Black & White Platinum Pack (USA) (MacPlay)/Black & White Platinum Pack (USA) (MacPlay).json
+developer: Lionhead Studios Ltd.
+publisher: MacPlay
+genre: Construction and Management Simulation
+description:
+  In a perfect world, people wouldn't need gods. But perfect worlds can't exist
+  and sooner or later someone, in trouble, desperate, will pray to the heavens.
+  This is what happens in the beginning of Black & White.
+  .
+  Your new tribe bow before you in awe, and from this moment your prayer power
+  starts to grow. As you carry out godly acts, the belief in you rises and more
+  and more people are convinced that worshipping you is the way forward. But you
+  can be good or evil. You may choose to rule the world as you wish.
+  .
+  The Platinum Pack bundles Black & White with its official expansion, Creature
+  Isle.
+release: 2001
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Blair Witch Volume 1 - Rustin Parr (USA)
 file: Roms/Computer/Disc/B/Blair Witch Volume 1 - Rustin Parr (USA)/Blair Witch Volume 1 - Rustin Parr (USA).json
 developer: Terminal Reality
@@ -1097,6 +1127,23 @@ release: 2000-11-21
 players: 1
 assets.boxfront: BoxFront/Blair Witch Volume 3 - The Elly Kedward Tale (USA).jpg
 assets.video: Video/Blair Witch Volume 3 - The Elly Kedward Tale (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Bleem! (USA)
+file: Roms/Computer/Disc/B/Bleem! (USA)/Bleem! (USA).json
+developer: Bleem! Company
+publisher: Bleem! Company
+genre: Utility;Emulator
+description:
+  A commercial PlayStation emulator for Windows PCs, written by Randy Linden.
+  Bleem! lets you play original PlayStation game discs on a PC, with enhanced
+  resolution and filtering on supported 3D graphics cards. Sony sued the Bleem!
+  Company over it, and the court rulings that followed helped establish that
+  console emulation is legal.
+release: 1999-03
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -1429,6 +1476,15 @@ x-playable: Yes
 
 game: City of Heroes and City of Villians - Good Versus Evil Edition (USA)
 file: Roms/Computer/Disc/C/City of Heroes and City of Villians - Good Versus Evil Edition (USA)/City of Heroes and City of Villians - Good Versus Evil Edition (USA).json
+developer: Cryptic Studios
+publisher: NCsoft
+genre: Role-Playing;MMO
+description:
+  A combined retail edition of the superhero MMORPGs City of Heroes and City of
+  Villains on a single disc. Players create a costumed hero or villain and team up
+  online in Paragon City and the Rogue Isles. The box adds bonus in-game costume
+  items and powers exclusive to this edition.
+release: 2006-09-26
 players: 1
 assets.boxfront: BoxFront/City of Heroes and City of Villians - Good Versus Evil Edition (USA).jpg
 assets.boxback: BoxBack/City of Heroes and City of Villians - Good Versus Evil Edition (USA).jpg
@@ -1803,6 +1859,16 @@ x-playable: Yes
 
 game: Duke Nukem 3D Complete Version (USA)
 file: Roms/Computer/Disc/D/Duke Nukem 3D Complete Version (USA)/Duke Nukem 3D Complete Version (USA).json
+developer: 3D Realms
+publisher: FormGen
+genre: Action;Shooter
+description:
+  The full registered CD-ROM release of Duke Nukem 3D, with all three original
+  episodes: L.A. Meltdown, Lunar Apocalypse and Shrapnel City. Duke battles alien
+  invaders through interactive city streets, space stations and moon bases with
+  weapons such as pipe bombs, the shrink ray and the freezer. The disc also
+  includes the Build level editor and multiplayer support.
+release: 1996-04
 players: 1
 assets.boxfront: BoxFront/Duke Nukem 3D Complete Version (USA).jpg
 assets.boxback: BoxBack/Duke Nukem 3D Complete Version (USA).jpg
@@ -2003,6 +2069,14 @@ x-playable: Yes
 
 game: Energizer Spider-Man 2 PC Game Demo (USA)
 file: Roms/Computer/Disc/E/Energizer Spider-Man 2 PC Game Demo (USA)/Energizer Spider-Man 2 PC Game Demo (USA).json
+developer: The Fizz Factor
+publisher: Activision
+genre: Action;Demo
+description:
+  A promotional mini-disc demo of the PC version of Spider-Man 2, the game based
+  on the 2004 film, given away in an Energizer battery promotion. It offers a
+  short slice of the game's action, ending after a coin-collecting mini-game.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -2605,6 +2679,11 @@ x-playable: Yes
 
 game: Galaxy Of Win Games 95 & 98 (USA)
 file: Roms/Computer/Disc/G/Galaxy Of Win Games 95 & 98 (USA)/Galaxy Of Win Games 95 & 98 (USA).json
+publisher: eGames
+genre: Compilation;Arcade;Puzzle
+description:
+  A budget eGames compilation of about 50 casual games for Windows 95 and 98,
+  including arcade, board and puzzle games.
 players: 1
 assets.boxfront: BoxFront/Galaxy Of Win Games 95 & 98 (USA).jpg
 assets.boxback: BoxBack/Galaxy Of Win Games 95 & 98 (USA).jpg
@@ -2707,6 +2786,15 @@ x-playable: Yes
 
 game: Gladiators of Rome, The (USA)
 file: Roms/Computer/Disc/G/Gladiators of Rome, The (USA)/Gladiators of Rome, The (USA).json
+developer: Cat Daddy Games
+publisher: Activision Value
+genre: Action;Strategy
+description:
+  A budget action strategy game set in Ancient Rome. Players recruit and train a
+  team of gladiators, equip them with weapons, armor and chariots, and fight their
+  way up the ranks from the training pits to the Colosseum. It blends team
+  management with real-time arena combat.
+release: 2002-10-27
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -3274,7 +3362,18 @@ x-playable: Yes
 
 game: Journey to Wild Divine (USA)
 file: Roms/Computer/Disc/J/Journey to Wild Divine (USA)/Journey to Wild Divine (USA).json
+developer: The Wild Divine Project
+publisher: The Wild Divine Project
+genre: Adventure;Health
+description:
+  A biofeedback adventure that comes with a USB sensor worn on three fingers to
+  measure heart rate variability and skin conductance. The player explores a Myst-
+  like fantasy world and progresses by controlling breathing and relaxation, with
+  the aim of teaching meditation and stress control.
+release: 2003
 players: 1
+assets.boxfront: BoxFront/Journey to Wild Divine (USA).jpg
+assets.boxback: BoxBack/Journey to Wild Divine (USA).jpg
 x-co-op: No
 x-playable: Yes
 
@@ -4304,11 +4403,18 @@ x-playable: Yes
 game: Nancy Drew - Message in a Haunted Mansion (USA)
 file: Roms/Computer/Disc/N/Nancy Drew - Message in a Haunted Mansion (USA)/Nancy Drew - Message in a Haunted Mansion (USA).json
 developer: Her Interactive
+publisher: DreamCatcher Interactive
 genre: Adventure
 description:
-  No overview is currently available for this title, please feel free to add one.
+  The third Nancy Drew point-and-click mystery from Her Interactive. Nancy goes to
+  San Francisco to help restore a Victorian mansion that is being turned into a
+  bed and breakfast, where a string of accidents points to someone trying to scare
+  everyone away. She questions the residents, searches the house and solves
+  puzzles to find out who is behind it.
 release: 2000-11-01
 players: 1
+assets.boxfront: BoxFront/Nancy Drew - Message in a Haunted Mansion (USA).jpg
+assets.boxback: BoxBack/Nancy Drew - Message in a Haunted Mansion (USA).jpg
 x-co-op: No
 x-playable: Yes
 
@@ -4422,6 +4528,109 @@ x-playable: Yes
 
 game: Nightshift Code, The (USA)
 file: Roms/Computer/Disc/N/Nightshift Code, The (USA)/Nightshift Code, The (USA).json
+developer: Black Hammer Productions
+publisher: PlayFirst
+genre: Puzzle;Hidden Object
+description:
+  A hidden object adventure in which the player follows a museum night guard on a
+  series of missions from Chicago to ruins in the Greek islands. Its six chapters
+  contain 18 search scenes, broken up by puzzle mini-games, and the story is told
+  in comic-book style panels.
+players: 1
+assets.boxfront: BoxFront/Nightshift Code, The (USA).jpg
+assets.boxback: BoxBack/Nightshift Code, The (USA).jpg
+x-co-op: No
+x-playable: Yes
+
+
+game: Nocturne (Europe) (En,Ja,Fr,De,Es,It)
+file: Roms/Computer/Disc/N/Nocturne (Europe) (En,Ja,Fr,De,Es,It)/Nocturne (Europe) (En,Ja,Fr,De,Es,It).json
+developer: Terminal Reality
+publisher: Gathering of Developers
+genre: Action;Adventure;Horror
+description:
+  USA, 1933. An ungodly evil inhabits the shadows. Werewolves, vampires, ghouls
+  and flesh-eating zombies lurk in every darkened corner and under every unlit
+  stairwell, their bloodlust sated only when preying on the innocent. As an agent
+  of The Spookhouse, a secret government agency that investigates the forces of
+  darkness and evil, you have one purpose. To seek out and destroy these
+  creatures. And you hunt, as your vile quarry does, at night ...
+  .
+  * Hunt and destroy over forty types of foul creature in a wide variety of
+  environments ranging from eerie, mountain top castles to dank, subterranean
+  temples.
+  .
+  * Explore the lairs of the damned through intelligent, cinematic cameras and
+  first-person night-vision goggles.
+  .
+  * Brave four individual tales of horrific adventure, each with its own unique
+  characterization and plot.
+  .
+  * Experience horror as you have never imagined it by creeping through the most
+  realistic shadows, rolling fog and dramatic lighting ever created.
+release: 1999-10-31
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Nocturne (Korea) (En,Ja,Fr,De,Es,It)
+file: Roms/Computer/Disc/N/Nocturne (Korea) (En,Ja,Fr,De,Es,It)/Nocturne (Korea) (En,Ja,Fr,De,Es,It).json
+developer: Terminal Reality
+publisher: Gathering of Developers
+genre: Action;Adventure;Horror
+description:
+  USA, 1933. An ungodly evil inhabits the shadows. Werewolves, vampires, ghouls
+  and flesh-eating zombies lurk in every darkened corner and under every unlit
+  stairwell, their bloodlust sated only when preying on the innocent. As an agent
+  of The Spookhouse, a secret government agency that investigates the forces of
+  darkness and evil, you have one purpose. To seek out and destroy these
+  creatures. And you hunt, as your vile quarry does, at night ...
+  .
+  * Hunt and destroy over forty types of foul creature in a wide variety of
+  environments ranging from eerie, mountain top castles to dank, subterranean
+  temples.
+  .
+  * Explore the lairs of the damned through intelligent, cinematic cameras and
+  first-person night-vision goggles.
+  .
+  * Brave four individual tales of horrific adventure, each with its own unique
+  characterization and plot.
+  .
+  * Experience horror as you have never imagined it by creeping through the most
+  realistic shadows, rolling fog and dramatic lighting ever created.
+release: 1999-10-31
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Nocturne (Poland)
+file: Roms/Computer/Disc/N/Nocturne (Poland)/Nocturne (Poland).json
+developer: Terminal Reality
+publisher: Gathering of Developers
+genre: Action;Adventure;Horror
+description:
+  USA, 1933. An ungodly evil inhabits the shadows. Werewolves, vampires, ghouls
+  and flesh-eating zombies lurk in every darkened corner and under every unlit
+  stairwell, their bloodlust sated only when preying on the innocent. As an agent
+  of The Spookhouse, a secret government agency that investigates the forces of
+  darkness and evil, you have one purpose. To seek out and destroy these
+  creatures. And you hunt, as your vile quarry does, at night ...
+  .
+  * Hunt and destroy over forty types of foul creature in a wide variety of
+  environments ranging from eerie, mountain top castles to dank, subterranean
+  temples.
+  .
+  * Explore the lairs of the damned through intelligent, cinematic cameras and
+  first-person night-vision goggles.
+  .
+  * Brave four individual tales of horrific adventure, each with its own unique
+  characterization and plot.
+  .
+  * Experience horror as you have never imagined it by creeping through the most
+  realistic shadows, rolling fog and dramatic lighting ever created.
+release: 1999-10-31
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -4452,6 +4661,37 @@ release: 1999-10-31
 players: 1
 assets.boxfront: BoxFront/Nocturne (USA).jpg
 assets.video: Video/Nocturne (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Nocturne (USA) (Demo)
+file: Roms/Computer/Disc/N/Nocturne (USA) (Demo)/Nocturne (USA) (Demo).json
+developer: Terminal Reality
+publisher: Gathering of Developers
+genre: Action;Adventure;Horror;Demo
+description:
+  USA, 1933. An ungodly evil inhabits the shadows. Werewolves, vampires, ghouls
+  and flesh-eating zombies lurk in every darkened corner and under every unlit
+  stairwell, their bloodlust sated only when preying on the innocent. As an agent
+  of The Spookhouse, a secret government agency that investigates the forces of
+  darkness and evil, you have one purpose. To seek out and destroy these
+  creatures. And you hunt, as your vile quarry does, at night ...
+  .
+  * Hunt and destroy over forty types of foul creature in a wide variety of
+  environments ranging from eerie, mountain top castles to dank, subterranean
+  temples.
+  .
+  * Explore the lairs of the damned through intelligent, cinematic cameras and
+  first-person night-vision goggles.
+  .
+  * Brave four individual tales of horrific adventure, each with its own unique
+  characterization and plot.
+  .
+  * Experience horror as you have never imagined it by creeping through the most
+  realistic shadows, rolling fog and dramatic lighting ever created.
+release: 1999-10-31
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -4665,6 +4905,20 @@ release: 2019-01-01
 players: 1
 assets.boxfront: BoxFront/P.T. - Playable Teaser (USA).jpg
 assets.video: Video/P.T. - Playable Teaser (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: PC Accelerator Demo Disc (USA) (Issue 15, November 1999)
+file: Roms/Computer/Disc/P/PC Accelerator Demo Disc (USA) (Issue 15, November 1999)/PC Accelerator Demo Disc (USA) (Issue 15, November 1999).json
+developer: Imagine Media
+publisher: Imagine Media
+genre: Miscellaneous;Demo Disc
+description:
+  The cover disc bundled with issue 15 (November 1999) of PC Accelerator
+  magazine, featuring playable PC game demos, patches and videos.
+release: 1999-11
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -5007,6 +5261,7 @@ x-playable: Yes
 game: Re-Kinder (USA)
 file: Roms/Computer/Disc/R/Re-Kinder (USA)/Re-Kinder (USA).json
 developer: Parun
+publisher: Parun
 genre: Horror
 description:
   Re:Kinder is a freeware horror game by Parun (Horafuki Yokochou) made in RPG
@@ -5781,6 +6036,14 @@ x-playable: Yes
 
 game: SimCity Enhanced CD-ROM (USA) (Rerelease)
 file: Roms/Computer/Disc/S/SimCity Enhanced CD-ROM (USA) (Rerelease)/SimCity Enhanced CD-ROM (USA) (Rerelease).json
+developer: Interplay Productions
+publisher: Interplay Productions
+genre: Simulation;City Building
+description:
+  A CD-ROM version of SimCity for DOS, made under license from Maxis. It updates
+  the original city builder with 256-color graphics and full-motion video clips of
+  advisers and news reports that react to events in the player's city.
+release: 1994
 players: 1
 assets.boxfront: BoxFront/SimCity Enhanced CD-ROM (USA) (Rerelease).jpg
 assets.boxback: BoxBack/SimCity Enhanced CD-ROM (USA) (Rerelease).jpg
@@ -7277,6 +7540,24 @@ x-co-op: Yes
 x-playable: Yes
 
 
+game: Unreal Tournament GOTY (USA) (MacSoft)
+file: Roms/Computer/Disc/U/Unreal Tournament GOTY (USA) (MacSoft)/Unreal Tournament GOTY (USA) (MacSoft).json
+developer: Epic Games
+publisher: MacSoft
+genre: Shooter
+description:
+  The Mac release of the Game of the Year Edition of Unreal Tournament. It
+  bundles the original arena shooter with the official bonus packs, adding new
+  maps, characters and game modes such as Assault, Domination and Capture the
+  Flag.
+release: 2001-03-21
+players: 1
+assets.boxfront: BoxFront/Unreal Tournament GOTY (USA) (MacSoft).jpg
+assets.boxback: BoxBack/Unreal Tournament GOTY (USA) (MacSoft).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Video Game Name Generator Competition (USA)
 file: Roms/Computer/Disc/V/Video Game Name Generator Competition (USA)/Video Game Name Generator Competition (USA).json
 developer: TIGForums
@@ -7314,6 +7595,16 @@ x-playable: Yes
 
 game: Vile - Exhumed (USA)
 file: Roms/Computer/Disc/V/Vile - Exhumed (USA)/Vile - Exhumed (USA).json
+developer: Cara Cadaver
+publisher: DreadXP
+genre: Horror;Adventure
+description:
+  A point-and-click horror game played through a simulated late-1990s computer
+  desktop. The player searches the PC of Shawn Gerighs, reading his files, emails,
+  chat logs and browsing history, and gradually uncovers his obsessive fixation on
+  an adult film star. After Steam pulled it shortly before launch, the developer
+  and DreadXP released it for free.
+release: 2025-08-06
 players: 1
 x-co-op: No
 x-playable: Yes

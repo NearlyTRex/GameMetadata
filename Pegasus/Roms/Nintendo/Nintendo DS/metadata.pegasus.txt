@@ -102,6 +102,36 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Black & White - Creatures (USA) (Proto 1) (E3 2005)
+file: Roms/Nintendo/Nintendo DS/Black & White - Creatures (USA) (Proto 1) (E3 2005)/Black & White - Creatures (USA) (Proto 1) (E3 2005).json
+developer: Full Fat
+genre: Simulation;Prototype
+description:
+  An unreleased Nintendo DS spin-off of Black & White, announced in May 2005 and
+  later cancelled. Raise and train your own creature, teaching it through the
+  touch screen and microphone, then pit it against a friend's creature over the
+  DS wireless link.
+release: 2005-05
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Black & White - Creatures (USA) (Proto 2)
+file: Roms/Nintendo/Nintendo DS/Black & White - Creatures (USA) (Proto 2)/Black & White - Creatures (USA) (Proto 2).json
+developer: Full Fat
+genre: Simulation;Prototype
+description:
+  An unreleased Nintendo DS spin-off of Black & White, announced in May 2005 and
+  later cancelled. Raise and train your own creature, teaching it through the
+  touch screen and microphone, then pit it against a friend's creature over the
+  DS wireless link.
+release: 2005
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Blue Dragon Plus (USA)
 file: Roms/Nintendo/Nintendo DS/Blue Dragon Plus (USA)/Blue Dragon Plus (USA).json
 developer: Ignition Entertainment
@@ -1995,8 +2025,15 @@ developer: McDonald's Japan
 publisher: McDonald's Japan
 genre: Miscellaneous;Edutainment
 description:
-  eCDP is a Miscellaneous game, developed and published by McDonald's Japan, which
-  was released in Japan in 2010.
+  eCrew Development Program (eCDP) is a Nintendo DS training program made for
+  McDonald's Japan and distributed to its restaurants in 2010 to teach new crew
+  members. Through simulations, quizzes and tutorials it covers preparing and
+  serving menu items and other restaurant procedures, and it keeps profiles and
+  performance statistics for trainees.
+  .
+  It was never sold to the public. A copy turned up on a Japanese auction site in
+  2020 and was bought by YouTuber Nick Robinson, who released the ROM through the
+  Internet Archive in November 2020.
 release: 2010
 players: 1
 assets.boxfront: BoxFront/McDonald's eCrew Development Program (Japan).jpg

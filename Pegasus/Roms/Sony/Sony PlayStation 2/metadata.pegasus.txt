@@ -2213,6 +2213,22 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Jampack Demo Disc Volume 14 (USA) (Teen)
+file: Roms/Sony/Sony PlayStation 2/Jampack Demo Disc Volume 14 (USA) (Teen)/Jampack Demo Disc Volume 14 (USA) (Teen).json
+developer: SCEA
+publisher: SCEA
+genre: Miscellaneous;Demo Disc
+description:
+  A Jampack demo disc of playable demos and videos of PlayStation 2 games rated
+  Teen and below.
+release: 2006
+players: 1
+assets.boxfront: BoxFront/Jampack Demo Disc Volume 14 (USA) (Teen).jpg
+assets.boxback: BoxBack/Jampack Demo Disc Volume 14 (USA) (Teen).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Jampack Winter 2003 (USA) (Mature)
 file: Roms/Sony/Sony PlayStation 2/Jampack Winter 2003 (USA) (Mature)/Jampack Winter 2003 (USA) (Mature).json
 developer: Sony
@@ -2367,8 +2383,15 @@ developer: KCEJ
 publisher: Konami
 genre: Adventure;General
 description:
-  Kyoufu Shinbun (Heisei-Han) Kaiki! Shinrei File is an Adventure game, developed
-  by KCEJ and published by Konami, which was released in Japan in 2003.
+  Kyoufu Shinbun (Heisei-Han) Kaiki! Shinrei File is a horror adventure based on
+  Jiro Tsunoda's manga Kyoufu Shinbun, about a cursed newspaper that predicts
+  disasters and murders and shortens the life of anyone who reads it. A high
+  school student who sees teachers and friends die after reading the paper sets
+  out to stop the misfortunes it predicts.
+  .
+  The player investigates places such as schools at night and abandoned factories,
+  which are built from real location photographs. The game also includes psychic
+  photographs from Tsunoda's collection.
 release: 2003-08-07
 players: 1
 assets.boxfront: BoxFront/Kyoufu Shinbun Kaiki! Shinrei File (Japan).jpg
@@ -2784,6 +2807,21 @@ release: 2005-01-01
 players: 1
 assets.boxfront: BoxFront/Mega Man X8 (USA).jpg
 assets.video: Video/Mega Man X8 (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Memory Manager Plus (USA) (Unl) (Version 1.01)
+file: Roms/Sony/Sony PlayStation 2/Memory Manager Plus (USA) (Unl) (Version 1.01)/Memory Manager Plus (USA) (Unl) (Version 1.01).json
+publisher: InterAct
+genre: Utility
+description:
+  An unlicensed PlayStation 2 utility for managing memory card saves: copy,
+  back up and delete game saves.
+release: 2001
+players: 1
+assets.boxfront: BoxFront/Memory Manager Plus (USA) (Unl) (Version 1.01).jpg
+assets.boxback: BoxBack/Memory Manager Plus (USA) (Unl) (Version 1.01).jpg
 x-co-op: No
 x-playable: Yes
 

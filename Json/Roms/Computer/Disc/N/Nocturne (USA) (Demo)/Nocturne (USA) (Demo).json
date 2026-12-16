@@ -1,0 +1,17 @@
+{
+    "disc": {
+        "appid": "dbab4656-d6fa-4662-b007-9852f6576236",
+        "appname": "nocturne",
+        "buildid": "1.0",
+        "keys": [],
+        "name": "Nocturne",
+        "paths": [
+            "GAME_INSTALL_DIR/SYSTEM",
+            "GAME_INSTALL_DIR/save"
+        ]
+    },
+    "files": [
+        "Nocturne (USA) (Demo).chd"
+    ],
+    "transform_file": "Nocturne (USA) (Demo).chd"
+}

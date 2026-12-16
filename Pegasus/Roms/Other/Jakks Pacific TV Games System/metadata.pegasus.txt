@@ -4,6 +4,17 @@ launch: {env.JOYBOX_LAUNCH_JSON} -c "Other" -s "Jakks Pacific TV Games System" -
 
 game: 1 Vs 100 (USA) (jak_1vs)
 file: Roms/Other/Jakks Pacific TV Games System/1 Vs 100 (USA) (jak_1vs)/1 Vs 100 (USA) (jak_1vs).json
+developer: Pronto Games
+publisher: Jakks Pacific
+genre: Trivia
+description:
+  A Plug It In & Play TV Game based on the NBC game show 1 vs. 100. The player
+  answers multiple-choice questions against a mob of 100 opponents, trying to
+  eliminate them all to win the top prize.
+  .
+  Three help options are available, Ask the Mob, Poll the Mob and Trust the Mob,
+  and the player can choose to take the money or keep playing as the mob shrinks.
+release: 2007
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -11,6 +22,14 @@ x-playable: Yes
 
 game: Amazing Spider-Man and The Masked Menace, The (USA) (jak_spmm)
 file: Roms/Other/Jakks Pacific TV Games System/Amazing Spider-Man and The Masked Menace, The (USA) (jak_spmm)/Amazing Spider-Man and The Masked Menace, The (USA) (jak_spmm).json
+developer: Santa Cruz Games
+publisher: Jakks Pacific
+genre: Action;Platform
+description:
+  Spider Sense Spider-Man and the Masked Menace is a Plug It In & Play TV Game
+  controller featuring a side-scrolling platform game with nine levels. Spider-Man
+  tracks down an impostor wearing his costume, with Doctor Octopus revealed as the
+  Masked Menace.
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -18,6 +37,18 @@ x-playable: Yes
 
 game: Amazing Spider-Man in Villain Round-Up, The (USA) (jak_spdv)
 file: Roms/Other/Jakks Pacific TV Games System/Amazing Spider-Man in Villain Round-Up, The (USA) (jak_spdv)/Amazing Spider-Man in Villain Round-Up, The (USA) (jak_spdv).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action;Compilation
+description:
+  The second Spider-Man unit in Jakks Pacific's Plug It In & Play TV Games line,
+  with five built-in games. Bank Strike is a side-scrolling platformer, Arcade's
+  Playland is an arena action game, Building Blaze has Spider-Man escaping a
+  collapsing building, Comic Book Shuffle is a block-matching puzzle, and
+  Incendiary Antics has him rescuing citizens from the Green Goblin's bombs.
+  .
+  The games were later re-released in 2012 as a TV Touch Games unit.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -25,6 +56,14 @@ x-playable: Yes
 
 game: Amazing Spider-Man, The - Great Math Caper (USA) (jsc_spid)
 file: Roms/Other/Jakks Pacific TV Games System/Amazing Spider-Man, The - Great Math Caper (USA) (jsc_spid)/Amazing Spider-Man, The - Great Math Caper (USA) (jsc_spid).json
+developer: Pronto Games
+publisher: Jakks Pacific
+genre: Educational
+description:
+  An educational plug-and-play TV game from Jakks Pacific's Sharp Cookie line,
+  sold under the Child Guidance brand. Spider-Man features in math-themed learning
+  activities aimed at young children.
+release: 2007
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -32,6 +71,19 @@ x-playable: Yes
 
 game: Are You Smarter than a 5th Grader (USA) (jak_5thg)
 file: Roms/Other/Jakks Pacific TV Games System/Are You Smarter than a 5th Grader (USA) (jak_5thg)/Are You Smarter than a 5th Grader (USA) (jak_5thg).json
+developer: Handheld Games
+publisher: Jakks Pacific
+genre: Trivia
+description:
+  A Plug It In & Play TV Game based on the game show Are You Smarter than a 5th
+  Grader? In the main game, the player tries to answer ten grade-school questions
+  in a row, getting help from a chosen classmate who can be copied from a limited
+  number of times.
+  .
+  Three bonus games are included, among them Back to School, where the player
+  helps a computer contestant, and Stay in School, where the player uncovers
+  hidden cash tiles while avoiding 'Flunked Out' tiles.
+release: 2007
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -39,6 +91,15 @@ x-playable: Yes
 
 game: Avatar - The Last Airbender - Book One Challenges (USA) (jak_avtr)
 file: Roms/Other/Jakks Pacific TV Games System/Avatar - The Last Airbender - Book One Challenges (USA) (jak_avtr)/Avatar - The Last Airbender - Book One Challenges (USA) (jak_avtr).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action;Compilation
+description:
+  A Plug It In & Play TV Game based on Nickelodeon's Avatar: The Last Airbender.
+  It contains six games: Avatar Adventure, a 2D side-scrolling platformer, plus
+  Penguin Sledding, Appa's Air Blitz, Zuko's Fire Blast, Kyoshi Dojo Dash and
+  Sokka's Boomerang Challenge.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -46,6 +107,14 @@ x-playable: Yes
 
 game: Batman, The (USA) (jak_batm)
 file: Roms/Other/Jakks Pacific TV Games System/Batman, The (USA) (jak_batm)/Batman, The (USA) (jak_batm).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action
+description:
+  A Plug It In & Play TV Game based on The Batman animated series. Batman faces a
+  different villain in each episode: The Joker, Firefly, Mr. Freeze and Bane. A
+  fifth episode against The Penguin unlocks once the other four are beaten.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -53,6 +122,16 @@ x-playable: Yes
 
 game: Bejeweled Deluxe (USA) (jak_bj)
 file: Roms/Other/Jakks Pacific TV Games System/Bejeweled Deluxe (USA) (jak_bj)/Bejeweled Deluxe (USA) (jak_bj).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Puzzle
+description:
+  A plug-and-play TV game version of PopCap's Bejeweled Deluxe. The player swaps
+  adjacent gems to line up three or more of the same color. It offers Normal and
+  Timed modes and uses backgrounds, music and interface elements from Bejeweled 2.
+  .
+  The controller has a gem-shaped joystick along with Menu and Hint buttons.
+release: 2008
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -60,6 +139,17 @@ x-playable: Yes
 
 game: Big Buck Hunter Pro (USA) (jak_bbh)
 file: Roms/Other/Jakks Pacific TV Games System/Big Buck Hunter Pro (USA) (jak_bbh)/Big Buck Hunter Pro (USA) (jak_bbh).json
+developer: Super Happy Fun Fun
+publisher: Jakks Pacific
+genre: Shooter;Light Gun
+description:
+  A deluxe Plug It In & Play TV Game version of Play Mechanix's Big Buck Hunter
+  Pro arcade game. It is played with a shotgun-style controller. The player goes
+  on one-trek or three-trek hunts, shooting bucks while avoiding does, and plays
+  bonus minigames along the way.
+  .
+  A two-player version was also sold.
+release: 2009
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -67,6 +157,17 @@ x-playable: Yes
 
 game: Big Buck Safari (USA) (jak_bbsf)
 file: Roms/Other/Jakks Pacific TV Games System/Big Buck Safari (USA) (jak_bbsf)/Big Buck Safari (USA) (jak_bbsf).json
+developer: Super Happy Fun Fun
+publisher: Jakks Pacific
+genre: Shooter;Light Gun
+description:
+  The follow-up to Jakks Pacific's Big Buck Hunter Pro TV game, based on Play
+  Mechanix's Big Buck Safari arcade game. Using a shotgun controller, the player
+  hunts African game such as gemsbok, buffalo and wildebeest over one or three
+  treks, with bonus rounds between hunts.
+  .
+  A two-player version was released at the same time.
+release: 2011
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -74,6 +175,13 @@ x-playable: Yes
 
 game: Blue's Room - Coloring With Blue (USA) (jak_blue)
 file: Roms/Other/Jakks Pacific TV Games System/Blue's Room - Coloring With Blue (USA) (jak_blue)/Blue's Room - Coloring With Blue (USA) (jak_blue).json
+publisher: Jakks Pacific
+genre: Educational;Art
+description:
+  A Plug It In & Play TV Game for young children based on the Nick Jr. series
+  Blue's Room. It has four activities, Coloring Book, Polka Dots, Stamp & Sticker
+  and Doodle Doodle Guess, with 90 pages to color, complete and assemble.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -81,6 +189,17 @@ x-playable: Yes
 
 game: Bob the Builder - Project - Build It (USA) (2006-02-28) (jak_bobbo)
 file: Roms/Other/Jakks Pacific TV Games System/Bob the Builder - Project - Build It (USA) (2006-02-28) (jak_bobbo)/Bob the Builder - Project - Build It (USA) (2006-02-28) (jak_bobbo).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Educational;Compilation
+description:
+  A Plug It In & Play TV Game based on Bob the Builder. The controller has four
+  colored tool buttons, and Bob's hard hat works as a button.
+  .
+  It has six games, each with Normal, Hard and Expert levels: Scrambler's Run,
+  Roley's Bridges, Can We Hear It?, Sunflower Growing, Lofty's Tower and Bob's
+  Rock Dig.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -88,6 +207,17 @@ x-playable: Yes
 
 game: Bob the Builder - Project - Build It (USA) (2006-06-02) (jak_bobb)
 file: Roms/Other/Jakks Pacific TV Games System/Bob the Builder - Project - Build It (USA) (2006-06-02) (jak_bobb)/Bob the Builder - Project - Build It (USA) (2006-06-02) (jak_bobb).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Educational;Compilation
+description:
+  A Plug It In & Play TV Game based on Bob the Builder. The controller has four
+  colored tool buttons, and Bob's hard hat works as a button.
+  .
+  It has six games, each with Normal, Hard and Expert levels: Scrambler's Run,
+  Roley's Bridges, Can We Hear It?, Sunflower Growing, Lofty's Tower and Bob's
+  Rock Dig.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -95,6 +225,15 @@ x-playable: Yes
 
 game: Camp Rock - Guitar Video Game (USA) (jak_camp)
 file: Roms/Other/Jakks Pacific TV Games System/Camp Rock - Guitar Video Game (USA) (jak_camp)/Camp Rock - Guitar Video Game (USA) (jak_camp).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Music;Rhythm
+description:
+  A plug-and-play guitar rhythm game based on the Disney Channel movie Camp Rock,
+  part of Jakks Pacific's deluxe 'g2' TV game line. Players use a guitar-shaped
+  controller and follow on-screen prompts, scoring points for accurately hit
+  notes.
+release: 2008
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -102,6 +241,14 @@ x-playable: Yes
 
 game: Capcom 3-in-1 - 1942, Commando, Ghosts'n Goblins (USA) (jak_capc)
 file: Roms/Other/Jakks Pacific TV Games System/Capcom 3-in-1 - 1942, Commando, Ghosts'n Goblins (USA) (jak_capc)/Capcom 3-in-1 - 1942, Commando, Ghosts'n Goblins (USA) (jak_capc).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Compilation;Action;Shooter
+description:
+  A Plug It In & Play TV Game joystick with three classic Capcom arcade games:
+  1942, Commando and Ghosts'n Goblins. The unit has a GameKey slot, but no GameKey
+  was ever released for it.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -109,6 +256,17 @@ x-playable: Yes
 
 game: Care Bears TV Games (USA) (jak_care)
 file: Roms/Other/Jakks Pacific TV Games System/Care Bears TV Games (USA) (jak_care)/Care Bears TV Games (USA) (jak_care).json
+developer: ImaginEngine
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  A Plug It In & Play TV Game based on the Care Bears, with a rainbow joystick. It
+  has seven games: Friend Bear's Friendship Garden, Love-a-lot Bear's Valentine
+  Chase, Cheer Bear's Melody Maker, Funshine Bear's Picnic Pick-up, Wish Bear's
+  Wishing Train, Bedtime Bear's Star Catch and Champ Bear's Batting Practice.
+  .
+  The unit is GameKey Ready, although no GameKey was released for it.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -116,6 +274,17 @@ x-playable: Yes
 
 game: Cars 2 (USA) (jak_car2)
 file: Roms/Other/Jakks Pacific TV Games System/Cars 2 (USA) (jak_car2)/Cars 2 (USA) (jak_car2).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Racing
+description:
+  A Plug It In & Play racing game based on Disney/Pixar's Cars 2. It is played
+  with a steering-wheel controller that has a key on/off switch, drift buttons and
+  a horn button.
+  .
+  The game has fifteen stages set in Tokyo, Porto Corsa and London, including a
+  tutorial and boss chase stages.
+release: 2011
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -123,6 +292,11 @@ x-playable: Yes
 
 game: Cheetah Girls, The - Passport to Fame (USA) (jak_ctah)
 file: Roms/Other/Jakks Pacific TV Games System/Cheetah Girls, The - Passport to Fame (USA) (jak_ctah)/Cheetah Girls, The - Passport to Fame (USA) (jak_ctah).json
+developer: Handheld Games
+publisher: Jakks Pacific
+description:
+  A Plug It In & Play TV Game based on Disney's The Cheetah Girls.
+release: 2007
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -130,6 +304,13 @@ x-playable: Yes
 
 game: Cinderella - Once Upon a Midnight (USA) (jak_cind)
 file: Roms/Other/Jakks Pacific TV Games System/Cinderella - Once Upon a Midnight (USA) (jak_cind)/Cinderella - Once Upon a Midnight (USA) (jak_cind).json
+developer: Handheld Games
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  A Plug It In & Play TV Game based on Disney's Cinderella. It has four games:
+  Gus' Corn Craze, Dance, Cinderella, Dance!, Carriage Countdown and Memory Magic.
+release: 2007
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -137,6 +318,14 @@ x-playable: Yes
 
 game: Classic Arcade Pinball (USA) (jak_capb)
 file: Roms/Other/Jakks Pacific TV Games System/Classic Arcade Pinball (USA) (jak_capb)/Classic Arcade Pinball (USA) (jak_capb).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Pinball
+description:
+  A Plug It In & Play pinball TV game. The controller has front and top flipper
+  buttons, a plunger and a tilt feature. It has three tables: Paleolithic Pete,
+  Super Star Strike and Skate Scene Pinball.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -144,6 +333,17 @@ x-playable: Yes
 
 game: DC Super Heroes The Watchtower Hero Portal (USA) (jak_dchp)
 file: Roms/Other/Jakks Pacific TV Games System/DC Super Heroes The Watchtower Hero Portal (USA) (jak_dchp)/DC Super Heroes The Watchtower Hero Portal (USA) (jak_dchp).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action;Beat 'em Up
+description:
+  A Hero Portal toys-to-life game featuring DC Comics superheroes. Figures placed
+  in the two 'gateway' slots on the combined controller and portal unit choose the
+  playable heroes. Superman and Batman come in the starter pack, and further
+  figures were sold separately.
+  .
+  The game is a beat 'em up with six stages, each with three mini-game challenges.
+release: 2014
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -151,6 +351,16 @@ x-playable: Yes
 
 game: Disney (USA) (2004-05-28) (jak_diso)
 file: Roms/Other/Jakks Pacific TV Games System/Disney (USA) (2004-05-28) (jak_diso)/Disney (USA) (2004-05-28) (jak_diso).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  The original Disney Plug It In & Play TV Game, a joystick unit with five built-
+  in games based on Disney films: Lion King: Simba and the Tree of Trials (a
+  falling-block puzzle game), Donald's Golf Tournament, Timon to the Rescue,
+  Stitch's Search for Paradise and Aladdin and the 5 Gems of Agrabah (a side-
+  scrolling platformer).
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -158,6 +368,19 @@ x-playable: Yes
 
 game: Disney (USA) (2005-02-08) (jak_disn)
 file: Roms/Other/Jakks Pacific TV Games System/Disney (USA) (2005-02-08) (jak_disn)/Disney (USA) (2005-02-08) (jak_disn).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  The GameKey Ready edition of Jakks Pacific's Disney Plug It In & Play TV Game.
+  It has the same five built-in games: Lion King: Simba and the Tree of Trials (a
+  falling-block puzzle game), Donald's Golf Tournament, Timon to the Rescue,
+  Stitch's Search for Paradise and Aladdin and the 5 Gems of Agrabah (a side-
+  scrolling platformer).
+  .
+  It was sold in a combo pack with a GameKey that added Disney Sports Tennis and
+  Disney Face Chase.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -165,6 +388,18 @@ x-playable: Yes
 
 game: Disney Friends (USA) (jak_disf)
 file: Roms/Other/Jakks Pacific TV Games System/Disney Friends (USA) (jak_disf)/Disney Friends (USA) (jak_disf).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  The sequel to Jakks Pacific's original Disney TV Game, also known as Disney II.
+  It has five built-in games starring Disney characters: Mowgli's Fruit Masher,
+  Goofy's Wise-Acre Farm, Donald's Spinning Top, Uncle Scrooge's Money Bin Escape
+  and Minnie's Cake Factory.
+  .
+  The unit is GameKey Ready, and GameKeys added games such as Disney Sports
+  Bowling and Disney Sports Tennis.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -172,6 +407,14 @@ x-playable: Yes
 
 game: Disney Princess (USA) (jak_dpr)
 file: Roms/Other/Jakks Pacific TV Games System/Disney Princess (USA) (jak_dpr)/Disney Princess (USA) (jak_dpr).json
+developer: 5000ft
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  A GameKey Ready Plug It In & Play TV Game featuring the Disney Princesses. One
+  GameKey was released for it, themed around Snow White and the Seven Dwarfs, with
+  the games Rescue Race and Memory Chase.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -179,6 +422,16 @@ x-playable: Yes
 
 game: Disney Princesses (USA) (jak_dprs)
 file: Roms/Other/Jakks Pacific TV Games System/Disney Princesses (USA) (jak_dprs)/Disney Princesses (USA) (jak_dprs).json
+developer: 5000ft
+publisher: Jakks Pacific
+genre: Board Game;Party
+description:
+  A variant of Jakks Pacific's GameKey Ready Disney Princess TV Game with a
+  slightly different on-screen title. Here the minigames sit inside a board-game
+  front end. The player picks Cinderella, Snow White, Belle or Ariel and collects
+  coins by playing minigames such as Balloon Bounce, Bubble Machine, Memory Pairs
+  and Music Mimic.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -186,6 +439,16 @@ x-playable: Yes
 
 game: Dora the Explorer - Nursery Rhyme Adventure (USA) (jak_dora)
 file: Roms/Other/Jakks Pacific TV Games System/Dora the Explorer - Nursery Rhyme Adventure (USA) (jak_dora)/Dora the Explorer - Nursery Rhyme Adventure (USA) (jak_dora).json
+developer: Handheld Games
+publisher: Jakks Pacific
+genre: Educational;Compilation
+description:
+  Dora the Explorer: Nursery Rhyme Adventure is a GameKey Ready Plug It In & Play
+  TV Game based on the Nick Jr. series. It offers a story mode and individually
+  playable minigames themed on nursery rhymes: Rub-a-Dub-Tub, Pick Pickled
+  Peppers, Itsy Bitsy Spider, Humpty Dumpty Had a Great Fall and Hey Diddle
+  Diddle.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -193,6 +456,19 @@ x-playable: Yes
 
 game: Dora the Explorer - Race to Play Park (USA) (jak_dorr)
 file: Roms/Other/Jakks Pacific TV Games System/Dora the Explorer - Race to Play Park (USA) (jak_dorr)/Dora the Explorer - Race to Play Park (USA) (jak_dorr).json
+developer: Handheld Games
+publisher: Jakks Pacific
+genre: Educational;Board Game
+description:
+  Dora the Explorer: Race to Play Park is a GameKey Ready Plug It In & Play TV
+  Game based on the Nick Jr. series. Its main mode is a board game called Play
+  Park Race, with a Memory Match game before each round. The minigames include
+  Puzzle Bridge Repair, Rainbow Balloon Race, Dig Dig Dig and River Race
+  Adventure.
+  .
+  A GameKey for the unit added Soccer Shootout, Juego de Futbol de Dora and Dora's
+  Star Mountain Adventure.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -200,6 +476,18 @@ x-playable: Yes
 
 game: Dragon Ball Z (USA) (jak_dbz)
 file: Roms/Other/Jakks Pacific TV Games System/Dragon Ball Z (USA) (jak_dbz)/Dragon Ball Z (USA) (jak_dbz).json
+developer: Handheld Games
+publisher: Jakks Pacific
+genre: Compilation;Fighting
+description:
+  A Plug It In & Play TV Game based on Dragon Ball Z, with a joystick shaped like
+  the dragon Shenron. It has three games. Kamehameha Assault is a ki-ball battle
+  for the opponent's Dragon Balls, Buto Retsuden is a one-on-one fighting
+  tournament set at the Cell Games, and Pinball is an objective-based table where
+  the player defeats Frieza-saga enemies.
+  .
+  The unit has a GameKey slot, but no GameKey was released.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -207,6 +495,17 @@ x-playable: Yes
 
 game: DreamWorks Dragons Hero Portal (USA) (jak_ddhp)
 file: Roms/Other/Jakks Pacific TV Games System/DreamWorks Dragons Hero Portal (USA) (jak_ddhp)/DreamWorks Dragons Hero Portal (USA) (jak_ddhp).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Shooter
+description:
+  A Hero Portal toys-to-life game based on DreamWorks' How to Train Your Dragon
+  franchise. Dragon figures placed on the portal base are played in the game.
+  Toothless and Stormfly come in the starter pack.
+  .
+  The game is a horizontal-scrolling shooter with six stages, each with three
+  mini-game challenges, some of which need specific figures.
+release: 2014
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -214,6 +513,15 @@ x-playable: Yes
 
 game: Dreamworks Movie Night (USA) (Program) (jak_dwmno)
 file: Roms/Other/Jakks Pacific TV Games System/Dreamworks Movie Night (USA) (Program) (jak_dwmno)/Dreamworks Movie Night (USA) (Program) (jak_dwmno).json
+developer: Amaze Entertainment
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  DreamWorks Movie Night is an unreleased Jakks Pacific plug-and-play TV game, a
+  compilation of games based on DreamWorks Animation films. It was never
+  manufactured, and only prototype builds survive.
+  .
+  This set is an April 2006 test program build.
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -221,6 +529,15 @@ x-playable: Yes
 
 game: Dreamworks Movie Night (USA) (Proto) (jak_dwmn)
 file: Roms/Other/Jakks Pacific TV Games System/Dreamworks Movie Night (USA) (Proto) (jak_dwmn)/Dreamworks Movie Night (USA) (Proto) (jak_dwmn).json
+developer: Amaze Entertainment
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  DreamWorks Movie Night is an unreleased Jakks Pacific plug-and-play TV game, a
+  compilation of games based on DreamWorks Animation films. It was never
+  manufactured, and only prototype builds survive.
+  .
+  This set is the October 2006 prototype build.
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -228,6 +545,16 @@ x-playable: Yes
 
 game: Duck Commander (USA) (jak_duck)
 file: Roms/Other/Jakks Pacific TV Games System/Duck Commander (USA) (jak_duck)/Duck Commander (USA) (jak_duck).json
+developer: Merge Interactive
+publisher: Jakks Pacific
+genre: Shooter;Light Gun
+description:
+  A Plug It In & Play TV hunting game based on Duck Dynasty and the Duck Commander
+  brand, played with a gun controller. It has three games. Duck Hunt has the
+  player shooting ducks on the ground and in the air, with a reload-free Frenzy
+  mode. In Frog Catchin' the player shoots frogs into a cooler, and in Si's Bad
+  Dream the player shoots oncoming beavers.
+release: 2013
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -235,6 +562,17 @@ x-playable: Yes
 
 game: EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (Rev 1) (easports)
 file: Roms/Other/Jakks Pacific TV Games System/EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (Rev 1) (easports)/EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (Rev 1) (easports).json
+developer: Digital Eclipse
+publisher: Jakks Pacific
+genre: Sports;Compilation
+description:
+  A Sega Genesis-style plug-and-play controller from Jakks Pacific containing
+  ports of two 16-bit EA Sports games. A watch battery saves high scores, and a
+  two-player version was also sold.
+  .
+  This edition contains NHL 95 and FIFA Soccer 96; the fan wiki lists FIFA as a
+  Europe-only inclusion.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -242,6 +580,17 @@ x-playable: Yes
 
 game: EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (easportsa)
 file: Roms/Other/Jakks Pacific TV Games System/EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (easportsa)/EA Sports Classics - NHL 95 & FIFA Soccer 96 (USA) (easportsa).json
+developer: Digital Eclipse
+publisher: Jakks Pacific
+genre: Sports;Compilation
+description:
+  A Sega Genesis-style plug-and-play controller from Jakks Pacific containing
+  ports of two 16-bit EA Sports games. A watch battery saves high scores, and a
+  two-player version was also sold.
+  .
+  This edition contains NHL 95 and FIFA Soccer 96; the fan wiki lists FIFA as a
+  Europe-only inclusion.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -249,6 +598,16 @@ x-playable: Yes
 
 game: EA Sports Classics - NHL 95 & Madden 95 (USA) (easportsu)
 file: Roms/Other/Jakks Pacific TV Games System/EA Sports Classics - NHL 95 & Madden 95 (USA) (easportsu)/EA Sports Classics - NHL 95 & Madden 95 (USA) (easportsu).json
+developer: Digital Eclipse
+publisher: Jakks Pacific
+genre: Sports;Compilation
+description:
+  A Sega Genesis-style plug-and-play controller from Jakks Pacific containing
+  ports of two 16-bit EA Sports games. A watch battery saves high scores, and a
+  two-player version was also sold.
+  .
+  This North American edition contains NHL 95 and Madden NFL 95.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -256,6 +615,17 @@ x-playable: Yes
 
 game: Fantastic Four (USA) (jak_fan4)
 file: Roms/Other/Jakks Pacific TV Games System/Fantastic Four (USA) (jak_fan4)/Fantastic Four (USA) (jak_fan4).json
+developer: Digital Eclipse
+publisher: Jakks Pacific
+genre: Action;Platform
+description:
+  A Plug It In & Play TV Game based on Marvel's Fantastic Four comics, in the
+  style of 8-bit and 16-bit scrolling platform games. Each of the four heroes gets
+  a level made up of four shorter stages, with three difficulty settings and a
+  built-in save feature.
+  .
+  The unit has a GameKey slot, but no GameKeys were released for it.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -263,6 +633,14 @@ x-playable: Yes
 
 game: Go, Diego, Go! Rainforest Animal Rescue (USA) (jak_gdg)
 file: Roms/Other/Jakks Pacific TV Games System/Go, Diego, Go! Rainforest Animal Rescue (USA) (jak_gdg)/Go, Diego, Go! Rainforest Animal Rescue (USA) (jak_gdg).json
+developer: 1st Playable Productions
+publisher: Jakks Pacific
+genre: Educational;Compilation
+description:
+  A Plug It In & Play TV Game based on the Nick Jr. series Go, Diego, Go! It has
+  four games: Operation: Save the Babies!, Animal Tracker, River Rescue and Eat
+  Up, Animals!
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -270,6 +648,15 @@ x-playable: Yes
 
 game: Golden Tee Golf (USA) (jak_gtg)
 file: Roms/Other/Jakks Pacific TV Games System/Golden Tee Golf (USA) (jak_gtg)/Golden Tee Golf (USA) (jak_gtg).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Sports
+description:
+  A Plug It In & Play golf game based on the Golden Tee Golf arcade series, played
+  with a trackball: the player pulls back and pushes forward to swing. It has
+  three courses, Palm Springs Desert Course, The Golf Course at Cumberland and
+  Coral Vista Country Club, and rounds of 18 holes or the front or back nine.
+release: 2011
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -277,6 +664,12 @@ x-playable: Yes
 
 game: Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2)
 file: Roms/Other/Jakks Pacific TV Games System/Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2)/Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2).json
+developer: HotGen
+publisher: Jakks Pacific
+description:
+  A Hannah Montana plug-and-play unit from Jakks Pacific's deluxe 'g2' TV game
+  line, marketed as an all-in-one video game.
+release: 2008
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -284,6 +677,12 @@ x-playable: Yes
 
 game: Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA) (jak_hmhsm)
 file: Roms/Other/Jakks Pacific TV Games System/Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA) (jak_hmhsm)/Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA) (jak_hmhsm).json
+developer: HotGen
+publisher: Jakks Pacific
+description:
+  A two-in-one plug-and-play unit from Jakks Pacific's deluxe 'g2' TV game line,
+  combining Hannah Montana and High School Musical games behind a shared menu.
+release: 2008
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -291,6 +690,18 @@ x-playable: Yes
 
 game: Hannah Montana Pop Tour - Guitar Video Game (USA) (jak_hmpt)
 file: Roms/Other/Jakks Pacific TV Games System/Hannah Montana Pop Tour - Guitar Video Game (USA) (jak_hmpt)/Hannah Montana Pop Tour - Guitar Video Game (USA) (jak_hmpt).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Music;Rhythm
+description:
+  Hannah Montana: Pop Tour is a deluxe plug-and-play unit from Jakks Pacific's g2
+  (Gaming Generation) line, played with a guitar-shaped controller. In the style
+  of Guitar Hero, the player tours a series of cities and plays along to songs,
+  unlocking new cities and songs as they progress.
+  .
+  Ten Hannah Montana songs are built in, including "The Best of Both Worlds",
+  "Nobody's Perfect", "Life's What You Make It" and "Rock Star".
+release: 2008
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -298,6 +709,14 @@ x-playable: Yes
 
 game: High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2)
 file: Roms/Other/Jakks Pacific TV Games System/High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2)/High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2).json
+developer: HotGen
+publisher: Jakks Pacific
+description:
+  High School Musical G2 Deluxe: All in One is a plug-and-play TV game based on
+  Disney's High School Musical, released as part of Jakks Pacific's g2 (Gaming
+  Generation) line of deluxe units. The game connects directly to a television and
+  needs no separate console.
+release: 2008
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -305,6 +724,18 @@ x-playable: Yes
 
 game: Justice League (USA) (jak_just)
 file: Roms/Other/Jakks Pacific TV Games System/Justice League (USA) (jak_just)/Justice League (USA) (jak_just).json
+developer: Taniko
+publisher: Jakks Pacific
+genre: Action;Compilation
+description:
+  Justice League is a Plug It In & Play TV Games unit from Jakks Pacific based on
+  the DC Comics superhero team. It contains five built-in games: Assault on the
+  Watchtower, War World Challenge, Flight to OA, Imperium Crisis and Apokolips
+  Skies.
+  .
+  This GameKey-ready version has a GameKey slot, but no GameKeys were ever
+  released for it.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -312,6 +743,19 @@ x-playable: Yes
 
 game: Mortal Kombat (USA) (jak_mk)
 file: Roms/Other/Jakks Pacific TV Games System/Mortal Kombat (USA) (jak_mk)/Mortal Kombat (USA) (jak_mk).json
+developer: Digital Eclipse
+publisher: Jakks Pacific
+genre: Fighting
+description:
+  This is a Jakks Pacific Plug It In & Play TV Games version of the original
+  Mortal Kombat arcade game. It was ported by Digital Eclipse to the unit's
+  Sunplus SPG240 chip. To fit the hardware, the characters are drawn smaller and
+  the backgrounds are simpler than in the arcade original.
+  .
+  The controller has a D-pad and five buttons, and two units can be linked with a
+  cable for two-player matches. It was one of the few TV Games units rated M by
+  the ESRB.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -319,6 +763,17 @@ x-playable: Yes
 
 game: Ms. Pac-Man Collection 5-in-1 (USA) (jak_mpac)
 file: Roms/Other/Jakks Pacific TV Games System/Ms. Pac-Man Collection 5-in-1 (USA) (jak_mpac)/Ms. Pac-Man Collection 5-in-1 (USA) (jak_mpac).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Compilation;Arcade
+description:
+  This is the GameKey-ready version of Jakks Pacific's Namco Ms. Pac-Man Plug It
+  In & Play TV Games joystick. It contains five Namco arcade games: Ms. Pac-Man,
+  Pole Position, Galaga, Xevious and Mappy.
+  .
+  The GameKey slot accepts add-on keys that add games such as Dig Dug, New
+  Rally-X, Rally-X, Pac-Man and Bosconian.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -326,6 +781,18 @@ x-playable: Yes
 
 game: Ms. Pac-Man Collection 7-in-1 (USA) (jak_mpacw)
 file: Roms/Other/Jakks Pacific TV Games System/Ms. Pac-Man Collection 7-in-1 (USA) (jak_mpacw)/Ms. Pac-Man Collection 7-in-1 (USA) (jak_mpacw).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Compilation;Arcade
+description:
+  This is the wireless edition of Jakks Pacific's Namco Ms. Pac-Man TV game. The
+  joystick unit detaches from a magnetized base, and only the base is cabled to
+  the TV. It contains seven Namco arcade games: Ms. Pac-Man, Galaga, Pole
+  Position, Xevious, Mappy, New Rally-X and Bosconian.
+  .
+  Games are chosen by twisting the joystick through the menu, and high scores can
+  be erased from the options.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -333,6 +800,19 @@ x-playable: Yes
 
 game: Nicktoons (USA) (jak_nick)
 file: Roms/Other/Jakks Pacific TV Games System/Nicktoons (USA) (jak_nick)/Nicktoons (USA) (jak_nick).json
+developer: Handheld Games
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Nicktoons is a GameKey-ready Plug It In & Play TV Games unit from Jakks Pacific
+  featuring Nickelodeon characters. It contains five games: The Fairly OddParents:
+  Channel Chasers, SpongeBob SquarePants: Delivery Service, Rocket Power: Downhill
+  Skateboarding, Jimmy Neutron: A Beautiful Mine and SpongeBob SquarePants: Kash
+  Dash.
+  .
+  A GameKey sold separately added two more games, Nicktoons Volleyball and a mini-
+  golf game.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -340,6 +820,14 @@ x-playable: Yes
 
 game: Phineas and Ferb - Best Game Ever! (USA) (jak_pf)
 file: Roms/Other/Jakks Pacific TV Games System/Phineas and Ferb - Best Game Ever! (USA) (jak_pf)/Phineas and Ferb - Best Game Ever! (USA) (jak_pf).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Phineas and Ferb: Best Game Ever! is a Jakks Pacific TV Motion Game played with
+  a motion-sensing controller that has a wrist strap. It contains four games: a
+  racing game, a golf game called Put That Putter Away, the shooter Blimp Buster,
+  and the side-scrolling platformer Platypus Panic.
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -347,6 +835,14 @@ x-playable: Yes
 
 game: Power Rangers Force In Time (USA) (jak_prft)
 file: Roms/Other/Jakks Pacific TV Games System/Power Rangers Force In Time (USA) (jak_prft)/Power Rangers Force In Time (USA) (jak_prft).json
+developer: Santa Cruz Games
+publisher: Jakks Pacific
+genre: Action
+description:
+  Power Rangers: Force in Time is a Jakks Pacific TV Motion Game, played with a
+  motion-sensing controller, in which the player runs down a road fighting enemies
+  as a Power Ranger.
+release: 2009
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -354,6 +850,18 @@ x-playable: Yes
 
 game: Power Rangers Super Megaforce Hero Portal (USA) (jak_prhp)
 file: Roms/Other/Jakks Pacific TV Games System/Power Rangers Super Megaforce Hero Portal (USA) (jak_prhp)/Power Rangers Super Megaforce Hero Portal (USA) (jak_prhp).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action
+description:
+  Power Rangers Super Megaforce: Legendary Power is a plug-and-play Hero Portal
+  game from Jakks Pacific. In the style of Skylanders, toy figures placed on the
+  portal base become the player's character. The starter pack includes the Red and
+  Blue Rangers, and booster packs added further Rangers.
+  .
+  The game has six stages, starting with "Vekar Strikes!" and ending with "To
+  Defeat an Emperor".
+release: 2014
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -361,6 +869,14 @@ x-playable: Yes
 
 game: Price Is Right, The (USA) (jak_tpir)
 file: Roms/Other/Jakks Pacific TV Games System/Price Is Right, The (USA) (jak_tpir)/Price Is Right, The (USA) (jak_tpir).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Game Show
+description:
+  The Price Is Right is a Jakks Pacific plug-and-play TV game based on the long-
+  running game show, featuring host Drew Carey. It includes pricing games such as
+  Plinko, along with the big wheel and the Showcase Showdown.
+release: 2009
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -368,6 +884,18 @@ x-playable: Yes
 
 game: Scooby-Doo! and the Mystery of the Castle (USA) (jak_sdoo)
 file: Roms/Other/Jakks Pacific TV Games System/Scooby-Doo! and the Mystery of the Castle (USA) (jak_sdoo)/Scooby-Doo! and the Mystery of the Castle (USA) (jak_sdoo).json
+developer: Jolliford Management
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Scooby-Doo! and the Mystery of the Castle is a Jakks Pacific Plug It In & Play
+  TV Games unit with a controller shaped like the Mystery Machine. Its five games
+  form chapters of one story: Race to Fontecastello, The River of Frights,
+  Searching the Castle, The Mysterious Doors and The Dungeons of Fontecastello.
+  .
+  The unit was made in a GameKey-ready version (2005) and a standard version
+  (2006), but no GameKeys were released for it.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -375,6 +903,18 @@ x-playable: Yes
 
 game: Sing Scene Pop (USA) (jak_sspop)
 file: Roms/Other/Jakks Pacific TV Games System/Sing Scene Pop (USA) (jak_sspop)/Sing Scene Pop (USA) (jak_sspop).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Music;Karaoke
+description:
+  Sing Scene Pop is a Jakks Pacific plug-and-play karaoke game with a microphone.
+  Lyrics scroll along the bottom of the TV, and the player scores points for pitch
+  and lyric accuracy.
+  .
+  It has about 20 licensed pop songs by artists including Rihanna, Fergie, Katy
+  Perry, Fall Out Boy, Alicia Keys and Taylor Swift. A companion Sing Scene
+  Country unit was also released.
+release: 2009
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -382,6 +922,18 @@ x-playable: Yes
 
 game: Spider-Man (USA) (New Stick) (jak_spdmoa)
 file: Roms/Other/Jakks Pacific TV Games System/Spider-Man (USA) (New Stick) (jak_spdmoa)/Spider-Man (USA) (New Stick) (jak_spdmoa).json
+developer: Digital Eclipse
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Spider-Man is a Jakks Pacific Plug It In & Play TV Games unit with five built-in
+  games. The main game is Streets of the City, a platformer that ends in battles
+  with Rhino, Scorpion, Electro and the Green Goblin. The other four are Spider
+  Training, Venom's Vindication, Escape from the Sewers and Vulture's Venture.
+  .
+  This is one of the two earlier releases, built on SPG110 hardware without a
+  GameKey slot; this set is the newer-style joystick.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -389,6 +941,18 @@ x-playable: Yes
 
 game: Spider-Man (USA) (Old Stick) (jak_spdmo)
 file: Roms/Other/Jakks Pacific TV Games System/Spider-Man (USA) (Old Stick) (jak_spdmo)/Spider-Man (USA) (Old Stick) (jak_spdmo).json
+developer: Digital Eclipse
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Spider-Man is a Jakks Pacific Plug It In & Play TV Games unit with five built-in
+  games. The main game is Streets of the City, a platformer that ends in battles
+  with Rhino, Scorpion, Electro and the Green Goblin. The other four are Spider
+  Training, Venom's Vindication, Escape from the Sewers and Vulture's Venture.
+  .
+  This is one of the two earlier releases, built on SPG110 hardware without a
+  GameKey slot; this set is the original-style joystick.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -396,6 +960,18 @@ x-playable: Yes
 
 game: Spider-Man (USA) (jak_spdm)
 file: Roms/Other/Jakks Pacific TV Games System/Spider-Man (USA) (jak_spdm)/Spider-Man (USA) (jak_spdm).json
+developer: Digital Eclipse
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Spider-Man is a Jakks Pacific Plug It In & Play TV Games unit with five built-in
+  games. The main game is Streets of the City, a platformer that ends in battles
+  with Rhino, Scorpion, Electro and the Green Goblin. The other four are Spider
+  Training, Venom's Vindication, Escape from the Sewers and Vulture's Venture.
+  .
+  This is the later GameKey-ready version on SPG240 hardware. It was not sold
+  separately; it came only in the Spider-Man Super GameKey Combo Pack.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -403,6 +979,16 @@ x-playable: Yes
 
 game: Spider-Man Web Master (USA) (jak_smwm)
 file: Roms/Other/Jakks Pacific TV Games System/Spider-Man Web Master (USA) (jak_smwm)/Spider-Man Web Master (USA) (jak_smwm).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action
+description:
+  Spider-Man: Web Master is a Jakks Pacific TV Motion Game played with a web-
+  slinging controller worn on the arm. The controller has a wrist strap, A and B
+  buttons and a D-pad. Spider-Man faces Rhino, Vulture, Mysterio and the Green
+  Goblin, and each villain has three stages: Train Run, Barrage Blast and Rooftop
+  Chase.
+release: 2009
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -410,6 +996,18 @@ x-playable: Yes
 
 game: SpongeBob SquarePants - The Fry Cook Games (USA) (jak_sbfc)
 file: Roms/Other/Jakks Pacific TV Games System/SpongeBob SquarePants - The Fry Cook Games (USA) (jak_sbfc)/SpongeBob SquarePants - The Fry Cook Games (USA) (jak_sbfc).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Sports;Compilation
+description:
+  SpongeBob SquarePants: The Fry Cook Games is a GameKey-ready Jakks Pacific Plug
+  It In & Play TV Games unit based on the episode of the same name. The controller
+  is shaped like SpongeBob's face, and his nose is the joystick. Like a multi-
+  event sports game, it has nine events, including Grill Skating, Air Patty,
+  Pickle Barrel Dash, Jelly Flop and Deep Sea Diving.
+  .
+  A GameKey released later added two games, Sponge Pop and Snowball Showdown.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -417,6 +1015,19 @@ x-playable: Yes
 
 game: SpongeBob SquarePants Bikini Bottom 500 (USA) (jak_s500)
 file: Roms/Other/Jakks Pacific TV Games System/SpongeBob SquarePants Bikini Bottom 500 (USA) (jak_s500)/SpongeBob SquarePants Bikini Bottom 500 (USA) (jak_s500).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Racing
+description:
+  SpongeBob SquarePants Bikini Bottom 500 is a Jakks Pacific TV Motion Game. It is
+  a kart-style racing game steered by tilting the motion controller. It has
+  fifteen races, three each in Goo Lagoon, Jellyfish Fields, Bikini Bottom,
+  Sulphur Fields and Kelp Forest, with weapons, obstacles and motion-triggered
+  events.
+  .
+  The playable characters include SpongeBob, Patrick, Sandy, Squidward, Mr. Krabs
+  and Plankton.
+release: 2009
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -424,6 +1035,18 @@ x-playable: Yes
 
 game: SpongeBob SquarePants Jellyfish Dodge (USA) (jak_sbjd)
 file: Roms/Other/Jakks Pacific TV Games System/SpongeBob SquarePants Jellyfish Dodge (USA) (jak_sbjd)/SpongeBob SquarePants Jellyfish Dodge (USA) (jak_sbjd).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action;Compilation
+description:
+  SpongeBob SquarePants: Jellyfish Dodge is a Jakks Pacific Plug It In & Play TV
+  Games unit with four games: Jellyfish Dodge, Guide n' Collide, Snowball Showdown
+  and Sponge Pop. Jellyfish Dodge and Guide n' Collide each have four themed
+  areas, from Jellyfish Fields to Rock Bottom.
+  .
+  Snowball Showdown and Sponge Pop first appeared on the SpongeBob GameKey. The
+  unit was re-released in later years, including a touchpad version.
+release: 2007
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -431,6 +1054,16 @@ x-playable: Yes
 
 game: Star Wars - Original Trilogy (USA) (jak_swot)
 file: Roms/Other/Jakks Pacific TV Games System/Star Wars - Original Trilogy (USA) (jak_swot)/Star Wars - Original Trilogy (USA) (jak_swot).json
+developer: Amaze Entertainment
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Star Wars: Original Trilogy is a Jakks Pacific Plug It In & Play TV Games unit
+  with a joystick shaped like the Millennium Falcon. It contains four games set in
+  Episodes IV to VI: Lightsaber Duel, a 2D lightsaber fighting game; Red Leader, a
+  vertically scrolling X-wing shooter; Assault on Hoth, a turret game against
+  Imperial walkers; and Battle of Endor.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -438,6 +1071,16 @@ x-playable: Yes
 
 game: Star Wars - Revenge of the Sith (USA) (Proto) (jak_sithp)
 file: Roms/Other/Jakks Pacific TV Games System/Star Wars - Revenge of the Sith (USA) (Proto) (jak_sithp)/Star Wars - Revenge of the Sith (USA) (Proto) (jak_sithp).json
+developer: Griptonite Games
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Star Wars: Revenge of the Sith is a Jakks Pacific Plug It In & Play TV Games
+  unit based on Episode III, with a Darth Vader-themed controller. It contains
+  five games: Droid Invasion, a Breakout-style game; Coruscant Attack, a
+  starfighter shooter; Grievous Onslaught; Gunship Battle; and Utapau Chase.
+  .
+  This set is a pre-release prototype of the GameKey-ready unit.
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -445,6 +1088,18 @@ x-playable: Yes
 
 game: Star Wars - Revenge of the Sith (USA) (jak_sith)
 file: Roms/Other/Jakks Pacific TV Games System/Star Wars - Revenge of the Sith (USA) (jak_sith)/Star Wars - Revenge of the Sith (USA) (jak_sith).json
+developer: Griptonite Games
+publisher: Jakks Pacific
+genre: Compilation;Action
+description:
+  Star Wars: Revenge of the Sith is a Jakks Pacific Plug It In & Play TV Games
+  unit based on Episode III, with a Darth Vader-themed controller. It contains
+  five games: Droid Invasion, a Breakout-style game; Coruscant Attack, a
+  starfighter shooter; Grievous Onslaught; Gunship Battle; and Utapau Chase.
+  .
+  The unit is GameKey-ready. Limited-edition controllers themed after General
+  Grievous, Yoda and R2-D2 were released later.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -452,6 +1107,14 @@ x-playable: Yes
 
 game: Star Wars Blaster Strike (USA) (jak_swbstrik)
 file: Roms/Other/Jakks Pacific TV Games System/Star Wars Blaster Strike (USA) (jak_swbstrik)/Star Wars Blaster Strike (USA) (jak_swbstrik).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Shooter;Light Gun
+description:
+  Star Wars Blaster Strike is a Jakks Pacific plug-and-play shooting game played
+  with a blaster-shaped controller. It is based on the original Star Wars trilogy
+  and has nine missions.
+release: 2015
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -459,6 +1122,18 @@ x-playable: Yes
 
 game: Star Wars Clone Trooper (USA) (jak_swc)
 file: Roms/Other/Jakks Pacific TV Games System/Star Wars Clone Trooper (USA) (jak_swc)/Star Wars Clone Trooper (USA) (jak_swc).json
+developer: Merge Interactive
+publisher: Jakks Pacific
+genre: Shooter;Light Gun
+description:
+  Star Wars Clone Trooper is a Jakks Pacific plug-and-play rail shooter played
+  with a clone trooper blaster controller. The player shoots battle droids and
+  shield generators and fights bosses such as Count Dooku, in locations including
+  Geonosis, Kamino and Felucia.
+  .
+  It is a different product from Tiger Electronics' earlier Star Wars Clone
+  Trooper Blaster Game.
+release: 2013
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -466,6 +1141,18 @@ x-playable: Yes
 
 game: Teenage Mutant Ninja Turtles Hero Portal (USA) (jak_tmnthp)
 file: Roms/Other/Jakks Pacific TV Games System/Teenage Mutant Ninja Turtles Hero Portal (USA) (jak_tmnthp)/Teenage Mutant Ninja Turtles Hero Portal (USA) (jak_tmnthp).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action;Beat 'em Up
+description:
+  Teenage Mutant Ninja Turtles: Heroes in a Half Shell is a plug-and-play Hero
+  Portal game from Jakks Pacific. Toy figures placed on the portal base select the
+  playable character. It is a beat 'em up with six stages, each with three mini-
+  game challenges, and some mini-games need a specific figure.
+  .
+  The starter pack includes Raphael and Leonardo, and figure packs added
+  Donatello, Michelangelo, Casey Jones and Splinter.
+release: 2014
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -473,6 +1160,12 @@ x-playable: Yes
 
 game: Tele-Doodle (USA) (jak_dood)
 file: Roms/Other/Jakks Pacific TV Games System/Tele-Doodle (USA) (jak_dood)/Tele-Doodle (USA) (jak_dood).json
+publisher: Jakks Pacific
+genre: Art
+description:
+  Tele-Doodle is a Jakks Pacific Plug It In & Play TV Games drawing toy for
+  children. It lets kids draw and doodle on the television screen.
+release: 2004
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -480,6 +1173,21 @@ x-playable: Yes
 
 game: Thomas & Friends - Right on Time (UK) (jak_thomp)
 file: Roms/Other/Jakks Pacific TV Games System/Thomas & Friends - Right on Time (UK) (jak_thomp)/Thomas & Friends - Right on Time (UK) (jak_thomp).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action
+description:
+  Thomas & Friends: Right on Time is a Jakks Pacific Plug It In & Play TV Games
+  unit shaped like Thomas the Tank Engine, with his funnel as the joystick. On the
+  Island of Sodor, the player does jobs for Sir Topham Hatt before a party, such
+  as catching runaway diesels, delivering cargo and bringing coal to stranded
+  engines.
+  .
+  Thomas, James, Percy, Emily and Molly are playable. Tickets collected along the
+  way unlock other engines.
+  .
+  This is the UK PAL version, which has different voices from the US release.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -487,6 +1195,19 @@ x-playable: Yes
 
 game: Thomas & Friends - Right on Time (USA) (jak_thom)
 file: Roms/Other/Jakks Pacific TV Games System/Thomas & Friends - Right on Time (USA) (jak_thom)/Thomas & Friends - Right on Time (USA) (jak_thom).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action
+description:
+  Thomas & Friends: Right on Time is a Jakks Pacific Plug It In & Play TV Games
+  unit shaped like Thomas the Tank Engine, with his funnel as the joystick. On the
+  Island of Sodor, the player does jobs for Sir Topham Hatt before a party, such
+  as catching runaway diesels, delivering cargo and bringing coal to stranded
+  engines.
+  .
+  Thomas, James, Percy, Emily and Molly are playable. Tickets collected along the
+  way unlock other engines.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -494,6 +1215,14 @@ x-playable: Yes
 
 game: Tinker Bell and the Lost Treasure (USA) (jak_tink)
 file: Roms/Other/Jakks Pacific TV Games System/Tinker Bell and the Lost Treasure (USA) (jak_tink)/Tinker Bell and the Lost Treasure (USA) (jak_tink).json
+developer: Santa Cruz Games
+publisher: Jakks Pacific
+genre: Action
+description:
+  Disney Fairies: Tinker Bell and the Lost Treasure is a Jakks Pacific TV Motion
+  Game based on the Disney film. It is played with a wand-shaped motion controller
+  and has 11 levels with different styles of play.
+release: 2009
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -501,6 +1230,15 @@ x-playable: Yes
 
 game: Toy Story - Toys on the Move (USA) (jak_totm)
 file: Roms/Other/Jakks Pacific TV Games System/Toy Story - Toys on the Move (USA) (jak_totm)/Toy Story - Toys on the Move (USA) (jak_totm).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Racing
+description:
+  Toy Story: Toys on the Move! is a Jakks Pacific TV Motion Game with three games.
+  In Rolling Patroling, Buzz Lightyear rolls on a tennis ball to collect stars
+  before time runs out. In Giddy Up & Go!, Woody rides Bullseye. In Backyard Dash,
+  Woody on Bullseye races Buzz on RC.
+release: 2010
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -508,6 +1246,16 @@ x-playable: Yes
 
 game: Toy Story Mania (USA) (jak_tsm)
 file: Roms/Other/Jakks Pacific TV Games System/Toy Story Mania (USA) (jak_tsm)/Toy Story Mania (USA) (jak_tsm).json
+developer: Schell Games
+publisher: Jakks Pacific
+genre: Shooter;Light Gun
+description:
+  Toy Story Mania is a Jakks Pacific point-and-shoot TV game based on the Disney
+  theme park ride. It came with 3D glasses. After a target-practice warm-up, it
+  offers five shooting-gallery games: Hamm & Eggs, Bo Peep's Baaa-loon Pop, Green
+  Army Men Shoot Camp, Buzz Lightyear's Flying Tossers and Woody's Rootin' Tootin'
+  Shootin' Gallery.
+release: 2010
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -515,6 +1263,15 @@ x-playable: Yes
 
 game: Triple Header Sports (USA) (jak_ths)
 file: Roms/Other/Jakks Pacific TV Games System/Triple Header Sports (USA) (jak_ths)/Triple Header Sports (USA) (jak_ths).json
+developer: Super Happy Fun Fun
+publisher: Jakks Pacific
+genre: Sports
+description:
+  Triple Header Sports is a Jakks Pacific TV Motion Game with three sports,
+  bowling, tennis and golf, plus some mini-games. The motion controller has a
+  wrist strap and a different attachment for each sport, and an inline breakaway
+  connector protects the TV if the cable is pulled tight. Players can create their
+  own characters or use a random one.
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -522,6 +1279,16 @@ x-playable: Yes
 
 game: Ultimotion - Disney Fairies Sleeping Beauty & TinkerBell (USA) (jak_umdf)
 file: Roms/Other/Jakks Pacific TV Games System/Ultimotion - Disney Fairies Sleeping Beauty & TinkerBell (USA) (jak_umdf)/Ultimotion - Disney Fairies Sleeping Beauty & TinkerBell (USA) (jak_umdf).json
+developer: Handheld Games
+publisher: Jakks Pacific
+genre: Compilation
+description:
+  This Ultimotion unit from Jakks Pacific is a motion-controlled TV game with six
+  Disney games and controller attachments. The Sleeping Beauty games are Dancing
+  Like a Princess, Daring Escape and Magical Music. The Disney Fairies games are
+  Find Your Fairy Talent, an Iridessa night-time game and Tinker Bell's Fairy
+  Flight.
+release: 2008
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -529,6 +1296,16 @@ x-playable: Yes
 
 game: WWE (USA) (jak_wwe)
 file: Roms/Other/Jakks Pacific TV Games System/WWE (USA) (jak_wwe)/WWE (USA) (jak_wwe).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Fighting;Wrestling
+description:
+  WWE is a GameKey-ready Jakks Pacific Plug It In & Play TV Games wrestling game.
+  The player picks a WWE superstar and wrestles in exhibition, championship, tag
+  team, survival or tournament modes.
+  .
+  No GameKeys were released for this unit.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -536,6 +1313,15 @@ x-playable: Yes
 
 game: Walking Dead, The - Battleground (USA) (jak_wdbg)
 file: Roms/Other/Jakks Pacific TV Games System/Walking Dead, The - Battleground (USA) (jak_wdbg)/Walking Dead, The - Battleground (USA) (jak_wdbg).json
+developer: Super Happy Fun Fun
+publisher: Jakks Pacific
+genre: Shooter;Light Gun
+description:
+  The Walking Dead: Battleground is a Jakks Pacific plug-and-play shooting game
+  based on AMC's The Walking Dead, and the sequel to The Walking Dead: Zombie
+  Hunter. It is played with a shotgun-style controller and sensor bar, and a
+  Walmart-exclusive crossbow-shaped version was also sold.
+release: 2014
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -543,6 +1329,16 @@ x-playable: Yes
 
 game: Walking Dead, The - Zombie Hunter (USA) (jak_wdzh)
 file: Roms/Other/Jakks Pacific TV Games System/Walking Dead, The - Zombie Hunter (USA) (jak_wdzh)/Walking Dead, The - Zombie Hunter (USA) (jak_wdzh).json
+developer: Merge Interactive
+publisher: Jakks Pacific
+genre: Shooter;Light Gun
+description:
+  The Walking Dead: Zombie Hunter is a Jakks Pacific plug-and-play shooting game
+  based on AMC's The Walking Dead, played with a shotgun-shaped controller. It has
+  three modes. Story Mode spans seven stages, Horde Mode is a survival mode
+  against endless zombies, and Free Play replays scenes already reached in the
+  story.
+release: 2012
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -550,6 +1346,14 @@ x-playable: Yes
 
 game: Wall-E (USA) (jak_wall)
 file: Roms/Other/Jakks Pacific TV Games System/Wall-E (USA) (jak_wall)/Wall-E (USA) (jak_wall).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Action;Compilation
+description:
+  WALL-E is a Jakks Pacific Plug It In & Play TV Games unit based on the
+  Disney/Pixar film. It has four game modes: Trash Dash, Solar Solver, Earth World
+  Map and Axiom Adventure.
+release: 2008
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -557,6 +1361,18 @@ x-playable: Yes
 
 game: Wheel of Fortune (USA) (jak_wof)
 file: Roms/Other/Jakks Pacific TV Games System/Wheel of Fortune (USA) (jak_wof)/Wheel of Fortune (USA) (jak_wof).json
+developer: HotGen
+publisher: Jakks Pacific
+genre: Game Show;Puzzle
+description:
+  Wheel of Fortune is a Jakks Pacific Plug It In & Play TV Games version of the
+  game show. The controller has a real spinning wheel, and a button gives a random
+  spin instead. It has Gameshow, Endurance and Multiplayer modes for up to three
+  players, three difficulty levels, and 720 puzzles in 35 categories.
+  .
+  This unit is GameKey-ready, but no GameKeys were released for it. A Second
+  Edition followed in 2006.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -564,6 +1380,15 @@ x-playable: Yes
 
 game: Winnie the Pooh - Piglet's Special Day (USA) (jak_pooh)
 file: Roms/Other/Jakks Pacific TV Games System/Winnie the Pooh - Piglet's Special Day (USA) (jak_pooh)/Winnie the Pooh - Piglet's Special Day (USA) (jak_pooh).json
+developer: Backbone Entertainment
+publisher: Jakks Pacific
+genre: Educational;Compilation
+description:
+  Winnie the Pooh: Piglet's Special Day is a GameKey-ready Jakks Pacific Plug It
+  In & Play TV Games unit for young children. Its joystick is shaped like a honey
+  pot, with Pooh's head as the action button. Pooh cheers up Piglet through six
+  games: Pooh's Music Corner, Rabbit's Birthday Surprise, Light Tag, Butterfly
+  Catch, Rabbit's Garden and Pooh's Picnic Fun.
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -571,6 +1396,11 @@ x-playable: Yes
 
 game: X-Men - Mutant Reign (USA) (Proto) (jak_xmenp)
 file: Roms/Other/Jakks Pacific TV Games System/X-Men - Mutant Reign (USA) (Proto) (jak_xmenp)/X-Men - Mutant Reign (USA) (Proto) (jak_xmenp).json
+developer: Amaze Entertainment
+publisher: Jakks Pacific
+description:
+  X-Men: Mutant Reign is a Jakks Pacific Plug It In & Play TV Games unit based on
+  Marvel's X-Men. This set is a prototype of the game.
 players: 1
 x-co-op: No
 x-playable: Yes

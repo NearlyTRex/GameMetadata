@@ -5073,6 +5073,17 @@ x-playable: Yes
 
 game: Marvel vs. Capcom Fighting Collection - Arcade Classics (USA)
 file: Roms/Nintendo/Nintendo Switch/Marvel vs. Capcom Fighting Collection - Arcade Classics (USA)/Marvel vs. Capcom Fighting Collection - Arcade Classics (USA).json
+developer: Capcom
+publisher: Capcom
+genre: Fighting;Compilation
+description:
+  A collection of seven Capcom arcade games featuring Marvel characters: X-Men:
+  Children of the Atom, Marvel Super Heroes, X-Men vs. Street Fighter, Marvel
+  Super Heroes vs. Street Fighter, Marvel vs. Capcom: Clash of Super Heroes,
+  Marvel vs. Capcom 2: New Age of Heroes and the beat 'em up The Punisher. It adds
+  online play with rollback netcode, a training mode and a gallery of art and
+  music.
+release: 2024-09-12
 players: 1
 assets.boxfront: BoxFront/Marvel vs. Capcom Fighting Collection - Arcade Classics (USA).jpg
 assets.boxback: BoxBack/Marvel vs. Capcom Fighting Collection - Arcade Classics (USA).jpg
@@ -7323,6 +7334,24 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Sid Meier's Civilization VII (USA)
+file: Roms/Nintendo/Nintendo Switch/Sid Meier's Civilization VII (USA)/Sid Meier's Civilization VII (USA).json
+developer: Firaxis Games
+publisher: 2K
+genre: Strategy
+description:
+  Build an empire to stand the test of time. Lead a civilization from its first
+  settlement through the Antiquity, Exploration and Modern Ages, choosing new
+  civilizations as history unfolds, and win through science, culture, military
+  might or economic power.
+release: 2025-02-11
+players: 6
+assets.boxfront: BoxFront/Sid Meier's Civilization VII (USA).jpg
+assets.boxback: BoxBack/Sid Meier's Civilization VII (USA).jpg
+x-co-op: No
+x-playable: Yes
+
+
 game: Slime-san Superslime Edition (USA)
 file: Roms/Nintendo/Nintendo Switch/Slime-san Superslime Edition (USA)/Slime-san Superslime Edition (USA).json
 developer: Fabraz
@@ -7770,6 +7799,16 @@ x-playable: Yes
 
 game: Suikoden I and II HD Remaster (USA)
 file: Roms/Nintendo/Nintendo Switch/Suikoden I and II HD Remaster (USA)/Suikoden I and II HD Remaster (USA).json
+developer: Konami
+publisher: Konami
+genre: Role-Playing
+description:
+  An HD remaster of the first two Suikoden role-playing games, Gate Rune and Dunan
+  Unification Wars. Each story follows a young leader who gathers the 108 Stars of
+  Destiny and builds a castle headquarters in a war against a corrupt empire or
+  invading kingdom. The remaster has updated backgrounds and effects, a faster
+  battle speed, auto-save and a gallery.
+release: 2025-03-06
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -9112,6 +9151,16 @@ x-playable: Yes
 
 game: Ys Memoire - The Oath in Felghana (USA)
 file: Roms/Nintendo/Nintendo Switch/Ys Memoire - The Oath in Felghana (USA)/Ys Memoire - The Oath in Felghana (USA).json
+developer: Nihon Falcom
+publisher: XSEED Games
+genre: Action;Role-Playing
+description:
+  A remaster of Ys: The Oath in Felghana, Falcom's remake of Ys III: Wanderers
+  from Ys. Adol Christin travels with his friend Dogi to Felghana, where he
+  becomes caught up in a plot to revive an ancient evil. The Memoire release adds
+  higher-resolution graphics, new character art, Japanese voice acting and a
+  choice of soundtracks.
+release: 2025-01-07
 players: 1
 x-co-op: No
 x-playable: Yes

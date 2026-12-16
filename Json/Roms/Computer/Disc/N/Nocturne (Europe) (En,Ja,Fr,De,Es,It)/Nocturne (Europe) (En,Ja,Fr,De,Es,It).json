@@ -1,0 +1,19 @@
+{
+    "disc": {
+        "appid": "612875d3-b4d0-4ef3-8f76-67be801968cd",
+        "appname": "nocturne",
+        "buildid": "1.0",
+        "keys": [],
+        "name": "Nocturne",
+        "paths": [
+            "GAME_INSTALL_DIR/SYSTEM",
+            "GAME_INSTALL_DIR/save"
+        ]
+    },
+    "files": [
+        "Nocturne (Europe) (En,Ja,Fr,De,Es,It) (Disc 1).chd",
+        "Nocturne (Europe) (En,Ja,Fr,De,Es,It) (Disc 2).chd",
+        "Nocturne (Europe) (En,Ja,Fr,De,Es,It).m3u"
+    ],
+    "transform_file": "Nocturne (Europe) (En,Ja,Fr,De,Es,It).m3u"
+}

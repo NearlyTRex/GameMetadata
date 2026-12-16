@@ -1,0 +1,19 @@
+{
+    "disc": {
+        "appid": "a18501bd-babc-4d1d-8dbc-964a0a06ec05",
+        "appname": "nocturne",
+        "buildid": "1.0",
+        "keys": [],
+        "name": "Nocturne",
+        "paths": [
+            "GAME_INSTALL_DIR/SYSTEM",
+            "GAME_INSTALL_DIR/save"
+        ]
+    },
+    "files": [
+        "Nocturne (Korea) (En,Ja,Fr,De,Es,It) (Disc 1).chd",
+        "Nocturne (Korea) (En,Ja,Fr,De,Es,It) (Disc 2).chd",
+        "Nocturne (Korea) (En,Ja,Fr,De,Es,It).m3u"
+    ],
+    "transform_file": "Nocturne (Korea) (En,Ja,Fr,De,Es,It).m3u"
+}
