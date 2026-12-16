@@ -23,16 +23,21 @@ x-playable: Yes
 
 game: 3D Ultra Minigolf Adventures - Reloaded 2 (USA)
 file: Roms/Computer/Disc/#-0/3D Ultra Minigolf Adventures - Reloaded 2 (USA)/3D Ultra Minigolf Adventures - Reloaded 2 (USA).json
+developer: Behaviour Interactive
+publisher: Konami
+genre: Sports;Golf
+description:
+  A promotional PC edition of 3D Ultra Minigolf Adventures 2, branded "Reloaded"
+  and given away by Taco Bell in 2011. Players putt their way through themed
+  miniature golf courses full of moving obstacles, from dinosaur skeletons to a
+  haunted house.
+  .
+  The disc runs on Windows XP, Vista and 7 and supports a mouse and keyboard, with
+  optional gamepad control.
+release: 2011
 players: 1
-x-co-op: No
-x-playable: Yes
-
-
-game: 3D Ultra Minigolf Adventures - Reloaded 2(USA)
-file: Roms/Computer/Disc/#-0/3D Ultra Minigolf Adventures - Reloaded 2(USA)/3D Ultra Minigolf Adventures - Reloaded 2(USA).json
-players: 1
-assets.boxfront: BoxFront/3D Ultra Minigolf Adventures - Reloaded 2(USA).jpg
-assets.boxback: BoxBack/3D Ultra Minigolf Adventures - Reloaded 2(USA).jpg
+assets.boxfront: BoxFront/3D Ultra Minigolf Adventures - Reloaded 2 (USA).jpg
+assets.boxback: BoxBack/3D Ultra Minigolf Adventures - Reloaded 2 (USA).jpg
 x-co-op: No
 x-playable: Yes
 
@@ -712,6 +717,20 @@ x-playable: Yes
 
 game: Atomic Arcade (USA)
 file: Roms/Computer/Disc/A/Atomic Arcade (USA)/Atomic Arcade (USA).json
+developer: Quantum Axcess
+publisher: Quantum Axcess
+genre: Compilation;Arcade
+description:
+  A Quantum Axcess CD-ROM compilation of shareware and demo versions of twelve MS-
+  DOS action games, launched from a DOS menu browser. It includes Wacky Wheels,
+  Highway Hunter, Darkwolf, Silverball, Pinball Dreams, Cannon Fodder, Jetpack, In
+  Search of Dr. Riptide, Breakin', Tubular Worlds, Trolls and Vinyl Goddess from
+  Mars.
+  .
+  The disc has to be run from DOS, not Windows. Most of the games are limited
+  shareware or demo releases, and the disc includes ordering details for buying
+  the full versions from their publishers.
+release: 1995
 players: 1
 assets.boxfront: BoxFront/Atomic Arcade (USA).jpg
 assets.boxback: BoxBack/Atomic Arcade (USA).jpg
@@ -777,6 +796,16 @@ x-playable: Yes
 
 game: Aztech Strategy Games (USA)
 file: Roms/Computer/Disc/A/Aztech Strategy Games (USA)/Aztech Strategy Games (USA).json
+developer: Various
+publisher: Aztech New Media Corp.
+genre: Compilation;Strategy
+description:
+  A Windows 3.1 compilation of shareware strategy and puzzle games picked by
+  Aztech New Media. It includes about 30 titles, among them Declaration of War,
+  Econ's Arena, Orion, WWI Air Fighters, Medieval War, Mother of All Battles,
+  Space Empire 2, Stellar Empires II, Win War II, World Empire 2 and classics such
+  as Nine Men's Morris and Noughts and Crosses.
+release: 1996
 players: 1
 assets.boxfront: BoxFront/Aztech Strategy Games (USA).jpg
 assets.boxback: BoxBack/Aztech Strategy Games (USA).jpg
@@ -2679,11 +2708,16 @@ x-playable: Yes
 
 game: Galaxy Of Win Games 95 & 98 (USA)
 file: Roms/Computer/Disc/G/Galaxy Of Win Games 95 & 98 (USA)/Galaxy Of Win Games 95 & 98 (USA).json
+developer: Various
 publisher: eGames
 genre: Compilation;Arcade;Puzzle
 description:
-  A budget eGames compilation of about 50 casual games for Windows 95 and 98,
-  including arcade, board and puzzle games.
+  An eGames compilation of more than 50 full versions of casual Windows 95 and 98
+  games, covering arcade, board, card, puzzle, strategy and word games, including
+  mahjong, brick-breaking and chess titles. The games come from small studios such
+  as Xtreme Games, Monkey Byte Development, Soleau Software, Touch & Go Games and
+  Nature Boy Software.
+release: 1999
 players: 1
 assets.boxfront: BoxFront/Galaxy Of Win Games 95 & 98 (USA).jpg
 assets.boxback: BoxBack/Galaxy Of Win Games 95 & 98 (USA).jpg
@@ -3612,6 +3646,20 @@ x-playable: Yes
 
 game: Legend of the Rings (USA)
 file: Roms/Computer/Disc/L/Legend of the Rings (USA)/Legend of the Rings (USA).json
+developer: David Bollinger
+publisher: Sterling Entertainment Group
+genre: Puzzle
+description:
+  A budget 2001 re-release of Rings of the Magi, a ring-matching puzzle game by
+  David Bollinger (Cytherean Adventures) that was first published as shareware by
+  MVP Software in 1995. Coloured rings sit on a board and are moved along arrows.
+  Matching rings cancel each other out, and the aim is to clear every ring from
+  the board.
+  .
+  The game has 100 boards split evenly across four difficulty levels, an undo
+  feature, an early warning when a board can no longer be solved, and an editor
+  for building custom puzzles.
+release: 2001
 players: 1
 assets.boxfront: BoxFront/Legend of the Rings (USA).jpg
 assets.boxback: BoxBack/Legend of the Rings (USA).jpg
@@ -4489,6 +4537,20 @@ x-playable: Yes
 
 game: Nehan - Complete Duology (USA)
 file: Roms/Computer/Disc/N/Nehan - Complete Duology (USA)/Nehan - Complete Duology (USA).json
+developer: DarkWorldSoft
+publisher: DarkWorldSoft
+genre: Adventure;RPG;Horror
+description:
+  A two-game set of DarkWorldSoft's freeware Japanese horror RPGs, Nehan:
+  Kanzenban (2002) and its sequel Nehan 2: Darkness Fantasy, built with RPG Maker
+  2000. They are short survival-horror adventures inspired by the Cthulhu Mythos,
+  set in a distorted world the player must escape. The games have no healing
+  items: health and stamina recover over time, and characters do not level up.
+  .
+  This set includes English fan translations by Synanova (a full retranslation of
+  Nehan 1, v2.0, and a rough translation of Nehan 2, v1.0), running on the EasyRPG
+  Player.
+release: 2002
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -4529,13 +4591,14 @@ x-playable: Yes
 game: Nightshift Code, The (USA)
 file: Roms/Computer/Disc/N/Nightshift Code, The (USA)/Nightshift Code, The (USA).json
 developer: Black Hammer Productions
-publisher: PlayFirst
+publisher: Selectsoft Publishing
 genre: Puzzle;Hidden Object
 description:
   A hidden object adventure in which the player follows a museum night guard on a
   series of missions from Chicago to ruins in the Greek islands. Its six chapters
   contain 18 search scenes, broken up by puzzle mini-games, and the story is told
   in comic-book style panels.
+release: 2008
 players: 1
 assets.boxfront: BoxFront/Nightshift Code, The (USA).jpg
 assets.boxback: BoxBack/Nightshift Code, The (USA).jpg
@@ -5138,6 +5201,14 @@ x-playable: Yes
 
 game: Project Ultibyte (USA)
 file: Roms/Computer/Disc/P/Project Ultibyte (USA)/Project Ultibyte (USA).json
+developer: Code Hunter
+publisher: Code Hunter
+genre: Fighting
+description:
+  Project Ultibyte, also called Project U, is a free fan-made 2D platform fighter
+  for PC in the style of Super Smash Bros., developed by Code Hunter. Its roster
+  draws on many franchises, including Mario, Sonic, Donkey Kong, Mortal Kombat,
+  Street Fighter, Pokemon and Zelda.
 players: 1
 x-co-op: No
 x-playable: Yes

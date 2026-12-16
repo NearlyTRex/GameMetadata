@@ -2698,21 +2698,19 @@ x-playable: Yes
 
 game: SimCity (USA) (Proto)
 file: Roms/Nintendo/Nintendo NES/SimCity (USA) (Proto)/SimCity (USA) (Proto).json
-developer: Maxis
+developer: Nintendo
 publisher: Nintendo
 genre: Construction and Management Simulation
 description:
-  A sophisticated city simulator where the future depends on your decisions!
+  An unreleased NES version of SimCity, developed by Nintendo in Japan with Will
+  Wright and Shigeru Miyamoto alongside the Super NES version. As mayor, the
+  player zones land, lays roads and power lines, sets taxes and deals with
+  disasters while the city grows.
   .
-  Tired off traffic  jams, crime, and soaring taxes? Enter into SimCity and, as
-  mayor, take control!
-  .
-  NOTE: This  game was never officially released and has been rescued thanks to
-  the work of the Video  Game History Foundation
-  .
-  https://gamehistory.org/simcity/
-  .
-  Try New Games
+  The port was shown briefly at the January 1991 Winter Consumer Electronics Show
+  and then quietly cancelled. Two prototype cartridges surfaced in the Seattle
+  area in 2017, and the Video Game History Foundation preserved and published this
+  unfinished but playable build on December 25, 2018.
 release: 1990-12-20
 players: 1
 assets.boxfront: BoxFront/SimCity (USA) (Proto).jpg

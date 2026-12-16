@@ -30,6 +30,7 @@ description:
   controller featuring a side-scrolling platform game with nine levels. Spider-Man
   tracks down an impostor wearing his costume, with Doctor Octopus revealed as the
   Masked Menace.
+release: 2009
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -175,6 +176,7 @@ x-playable: Yes
 
 game: Blue's Room - Coloring With Blue (USA) (jak_blue)
 file: Roms/Other/Jakks Pacific TV Games System/Blue's Room - Coloring With Blue (USA) (jak_blue)/Blue's Room - Coloring With Blue (USA) (jak_blue).json
+developer: ImaginEngine
 publisher: Jakks Pacific
 genre: Educational;Art
 description:
@@ -294,8 +296,18 @@ game: Cheetah Girls, The - Passport to Fame (USA) (jak_ctah)
 file: Roms/Other/Jakks Pacific TV Games System/Cheetah Girls, The - Passport to Fame (USA) (jak_ctah)/Cheetah Girls, The - Passport to Fame (USA) (jak_ctah).json
 developer: Handheld Games
 publisher: Jakks Pacific
+genre: Compilation;Music
 description:
-  A Plug It In & Play TV Game based on Disney's The Cheetah Girls.
+  The Cheetah Girls: Passport to Fame is a Jakks Pacific Plug It In & Play TV Game
+  based on Disney's The Cheetah Girls, developed by Handheld Games. It has four
+  games, each built around one of the girls: Making Music With Galleria, Aqua's
+  Fashion Boutique, Dancing With Dorinda and Chanel's Concert.
+  .
+  In Story Mode the group tours four European cities, Barcelona, Paris, London and
+  Berlin, playing the games to fill a Fame Meter. Quick Play lets players pick any
+  game. Activities include a falling-piece puzzle where clothes are matched by
+  type to complete outfits, and rhythm games where symbols are entered in time
+  with the music.
 release: 2007
 players: 1
 x-co-op: No
@@ -522,6 +534,7 @@ description:
   manufactured, and only prototype builds survive.
   .
   This set is an April 2006 test program build.
+release: 2006-04-24
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -533,11 +546,13 @@ developer: Amaze Entertainment
 publisher: Jakks Pacific
 genre: Compilation
 description:
-  DreamWorks Movie Night is an unreleased Jakks Pacific plug-and-play TV game, a
-  compilation of games based on DreamWorks Animation films. It was never
-  manufactured, and only prototype builds survive.
+  DreamWorks Movie Night is an unreleased Jakks Pacific plug-and-play TV game
+  developed by Amaze Entertainment. It is a compilation of games based on
+  DreamWorks Animation films, with sections for Shrek, Madagascar, Over the Hedge
+  and Flushed Away. It was never manufactured, and only prototype builds survive.
   .
-  This set is the October 2006 prototype build.
+  This set is the October 18, 2006 prototype build.
+release: 2006-10-18
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -666,9 +681,17 @@ game: Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2)
 file: Roms/Other/Jakks Pacific TV Games System/Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2)/Hannah Montana G2 Deluxe - All in One (USA) (jak_hmg2).json
 developer: HotGen
 publisher: Jakks Pacific
+genre: Simulation
 description:
-  A Hannah Montana plug-and-play unit from Jakks Pacific's deluxe 'g2' TV game
-  line, marketed as an all-in-one video game.
+  Hannah Montana: All-in-One Video Game is a deluxe plug-and-play unit from Jakks
+  Pacific's g2 line, sold with a wireless controller and a separate game console.
+  Players live the double life of Miley Stewart and Hannah Montana around Malibu,
+  using an in-game cell phone to keep up with friends and earning Star Points.
+  .
+  Activities include concerts, guitar and piano practice, a juice-mixing game at
+  Rico's Surf Shop, boogie-board waxing, the photo and recording studios,
+  autograph signings at the record store, mall shopping, stage lighting design,
+  and trivia about the TV series.
 release: 2008
 players: 1
 x-co-op: No
@@ -679,9 +702,16 @@ game: Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA
 file: Roms/Other/Jakks Pacific TV Games System/Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA) (jak_hmhsm)/Hannah Montana G2 Deluxe - High School Musical G2 Deluxe - Two in One (USA) (jak_hmhsm).json
 developer: HotGen
 publisher: Jakks Pacific
+genre: Compilation;Simulation
 description:
-  A two-in-one plug-and-play unit from Jakks Pacific's deluxe 'g2' TV game line,
-  combining Hannah Montana and High School Musical games behind a shared menu.
+  A two-in-one plug-and-play unit from Jakks Pacific's deluxe g2 line that
+  combines the Hannah Montana and High School Musical all-in-one games behind a
+  shared menu. It was sold with a wireless controller and a separate game console.
+  .
+  The box promises players can 'live the exciting life of Miley & Hannah' and
+  'rule the school at East High'. Featured activities include hanging out with
+  friends and texting, playing guitar riffs, shooting hoops with the Wildcats, and
+  playing piano.
 release: 2008
 players: 1
 x-co-op: No
@@ -711,11 +741,18 @@ game: High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2)
 file: Roms/Other/Jakks Pacific TV Games System/High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2)/High School Musical G2 Deluxe - All in One (USA) (jak_hsmg2).json
 developer: HotGen
 publisher: Jakks Pacific
+genre: Simulation
 description:
-  High School Musical G2 Deluxe: All in One is a plug-and-play TV game based on
-  Disney's High School Musical, released as part of Jakks Pacific's g2 (Gaming
-  Generation) line of deluxe units. The game connects directly to a television and
-  needs no separate console.
+  High School Musical: All-in-One Video Game is a deluxe plug-and-play unit from
+  Jakks Pacific's g2 line, based on Disney's High School Musical. Players spend
+  time with the East High students, including Troy, Gabriella, Taylor, Sharpay,
+  Ryan and Zeke, and help them with everyday problems by choosing what advice to
+  give.
+  .
+  An in-game cell phone is used for calls and texting, including a challenge to
+  sneak text messages during Ms. Darbus' class, and phones, themes and ringtones
+  can be unlocked. The unit also includes High School Musical trivia and high-
+  score mini-games.
 release: 2008
 players: 1
 x-co-op: No
@@ -828,6 +865,7 @@ description:
   a motion-sensing controller that has a wrist strap. It contains four games: a
   racing game, a golf game called Put That Putter Away, the shooter Blimp Buster,
   and the side-scrolling platformer Platypus Panic.
+release: 2010
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -1081,6 +1119,7 @@ description:
   starfighter shooter; Grievous Onslaught; Gunship Battle; and Utapau Chase.
   .
   This set is a pre-release prototype of the GameKey-ready unit.
+release: 2005
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -1272,6 +1311,7 @@ description:
   wrist strap and a different attachment for each sport, and an inline breakaway
   connector protects the TV if the cable is pulled tight. Players can create their
   own characters or use a random one.
+release: 2010
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -1389,6 +1429,7 @@ description:
   pot, with Pooh's head as the action button. Pooh cheers up Piglet through six
   games: Pooh's Music Corner, Rabbit's Birthday Surprise, Light Tag, Butterfly
   Catch, Rabbit's Garden and Pooh's Picnic Fun.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -1398,9 +1439,17 @@ game: X-Men - Mutant Reign (USA) (Proto) (jak_xmenp)
 file: Roms/Other/Jakks Pacific TV Games System/X-Men - Mutant Reign (USA) (Proto) (jak_xmenp)/X-Men - Mutant Reign (USA) (Proto) (jak_xmenp).json
 developer: Amaze Entertainment
 publisher: Jakks Pacific
+genre: Action
 description:
   X-Men: Mutant Reign is a Jakks Pacific Plug It In & Play TV Games unit based on
-  Marvel's X-Men. This set is a prototype of the game.
+  Marvel's X-Men, developed by Amaze Entertainment. Players choose from Wolverine,
+  Gambit, Beast, Cyclops and Storm, each with their own action stage, against
+  enemies such as Pyro, Sabretooth, Sentinels and anti-mutant troops. Iceman and
+  Jean Grey can be called in for help, and choosing Professor X on the character
+  select screen shows the credits.
+  .
+  This set is a pre-release prototype of the game.
+release: 2006
 players: 1
 x-co-op: No
 x-playable: Yes

@@ -82,6 +82,7 @@ description:
   This is a prototype of an unannounced Genesis port of the 1994 Super NES game.
   It was recovered from Sega Channel materials and released by the Video Game
   History Foundation and Gaming Alexandria in December 2025.
+release: 1994
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -2972,6 +2973,7 @@ description:
   This prototype, taken from an EPROM cartridge in a Sega Channel collection, has
   fully beatable levels and was released by Gaming Alexandria and the Video Game
   History Foundation in December 2025.
+release: 1994
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -3122,10 +3124,11 @@ description:
   scientist Doc Yoshiyama and the artificial intelligence C-Life, is half human
   and half digital, and can channel electricity through his body to attack enemies
   and zip around at high speed. He must stop his father, now the villainous Doc
-  Waruyama, and the Galaxy Gang's campaign of cyber-terrorism.
-  .
-  This is a pre-release build of the game, predating the final version by about a
-  month.
+  Waruyama, and the Galaxy Gang's campaign of cyber-terrorism. . This is an April
+  1994 build, still in Japanese, that was found on a Sega Channel transmission
+  disc from October 1997. It predates the Japanese retail release and contains
+  only minor data differences from it. It was released by Gaming Alexandria and
+  the Video Game History Foundation in December 2025.
 release: 1994-04
 players: 1
 x-co-op: No
@@ -3521,8 +3524,8 @@ x-playable: Yes
 
 game: SegaSonic Bros. (World) (Proto) (Aftermarket) (Unl)
 file: Roms/Other/Sega Genesis/SegaSonic Bros. (World) (Proto) (Aftermarket) (Unl)/SegaSonic Bros. (World) (Proto) (Aftermarket) (Unl).json
-developer: Sega
-publisher: Sega
+developer: Dustin O'Dell
+publisher: Dustin O'Dell
 genre: Puzzle
 description:
   SegaSonic Bros. is a falling-block puzzle game starring Sonic, designed by Fukio
@@ -3533,6 +3536,7 @@ description:
   This is an unofficial Genesis conversion of the arcade prototype, made by
   homebrew developer Dustin O'Dell in 2018 a few weeks after the prototype was
   released.
+release: 2018-12-31
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -5432,15 +5436,17 @@ x-playable: Yes
 
 game: Waterworld (USA) (Sega Channel)
 file: Roms/Other/Sega Genesis/Waterworld (USA) (Sega Channel)/Waterworld (USA) (Sega Channel).json
-developer: Ocean Software
+developer: Ocean Software, Data Design Interactive
 publisher: Ocean Software
-genre: Action
+genre: Action;Platform;Shooter
 description:
   Waterworld is an action game based on the 1995 film, in which the Mariner
-  battles the Smokers on a flooded future Earth.
-  .
-  A retail Genesis release was planned but cancelled, and the game was instead
-  available in North America only through the Sega Channel subscription service
+  battles the Smokers on a flooded future Earth while searching for Dryland.
+  Levels alternate between overhead sailing stages aboard his armed trimaran,
+  side-scrolling underwater dives to recover items, and side-scrolling on-foot
+  assaults on enemy bases, and earlier levels can be replayed from a world map. .
+  A retail Genesis release was planned but cancelled. Instead, the game was
+  available in North America only through the Sega Channel subscription service,
   for a few months starting in March 1996.
 release: 1996-03
 players: 1
