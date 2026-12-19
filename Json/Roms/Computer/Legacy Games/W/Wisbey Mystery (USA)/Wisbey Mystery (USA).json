@@ -1,4 +1,7 @@
 {
+    "files": [
+        "WisbeyMystery_IFEPJBV.exe"
+    ],
     "legacy": {
         "appid": "4636e44c-7191-446f-b85b-25a661212de1",
         "appurl": "https://www.bigfishgames.com/us/en/games/11620/the-wisbey-mystery/",
@@ -6,5 +9,6 @@
         "keys": [],
         "name": "Wisbey Mystery",
         "paths": []
-    }
+    },
+    "transform_file": "WisbeyMystery_IFEPJBV.exe"
 }

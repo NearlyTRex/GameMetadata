@@ -1,4 +1,7 @@
 {
+    "files": [
+        "ShtrigaSummerCamp_OE7ZV5Z.exe"
+    ],
     "legacy": {
         "appid": "7e79a6a9-6dae-46d7-af78-c9999b2046ad",
         "appurl": "https://www.bigfishgames.com/us/en/games/8226/shtriga-summer-camp",
@@ -6,5 +9,6 @@
         "keys": [],
         "name": "Shtriga: Summer Camp",
         "paths": []
-    }
+    },
+    "transform_file": "ShtrigaSummerCamp_OE7ZV5Z.exe"
 }

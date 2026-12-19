@@ -1,4 +1,7 @@
 {
+    "files": [
+        "TheWildCase_N28M1FX.exe"
+    ],
     "legacy": {
         "appid": "fad5198e-5c92-4493-b498-d77dc0ba6111",
         "appurl": "https://www.bigfishgames.com/us/en/games/14935/the-wild-case/",
@@ -6,5 +9,6 @@
         "keys": [],
         "name": "The Wild Case",
         "paths": []
-    }
+    },
+    "transform_file": "TheWildCase_N28M1FX.exe"
 }

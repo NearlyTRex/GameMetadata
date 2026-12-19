@@ -952,6 +952,20 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Arcadia Fallen (USA)
+file: Roms/Computer/Amazon Games/A/Arcadia Fallen (USA)/Arcadia Fallen (USA).json
+developer: Unknown
+publisher: Self-Published
+genre: Adventure;Role-Playing
+description:
+  A fantasy visual novel RPG: a young alchemist's apprentice bound to an illegal
+  spirit joins unlikely heroes in a war between humanity and magic.
+release: 2021-11-17
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Baldur's Gate - Enhanced Edition (USA)
 file: Roms/Computer/Amazon Games/B/Baldur's Gate - Enhanced Edition (USA)/Baldur's Gate - Enhanced Edition (USA).json
 developer: Beamdog
@@ -1133,6 +1147,46 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Caravan SandWitch (USA)
+file: Roms/Computer/Amazon Games/C/Caravan SandWitch (USA)/Caravan SandWitch (USA).json
+genre: Adventure;Puzzle
+description:
+  In Caravan SandWitch, embark on a journey across a Sci-Fi Provence-like world,
+  driven by a mystery through your missing sister that unfolds with each step you
+  take.
+  .
+  Interact with the communities on Cigalo, help them with their tasks and meet new
+  people along the way. Take your time to explore the world, whether in your van
+  or on foot.
+  .
+  Life is simple: no combat, no death, no timer, just you, your van, and the
+  world.
+  .
+  Equipped with your van and an array of essential tools, you set out on a quest
+  to find your missing sister. Upgrade your van throughout your adventure and
+  explorations to open up new passages and ruins. From navigating treacherous
+  terrain to uncovering ancient ruins, every step of your journey brings you
+  closer to unraveling the truth behind your sister's disappearance.
+  .
+  From a green planet to a desertic one due to human activities and sur-
+  exploitation; discover on Cigalo the impact of humans and its population through
+  your road trip. Meet the Reinetos, an old aboriginal species, the Robots left
+  behind after the planet exploitation, the humans who stayed after everyone left
+  for another planet, and the mysterious SandWitch. All of them live peacefully in
+  Cigalo and help each other in this unwelcome environment.
+  .
+  As you interact with the diverse characters you meet along the way, you'll come
+  to understand that your community is your home.
+  .
+  Help everyone and contribute your piece to the edifice, enabling everyone to
+  live in harmony in an environment hostile to all civilizations due to over-
+  exploitation.
+release: 2024-09-12
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Clouds and Sheep 2 (USA)
 file: Roms/Computer/Amazon Games/C/Clouds and Sheep 2 (USA)/Clouds and Sheep 2 (USA).json
 developer: HandyGames
@@ -1257,6 +1311,20 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Deep Sky Derelicts (USA)
+file: Roms/Computer/Amazon Games/D/Deep Sky Derelicts (USA)/Deep Sky Derelicts (USA).json
+genre: Role-Playing;Strategy
+description:
+  Deep Sky Derelicts is an original combination of turn-based strategy and RPG,
+  enriched with tactical card combat and popular roguelike elements. Explore
+  derelict alien ships, fight, loot and upgrade your gear, all in distinctive
+  retro-futuristic comic book aesthetic style.
+release: 2018-09-26
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Dexter Stardust - Adventures in Outer Space (USA)
 file: Roms/Computer/Amazon Games/D/Dexter Stardust - Adventures in Outer Space (USA)/Dexter Stardust - Adventures in Outer Space (USA).json
 developer: Dexter Team Games
@@ -1320,6 +1388,20 @@ release: 2008-06-24
 players: 1
 assets.boxfront: BoxFront/Disney-Pixar WALL-E (USA).jpg
 assets.video: Video/Disney-Pixar WALL-E (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Dread Templar (USA)
+file: Roms/Computer/Amazon Games/D/Dread Templar (USA)/Dread Templar (USA).json
+genre: Action;Shooter;Virtual Console
+description:
+  Dread Templar is a fast-paced retro FPS that combines 90s classic shooter
+  elements with modern skill-based FPS controls. You are a Dread Templar who
+  entered Hell seeking revenge. But in order to get it, you have to fight your way
+  through the dark realm!
+release: 2021-08-13
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -2068,6 +2150,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Havendock (USA)
+file: Roms/Computer/Amazon Games/H/Havendock (USA)/Havendock (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Heaven Dust 2 (USA)
 file: Roms/Computer/Amazon Games/H/Heaven Dust 2 (USA)/Heaven Dust 2 (USA).json
 developer: One Gruel Studio
@@ -2137,6 +2226,13 @@ release: 2021-05-07
 players: 1
 assets.boxfront: BoxFront/Invisible Hand, The (USA).jpg
 assets.video: Video/Invisible Hand, The (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Kiborg (USA)
+file: Roms/Computer/Amazon Games/K/Kiborg (USA)/Kiborg (USA).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -2230,6 +2326,20 @@ description:
   the hidden story behind the original crystal slipper and save the people you
   love in time? Find out in this captivating Hidden-Object Puzzle Adventure!
 release: 2020-01-30
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Lost Eidolons - Veil of the Witch (USA)
+file: Roms/Computer/Amazon Games/L/Lost Eidolons - Veil of the Witch (USA)/Lost Eidolons - Veil of the Witch (USA).json
+developer: Unknown
+publisher: Unknown
+genre: Role-Playing;Strategy
+description:
+  A roguelite strategy RPG with turn-based combat set in the world of Lost
+  Eidolons.
+release: 2025-10-08
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -2625,6 +2735,13 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Pro Basketball Manager 2026 (USA)
+file: Roms/Computer/Amazon Games/P/Pro Basketball Manager 2026 (USA)/Pro Basketball Manager 2026 (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Projection - First Light (USA)
 file: Roms/Computer/Amazon Games/P/Projection - First Light (USA)/Projection - First Light (USA).json
 developer: Shadowplay Studios
@@ -2673,6 +2790,13 @@ release: 2021-11-04
 players: 1
 assets.boxfront: BoxFront/ReDrawn - The Painted Tower Collector's Edition (USA).jpg
 assets.video: Video/ReDrawn - The Painted Tower Collector's Edition (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Reflections of Life - Dark Architect Collector's Edition (USA)
+file: Roms/Computer/Amazon Games/R/Reflections of Life - Dark Architect Collector's Edition (USA)/Reflections of Life - Dark Architect Collector's Edition (USA).json
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -2892,6 +3016,36 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Spray Paint Simulator (USA)
+file: Roms/Computer/Amazon Games/S/Spray Paint Simulator (USA)/Spray Paint Simulator (USA).json
+developer: Unknown
+publisher: Unknown
+genre: Life Simulation
+description:
+  A painting simulator: restore worn surfaces by giving them a fresh coat with a
+  spray tool, covering every inch for a clean finish, alone or with a second
+  player in online co-op.
+release: 2025-05-29
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Squirrel with a Gun (USA)
+file: Roms/Computer/Amazon Games/S/Squirrel with a Gun (USA)/Squirrel with a Gun (USA).json
+publisher: Maximum Entertainment
+genre: Action;Adventure;Shooter;Sandbox;PlatformTry Action Games
+description:
+  Squirrel, meet gun. As the neighborhood's most obnoxious rodent, develop a knack
+  (and a love?) for crime and mayhem in pursuit of golden acorns in this nutty
+  sandbox shooter and puzzle platformer. Fight tooth, claw, and gun to escape a
+  secret underground facility and defeat the Agents.
+release: 2024-07-29
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Star Wars - Knights of the Old Republic II - The Sith Lords (USA)
 file: Roms/Computer/Amazon Games/S/Star Wars - Knights of the Old Republic II - The Sith Lords (USA)/Star Wars - Knights of the Old Republic II - The Sith Lords (USA).json
 developer: Obsidian Entertainment
@@ -3062,6 +3216,56 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Survival - Fountain of Youth (USA)
+file: Roms/Computer/Amazon Games/S/Survival - Fountain of Youth (USA)/Survival - Fountain of Youth (USA).json
+genre: Action;Adventure;Productivity
+description:
+  Survival: Fountain of Youth is a challenging single-player open-world adventure
+  game set on the Caribbean islands. Survive as a shipwrecked 16th-century
+  explorer, craft tools and shelter, and uncover the secrets of both an ancient
+  civilization and your own fate. Video game reviews
+release: 2024-05-21
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Tavern Talk (USA)
+file: Roms/Computer/Amazon Games/T/Tavern Talk (USA)/Tavern Talk (USA).json
+developer: Unknown
+publisher: Self-Published
+genre: Adventure;Life Simulation
+description:
+  A cosy visual novel inspired by tabletop fantasy: run a seaside tavern, listen
+  to adventurers, gather rumours and mix fate-altering drinks to keep dreams from
+  twisting into nightmares.
+release: 2024-06-20
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Technotopia (USA)
+file: Roms/Computer/Amazon Games/T/Technotopia (USA)/Technotopia (USA).json
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Terraforming Mars (USA)
+file: Roms/Computer/Amazon Games/T/Terraforming Mars (USA)/Terraforming Mars (USA).json
+genre: Strategy;Board;Virtual Console
+description:
+  In Terraforming Mars, you play a corporation sponsored by the World Government
+  on Earth, in the 2400s. Launch ambitious Mars terraforming projects such as
+  increasing the temperature, oxygen level, creating oceans, forests and more. In
+  the face of rival corporations, make the biggest
+release: 2018-10-17
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Through the Darkest of Times (USA)
 file: Roms/Computer/Amazon Games/T/Through the Darkest of Times (USA)/Through the Darkest of Times (USA).json
 developer: Paintbucket Games
@@ -3224,6 +3428,13 @@ release: 2023-04-05
 players: 1
 assets.boxfront: BoxFront/Wall World (USA).jpg
 assets.video: Video/Wall World (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Wall World 2 (USA)
+file: Roms/Computer/Amazon Games/W/Wall World 2 (USA)/Wall World 2 (USA).json
+players: 1
 x-co-op: No
 x-playable: Yes
 

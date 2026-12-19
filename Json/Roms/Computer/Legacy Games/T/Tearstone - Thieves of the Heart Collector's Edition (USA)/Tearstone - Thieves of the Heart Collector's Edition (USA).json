@@ -1,4 +1,7 @@
 {
+    "files": [
+        "TearstoneThievesOfTheHeartCE_NEX1WSV.exe"
+    ],
     "legacy": {
         "appid": "3ec9152b-5124-410c-b58d-d1146664bdbf",
         "appurl": "https://www.bigfishgames.com/us/en/games/15566/tearstone-thieves-of-the-heart-ce/",
@@ -6,5 +9,6 @@
         "keys": [],
         "name": "Tearstone: Thieves of the Heart CE",
         "paths": []
-    }
+    },
+    "transform_file": "TearstoneThievesOfTheHeartCE_NEX1WSV.exe"
 }

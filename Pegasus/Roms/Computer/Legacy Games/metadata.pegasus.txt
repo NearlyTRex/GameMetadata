@@ -50,6 +50,26 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Around The World - Travel to Brazil Collector's Edition (USA)
+file: Roms/Computer/Legacy Games/A/Around The World - Travel to Brazil Collector's Edition (USA)/Around The World - Travel to Brazil Collector's Edition (USA).json
+developer: Avi Games
+publisher: Big Fish Games
+genre: Puzzle;Hidden Object
+description:
+  In this fascinating journey, you will see 30 amazing sights of Brazil. You will
+  visit the majestic Sugar Loaf Mountain, plunge into the Amazon jungle, go down
+  to picturesque caves, feel the atmosphere of Rio de Janeiro and enjoy the
+  snow-white sand of Brazilian beaches. Visit unforgettable national parks,
+  explore numerous museums, ancient castles and much more.
+release: 2023-09-20
+players: 1
+assets.boxfront: BoxFront/Around The World - Travel to Brazil Collector's Edition (USA).jpg
+assets.video: Video/Around The World - Travel to Brazil Collector's Edition (USA).mp4
+x-url: https://www.bigfishgames.com/us/en/games/18748/around-the-world-travel-to-brazil-ce/
+x-co-op: No
+x-playable: Yes
+
+
 game: Big Adventure - Trip to Europe 6 Collector's Edition (USA)
 file: Roms/Computer/Legacy Games/B/Big Adventure - Trip to Europe 6 Collector's Edition (USA)/Big Adventure - Trip to Europe 6 Collector's Edition (USA).json
 developer: AVI Games
@@ -72,6 +92,8 @@ description:
   attention to cope with the mini-games and find all the hidden objects.
 release: 2024-01-09
 players: 1
+assets.boxfront: BoxFront/Big Adventure - Trip to Europe 6 Collector's Edition (USA).jpg
+assets.video: Video/Big Adventure - Trip to Europe 6 Collector's Edition (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/16177/big-adventure-trip-to-europe-6/
 x-co-op: No
 x-playable: Yes
@@ -100,6 +122,30 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Chimp Quest - Spirit Isle (USA)
+file: Roms/Computer/Legacy Games/C/Chimp Quest - Spirit Isle (USA)/Chimp Quest - Spirit Isle (USA).json
+developer: Boomzap Entertainment
+publisher: Boomzap Entertainment
+genre: Simulation;Time Management
+description:
+  Join a group of resilient monkeys on a journey to find a new home, only to be
+  hit by a storm while on their boat and end up on a mysterious island. Manage
+  resources, rescue companions, and navigate through the diverse biomes found on
+  the island.
+  .
+  Explore the depths of the island, uncover ruins, and meet other monkeys with
+  unique tales. Gain trust by collecting mojos and offering them to the spirits.
+  Help the monkeys appease the spirits and transform the island into a new home
+  for them.
+release: 2023-12-22
+players: 1
+assets.boxfront: BoxFront/Chimp Quest - Spirit Isle (USA).jpg
+assets.video: Video/Chimp Quest - Spirit Isle (USA).mp4
+x-url: https://store.steampowered.com/app/2463700/Chimp_Quest_Spirit_Isle/
+x-co-op: No
+x-playable: Yes
+
+
 game: Christmas Adventure - Candy Storm (USA)
 file: Roms/Computer/Legacy Games/C/Christmas Adventure - Candy Storm (USA)/Christmas Adventure - Candy Storm (USA).json
 developer: Argali Entertainment
@@ -114,6 +160,9 @@ description:
   Christmas!
 release: 2013-12-30
 players: 1
+assets.boxfront: BoxFront/Christmas Adventure - Candy Storm (USA).jpg
+assets.video: Video/Christmas Adventure - Candy Storm (USA).mp4
+x-url: https://www.bigfishgames.com/us/en/games/8215/christmas-adventure-candy-storm/
 x-co-op: No
 x-playable: Yes
 
@@ -213,6 +262,8 @@ description:
   your mind!
 release: 2023-05-14
 players: 1
+assets.boxfront: BoxFront/City Legends Ghost of Misty Hill Collector's Edition (USA).jpg
+assets.video: Video/City Legends Ghost of Misty Hill Collector's Edition (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/15853/city-legends-ghost-of-misty-hill/
 x-co-op: No
 x-playable: Yes
@@ -260,6 +311,26 @@ players: 1
 assets.boxfront: BoxFront/Cruel Games - Red Riding Hood (USA).jpg
 assets.video: Video/Cruel Games - Red Riding Hood (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/7467/cruel-games-red-riding-hood/
+x-co-op: No
+x-playable: Yes
+
+
+game: Da Vinci Cryptex, The (USA)
+file: Roms/Computer/Legacy Games/D/Da Vinci Cryptex, The (USA)/Da Vinci Cryptex, The (USA).json
+developer: XSGames
+publisher: XSGames
+genre: Puzzle;General
+description:
+  Trapped in a room of the Italian genial inventor, you need to think out of the
+  box to solve logical enigmas written in a book and escape. Find the answers,
+  unlock the Cryptex, and see what awaits you in the next room! Consisting of 50
+  unique riddles, the more you go on, the harder to solve the puzzles. So, how
+  many enigmas can you actually crack?
+release: 2023-11-08
+players: 1
+assets.boxfront: BoxFront/Da Vinci Cryptex, The (USA).jpg
+assets.video: Video/Da Vinci Cryptex, The (USA).mp4
+x-url: https://store.steampowered.com/app/2666270/The_Da_Vinci_Cryptex/
 x-co-op: No
 x-playable: Yes
 
@@ -512,6 +583,8 @@ description:
   journey that captivates the mind and stirs the soul.
 release: 2023-12-21
 players: 1
+assets.boxfront: BoxFront/Gallery of Things - Reveries (USA).jpg
+assets.video: Video/Gallery of Things - Reveries (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/16165/gallery-of-things-reveries/
 x-co-op: No
 x-playable: Yes
@@ -710,6 +783,8 @@ description:
   tour through the living wilderness!
 release: 2023-10-11
 players: 1
+assets.boxfront: BoxFront/I Love Finding Wild Friends Collector's Edition (USA).jpg
+assets.video: Video/I Love Finding Wild Friends Collector's Edition (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/16132/i-love-finding-wild-friends/
 x-co-op: No
 x-playable: Yes
@@ -761,6 +836,8 @@ description:
   unlock the secrets of this captivating mystery?
 release: 2023-11-11
 players: 1
+assets.boxfront: BoxFront/Lost Ashford Ring, The (USA).jpg
+assets.video: Video/Lost Ashford Ring, The (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/7740/obscure-legends-curse-of-the-ring/
 x-co-op: No
 x-playable: Yes
@@ -831,6 +908,7 @@ description:
   intuition.
 release: 2023-08-20
 players: 1
+assets.boxfront: BoxFront/Lost and Found Agency - Collector's Edition (USA).jpg
 x-url: https://www.bigfishgames.com/us/en/games/16073/lost-found-agency/
 x-co-op: No
 x-playable: Yes
@@ -1089,6 +1167,8 @@ description:
   investigative skills in this spectacular new Hidden-Object Puzzle Adventure!
 release: 2024-04-07
 players: 1
+assets.boxfront: BoxFront/Mystical Riddles - Ghostly Park Collector's Edition (USA).jpg
+assets.video: Video/Mystical Riddles - Ghostly Park Collector's Edition (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/16899/mystical-riddles-ghostly-park/
 x-co-op: No
 x-playable: Yes
@@ -1121,7 +1201,29 @@ description:
   complicated quests.
 release: 2023-07-13
 players: 1
+assets.boxfront: BoxFront/New York Mysteries - Power of Art Collector's Edition (USA).jpg
+assets.video: Video/New York Mysteries - Power of Art Collector's Edition (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/18750/new-york-mysteries-power-of-art-ce/
+x-co-op: No
+x-playable: Yes
+
+
+game: Nordic Storm Solitaire (USA)
+file: Roms/Computer/Legacy Games/N/Nordic Storm Solitaire (USA)/Nordic Storm Solitaire (USA).json
+developer: Pixel Crate Games
+publisher: Big Fish Games
+genre: Card Game;Solitaire
+description:
+  Play through 130 challenging solitaire levels and chase away the Jotun Idyl!
+  With Nordic themes and visuals, your solitaire gameplay will be extremely
+  enjoyable. Exercise your brain and fight boredom... as you fight ancient gods!
+  Play through challenging levels as the story unveils through the cards you've
+  been dealt, with 130+ levels, level boosters, combo and speed rewards, and more!
+release: 2015-06-10
+players: 1
+assets.boxfront: BoxFront/Nordic Storm Solitaire (USA).jpg
+assets.video: Video/Nordic Storm Solitaire (USA).mp4
+x-url: https://www.bigfishgames.com/us/en/games/11167/nordic-storm-solitaire/
 x-co-op: No
 x-playable: Yes
 
@@ -1206,6 +1308,29 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Please, Touch The Artwork (USA)
+file: Roms/Computer/Legacy Games/P/Please, Touch The Artwork (USA)/Please, Touch The Artwork (USA).json
+developer: Thomas Waterzooi
+publisher: Thomas Waterzooi
+genre: Puzzle;General
+description:
+  There are 160 paintings to touch (3~4 hours of gameplay) spread over 3 unique
+  games. The 1st game tells the origin story of pure abstract art. It’s a
+  challenging puzzle where you’ll add colors and lines to a canvas to recreate
+  abstract paintings. In the 2nd game you’ll move to a big city, only to be
+  overwhelmed with mixed emotions. You'll be exploring the maze of New York City
+  while collecting words from a poem. In the 3rd game you’ll help Boogie & Woogie,
+  2 squares who just want to be together, by figuring out how obstacles influence
+  Woogie’s path, in a complex growing society.
+release: 2022-01-26
+players: 1
+assets.boxfront: BoxFront/Please, Touch The Artwork (USA).jpg
+assets.video: Video/Please, Touch The Artwork (USA).mp4
+x-url: https://store.steampowered.com/app/1097100/Please_Touch_The_Artwork/
+x-co-op: No
+x-playable: Yes
+
+
 game: Pride and Prejudice - Blood Ties Collector's Edition (USA)
 file: Roms/Computer/Legacy Games/P/Pride and Prejudice - Blood Ties Collector's Edition (USA)/Pride and Prejudice - Blood Ties Collector's Edition (USA).json
 developer: Wonderland
@@ -1267,7 +1392,31 @@ description:
   for an illustrious Hidden-Object epic!
 release: 2023-11-17
 players: 1
+assets.boxfront: BoxFront/Royal Romances - Cursed Hearts Collector's Edition (USA).jpg
+assets.video: Video/Royal Romances - Cursed Hearts Collector's Edition (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/18764/royal-romances-cursed-hearts-ce/
+x-co-op: No
+x-playable: Yes
+
+
+game: Royal Romances - Forbidden Magic Collector's Edition (USA)
+file: Roms/Computer/Legacy Games/R/Royal Romances - Forbidden Magic Collector's Edition (USA)/Royal Romances - Forbidden Magic Collector's Edition (USA).json
+developer: Do Games Limited
+publisher: Big Fish Games
+genre: Puzzle;Hidden Object
+description:
+  What can a human do in a desperate situation or for the chance for unfathomable
+  power and love? The murky air becomes heavier and harder to breathe, monsters
+  roam the forest, and dark magic taint smothers everything within its reach. Ida
+  and Illeon are about to strike, fulfilling their devious plan. Face battles with
+  your people, find love and endure loss as you get ready to defend the lands from
+  mortal threat! Can a simple bard defeat a monstrous werewolf? Can a villain
+  change its nature?
+release: 2023-02-15
+players: 1
+assets.boxfront: BoxFront/Royal Romances - Forbidden Magic Collector's Edition (USA).jpg
+assets.video: Video/Royal Romances - Forbidden Magic Collector's Edition (USA).mp4
+x-url: https://www.bigfishgames.com/us/en/games/15822/royal-romances-forbidden-magic-ce/
 x-co-op: No
 x-playable: Yes
 
@@ -1427,6 +1576,29 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Time Travel - Escape Room Game (USA)
+file: Roms/Computer/Legacy Games/T/Time Travel - Escape Room Game (USA)/Time Travel - Escape Room Game (USA).json
+developer: Saltium Games
+publisher: Peaksel
+genre: Puzzle;General
+description:
+  A revolutionary time machine is developed by a genius doctor in his lab. The
+  main part of the machine that makes travel through time possible is a rare
+  shimmering crystal. As time traveling is a very complex thing, the time machine
+  breaks all the time which makes his time travelings unpredictable. Whenever the
+  time travel machine breaks, the crystal falls out and disappears somewhere in
+  the scene. Be a master of this 100 room escape game, solve demanding puzzles,
+  find the key in the form of a rare crystal and escape the time you got stuck in.
+  Start time traveling now!
+release: 2024-08-26
+players: 1
+assets.boxfront: BoxFront/Time Travel - Escape Room Game (USA).jpg
+assets.video: Video/Time Travel - Escape Room Game (USA).mp4
+x-url: https://store.steampowered.com/app/3094600/Time_Travel_Escape_Room_Game/
+x-co-op: No
+x-playable: Yes
+
+
 game: Treasure Masters Inc. - The Lost City (USA)
 file: Roms/Computer/Legacy Games/T/Treasure Masters Inc. - The Lost City (USA)/Treasure Masters Inc. - The Lost City (USA).json
 developer: Casa Games
@@ -1519,6 +1691,8 @@ description:
   mystery and save the journalist before it's too late!
 release: 2017-01-14
 players: 1
+assets.boxfront: BoxFront/Wisbey Mystery (USA).jpg
+assets.video: Video/Wisbey Mystery (USA).mp4
 x-url: https://www.bigfishgames.com/us/en/games/11620/the-wisbey-mystery/
 x-co-op: No
 x-playable: Yes

@@ -1,4 +1,7 @@
 {
+    "files": [
+        "HiddenverseDividedKingdom_XHKLDDX.exe"
+    ],
     "legacy": {
         "appid": "02403227-b48a-44e8-9265-257cda23229c",
         "appurl": "https://www.bigfishgames.com/us/en/games/14392/hiddenverse-divided-kingdom/",
@@ -6,5 +9,6 @@
         "keys": [],
         "name": "Hiddenverse: Divided Kingdom",
         "paths": []
-    }
+    },
+    "transform_file": "HiddenverseDividedKingdom_XHKLDDX.exe"
 }

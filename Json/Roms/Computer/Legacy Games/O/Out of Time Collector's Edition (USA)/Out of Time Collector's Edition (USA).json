@@ -1,4 +1,7 @@
 {
+    "files": [
+        "OutOfTimeCE_T1TOHNL.exe"
+    ],
     "legacy": {
         "appid": "33ce40fc-14db-46e2-b2ab-23ff6aa52f87",
         "appurl": "https://www.bigfishgames.com/us/en/games/15746/out-of-time-collectors-edition/",
@@ -6,5 +9,6 @@
         "keys": [],
         "name": "Out of Time CE",
         "paths": []
-    }
+    },
+    "transform_file": "OutOfTimeCE_T1TOHNL.exe"
 }
