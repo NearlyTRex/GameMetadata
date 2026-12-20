@@ -1,0 +1,18 @@
+{
+    "gog": {
+        "appid": "1433238834",
+        "appname": "worms_world_party_remastered",
+        "appurl": "https://www.gog.com/en/game/worms_world_party_remastered",
+        "buildid": "1134",
+        "keys": [
+            "HKEY_CURRENT_USER/Software/Team17DigitalLTD/WormsWorldParty/Options",
+            "HKEY_CURRENT_USER/Software/Team17SoftwareLTD/BankEditor"
+        ],
+        "name": "Worms World Party Remastered",
+        "paths": [
+            "GAME_INSTALL_DIR/User/SavedLevels",
+            "GAME_INSTALL_DIR/User/Schemes",
+            "GAME_INSTALL_DIR/save/WG.WWP"
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "gog": {
+        "appid": "1263855454",
+        "appname": "deathkeep",
+        "appurl": "https://www.gog.com/en/game/deathkeep",
+        "buildid": "3.6",
+        "keys": [],
+        "name": "DeathKeep",
+        "paths": [
+            "GAME_INSTALL_DIR/DkSave*.sav",
+            "GAME_INSTALL_DIR/Keys.sav"
+        ]
+    }
+}

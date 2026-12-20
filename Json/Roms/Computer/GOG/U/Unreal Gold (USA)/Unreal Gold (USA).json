@@ -17,7 +17,8 @@
         "name": "Unreal Gold",
         "paths": [
             "GAME_INSTALL_DIR/Save",
-            "GAME_INSTALL_DIR/System/*.ini"
+            "GAME_INSTALL_DIR/System/*.ini",
+            "GAME_INSTALL_DIR/System64/*.ini"
         ]
     },
     "transform_file": "setup_unreal_gold_2.0.0.6.exe"

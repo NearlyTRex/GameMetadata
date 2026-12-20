@@ -5,13 +5,19 @@
         "appurl": "https://www.gog.com/en/game/resident_evil",
         "buildid": "1.0 hotfix4",
         "keys": [
+            "HKEY_CURRENT_USER/SOFTWARE/CAPCOM/STEAM_R EVIL1",
+            "HKEY_LOCAL_MACHINE/SOFTWARE/CAPCOM/BIO HAZARD",
+            "HKEY_LOCAL_MACHINE/SOFTWARE/CAPCOM/RESIDENT EVIL",
             "HKEY_LOCAL_MACHINE/Software/capcom/BIO HAZARD",
             "HKEY_LOCAL_MACHINE/Software/capcom/RESIDENT EVIL"
         ],
         "name": "Resident Evil",
         "paths": [
-            "GAME_INSTALL_DIR/SAVE/savedat*.dat",
-            "GAME_INSTALL_DIR/SAVE/savedata"
+            "GAME_INSTALL_DIR/SAVE",
+            "GAME_INSTALL_DIR/english/SAVE",
+            "GAME_INSTALL_DIR/french/SAVE",
+            "GAME_INSTALL_DIR/german/SAVE",
+            "GAME_INSTALL_DIR/japanese/SAVE"
         ]
     }
 }

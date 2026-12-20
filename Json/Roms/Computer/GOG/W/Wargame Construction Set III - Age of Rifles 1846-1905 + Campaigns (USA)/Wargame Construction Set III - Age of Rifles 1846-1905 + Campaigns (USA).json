@@ -1,0 +1,14 @@
+{
+    "gog": {
+        "appid": "1180139263",
+        "appname": "wargame_construction_set_iii_age_of_rifles_18461905_campaigns",
+        "appurl": "https://www.gog.com/en/game/wargame_construction_set_iii_age_of_rifles_18461905_campaigns",
+        "buildid": "1.0",
+        "keys": [],
+        "name": "Wargame Construction Set III: Age of Rifles 1846-1905 + Campaigns",
+        "paths": [
+            "GAME_INSTALL_DIR/GAME/RIFLES/SCENARIO/*.sav",
+            "GAME_INSTALL_DIR/GAME/RIFLES/WORK"
+        ]
+    }
+}

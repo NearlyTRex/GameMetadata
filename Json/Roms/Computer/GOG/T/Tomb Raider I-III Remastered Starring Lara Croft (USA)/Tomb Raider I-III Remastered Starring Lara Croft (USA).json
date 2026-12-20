@@ -3,9 +3,11 @@
         "appid": "1407750955",
         "appname": "tomb_raider_i_to_iii_remastered",
         "appurl": "https://www.gog.com/en/game/tomb_raider_i_to_iii_remastered",
-        "buildid": "1.01 Patch 4",
+        "buildid": "Day 90",
         "keys": [],
         "name": "Tomb Raider I-III Remastered Starring Lara Croft",
-        "paths": []
+        "paths": [
+            "USER_PROFILE_DIR/AppData/Roaming/TRX"
+        ]
     }
 }

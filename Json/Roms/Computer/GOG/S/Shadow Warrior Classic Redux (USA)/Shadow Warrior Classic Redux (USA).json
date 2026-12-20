@@ -11,6 +11,7 @@
         "name": "Shadow Warrior Classic Redux",
         "paths": [
             "GAME_INSTALL_DIR/gameroot/game0_#.sav",
+            "GAME_INSTALL_DIR/gameroot/game0_*.sav",
             "GAME_INSTALL_DIR/gameroot/sw-redux-local.cfg",
             "GAME_INSTALL_DIR/gameroot/sw-redux.cfg"
         ]

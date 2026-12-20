@@ -19,8 +19,7 @@
         "keys": [],
         "name": "Barrow Hill: Curse of the Ancient Circle",
         "paths": [
-            "GAME_INSTALL_DIR/*.sav",
-            "GAME_INSTALL_DIR/savegame#.sav",
+            "GAME_INSTALL_DIR/savegame*.sav",
             "GAME_INSTALL_DIR/settings.mat"
         ]
     },

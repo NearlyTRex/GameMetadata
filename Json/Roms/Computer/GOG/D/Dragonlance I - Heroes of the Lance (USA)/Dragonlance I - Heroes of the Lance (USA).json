@@ -6,6 +6,10 @@
         "buildid": "2.1",
         "keys": [],
         "name": "Heroes of the Lance",
-        "paths": []
+        "paths": [
+            "GAME_INSTALL_DIR/HISCORES.DAT",
+            "GAME_INSTALL_DIR/INSTALL.CFG",
+            "GAME_INSTALL_DIR/SAVEGAME.DAT"
+        ]
     }
 }

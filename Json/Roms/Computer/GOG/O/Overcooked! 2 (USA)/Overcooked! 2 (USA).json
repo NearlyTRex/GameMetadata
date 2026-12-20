@@ -8,6 +8,8 @@
             "HKEY_CURRENT_USER/Software/Team17/Overcooked2"
         ],
         "name": "Overcooked! 2",
-        "paths": []
+        "paths": [
+            "USER_PROFILE_DIR/AppData/LocalLow/Team17/Overcooked2"
+        ]
     }
 }

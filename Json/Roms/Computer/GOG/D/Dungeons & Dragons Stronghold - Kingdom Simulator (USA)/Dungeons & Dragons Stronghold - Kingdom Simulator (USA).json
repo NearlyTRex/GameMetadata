@@ -1,0 +1,16 @@
+{
+    "gog": {
+        "appid": "1441096928",
+        "appname": "dd_stronghold_kingdom_simulator",
+        "appurl": "https://www.gog.com/en/game/dd_stronghold_kingdom_simulator",
+        "buildid": "1.0",
+        "keys": [],
+        "name": "D&D Stronghold: Kingdom Simulator",
+        "paths": [
+            "GAME_INSTALL_DIR/GAME.CFG",
+            "GAME_INSTALL_DIR/HIGH.TXT",
+            "GAME_INSTALL_DIR/STRONG.SAV/SAVE.*",
+            "GAME_INSTALL_DIR/STRONG.SAV/SAVES.TXT"
+        ]
+    }
+}

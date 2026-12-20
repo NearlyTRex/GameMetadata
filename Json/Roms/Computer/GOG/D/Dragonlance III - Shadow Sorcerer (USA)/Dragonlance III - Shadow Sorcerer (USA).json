@@ -6,6 +6,9 @@
         "buildid": "2.0",
         "keys": [],
         "name": "Shadow Sorcerer",
-        "paths": []
+        "paths": [
+            "GAME_INSTALL_DIR/SAVEGAME.DIR",
+            "GAME_INSTALL_DIR/SAVEGAME._*_"
+        ]
     }
 }

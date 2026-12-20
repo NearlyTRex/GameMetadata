@@ -1,0 +1,15 @@
+{
+    "gog": {
+        "appid": "1979367321",
+        "appname": "warbreeds",
+        "appurl": "https://www.gog.com/en/game/warbreeds",
+        "buildid": "1.2a",
+        "keys": [],
+        "name": "Warbreeds",
+        "paths": [
+            "GAME_INSTALL_DIR/DATA/SAVES",
+            "GAME_INSTALL_DIR/DATA/prefs.dbg",
+            "GAME_INSTALL_DIR/WARBREED.CFG"
+        ]
+    }
+}

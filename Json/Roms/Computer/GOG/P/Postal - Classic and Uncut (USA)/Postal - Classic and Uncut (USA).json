@@ -18,6 +18,9 @@
         "keys": [],
         "name": "POSTAL: Classic and Uncut",
         "paths": [
+            "GAME_INSTALL_DIR/POSTAL.INI",
+            "GAME_INSTALL_DIR/Postal Plus.ini",
+            "GAME_INSTALL_DIR/savegame",
             "USER_PROFILE_DIR/AppData/Roaming/RunningWithScissors/Postal Plus"
         ]
     },

@@ -35,7 +35,8 @@
         "name": "Batman\u2122: Arkham Knight",
         "paths": [
             "GAME_INSTALL_DIR/BMGame/Config",
-            "GAME_INSTALL_DIR/BMGame/SaveData"
+            "GAME_INSTALL_DIR/BMGame/SaveData",
+            "USER_PROFILE_DIR/Documents/WB Games/Batman Arkham Knight"
         ]
     },
     "transform_file": "setup_batman_arkham_knight_1.98_(37902).exe"
