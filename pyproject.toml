@@ -1,0 +1,14 @@
+# Python only runs the tests here. They hold every game JSON file and Pegasus metadata file to the
+# fields JoyBox needs, and pytest-testrex holds the tests themselves to its layout and quality
+# rules. There is no Python package to install.
+[tool.pytest.ini_options]
+testpaths = ["Tests"]
+# The suites mirror the repository, so two test files may share a basename
+addopts = "--import-mode=importlib"
+# A parametrize list that comes back empty is a collection error, not a silent skip
+empty_parameter_set_mark = "fail_at_collect"
+
+[tool.testrex]
+# The data needs no program outside the test process, so there is no integration suite
+suites = ["unit"]
+integration_suites = []

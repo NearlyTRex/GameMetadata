@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: ci-${{ github.ref }}
+  # Only pull requests: a newer push supersedes their run. On main every run
+  # finishes, since each push's secret scan covers only that push's commits.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  lint:
+    name: Lint
+    uses: NearlyTRex/Workflows/.github/workflows/lint.yml@8d2df6641034b3c12bcea6ff8c0f2054e314fd9d # v0.2.32
+    permissions:
+      contents: read
+
+  # Holds every game JSON and Pegasus metadata file to the minimum fields JoyBox
+  # needs, and the tests to pytest-testrex's rules. There is no Python package
+  # to measure, so coverage is off.
+  test:
+    name: Tests
+    uses: NearlyTRex/Workflows/.github/workflows/python-ci.yml@8d2df6641034b3c12bcea6ff8c0f2054e314fd9d # v0.2.32
+    permissions:
+      contents: read
+    with:
+      coverage: false
