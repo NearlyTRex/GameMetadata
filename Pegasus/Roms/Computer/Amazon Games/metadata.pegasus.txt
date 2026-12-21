@@ -1149,6 +1149,8 @@ x-playable: Yes
 
 game: Caravan SandWitch (USA)
 file: Roms/Computer/Amazon Games/C/Caravan SandWitch (USA)/Caravan SandWitch (USA).json
+developer: Plane Toast
+publisher: Dear Villagers
 genre: Adventure;Puzzle
 description:
   In Caravan SandWitch, embark on a journey across a Sci-Fi Provence-like world,
@@ -1313,6 +1315,8 @@ x-playable: Yes
 
 game: Deep Sky Derelicts (USA)
 file: Roms/Computer/Amazon Games/D/Deep Sky Derelicts (USA)/Deep Sky Derelicts (USA).json
+developer: Snowhound Games
+publisher: 1C Entertainment
 genre: Role-Playing;Strategy
 description:
   Deep Sky Derelicts is an original combination of turn-based strategy and RPG,
@@ -1394,6 +1398,8 @@ x-playable: Yes
 
 game: Dread Templar (USA)
 file: Roms/Computer/Amazon Games/D/Dread Templar (USA)/Dread Templar (USA).json
+developer: T19 Games
+publisher: Fulqrum Publishing
 genre: Action;Shooter;Virtual Console
 description:
   Dread Templar is a fast-paced retro FPS that combines 90s classic shooter
@@ -2152,6 +2158,18 @@ x-playable: Yes
 
 game: Havendock (USA)
 file: Roms/Computer/Amazon Games/H/Havendock (USA)/Havendock (USA).json
+developer: YYZ Studio
+publisher: Pretty Soon
+genre: Simulation;Management;Sandbox
+description:
+  Havendock is a cozy colony sim set in the middle of the ocean. You build a haven
+  for castaways from the ground up, manage resources and grow a small floating
+  settlement into a thriving, high-tech society.
+  .
+  Welcome settlers and explore new lands. Farm, raise animals and automate work
+  with robots. Engineer projects like power plants and even a rocket. Build boats,
+  explore with a submarine and set up underwater farms.
+release: 2025-04-22
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -2232,6 +2250,24 @@ x-playable: Yes
 
 game: Kiborg (USA)
 file: Roms/Computer/Amazon Games/K/Kiborg (USA)/Kiborg (USA).json
+developer: Sobaka Studio
+publisher: Sobaka Studio
+genre: Action;Roguelike;Beat 'em Up
+description:
+  KIBORG is a brutal rogue-lite beat 'em up where you add cybernetic implants to
+  your body on every run. You have been sent to a notorious prison for crimes you
+  did not commit, and death offers no escape: dead prisoners are rebuilt to keep
+  serving their sentences.
+  .
+  You face a 1,300-year sentence. Your only way out is to win "The Last Ticket", a
+  violent reality show where you fight through hordes of inmates to reach a
+  shuttle on the prison roof.
+  .
+  The game mixes old-school beat 'em up, shooter and roguelike gameplay, with
+  dismemberment and dozens of enemy types. Replace body parts with cybernetic
+  implants and combine augmentations, mutations, melee weapons and firearms into a
+  huge range of builds.
+release: 2025-04-30
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -2490,30 +2526,6 @@ x-co-op: No
 x-playable: Yes
 
 
-game: Mystery Case Files - Black Crown (USA)
-file: Roms/Computer/Amazon Games/M/Mystery Case Files - Black Crown (USA)/Mystery Case Files - Black Crown (USA).json
-developer: Eipix Entertainment
-publisher: Big Fish Games
-genre: Puzzle;Hidden Object
-description:
-  When a patient at the Manchester Asylum draws a huge crown covering the walls of
-  her cell, you're sent to learn what, if anything, it has to do with your past.
-  But when the inmates escape, there's only one way for you to regain control --
-  find the Black Crown before they do. You'll need to gather your wits and use all
-  your abilities to learn the identity of "Jane Doe" and solve the mystery of the
-  Black Crown in this new chapter of the classic hidden-object puzzle adventure
-  game series!
-release: 2019-11-26
-players: 1
-assets.boxfront: BoxFront/Mystery Case Files - Black Crown (USA).jpg
-assets.boxback: BoxBack/Mystery Case Files - Black Crown (USA).jpg
-assets.background: Background/Mystery Case Files - Black Crown (USA).jpg
-assets.screenshot: Screenshot/Mystery Case Files - Black Crown (USA).jpg
-assets.video: Video/Mystery Case Files - Black Crown (USA).mp4
-x-co-op: No
-x-playable: Yes
-
-
 game: Mystery Case Files - Black Crown Collector's Edition (USA)
 file: Roms/Computer/Amazon Games/M/Mystery Case Files - Black Crown Collector's Edition (USA)/Mystery Case Files - Black Crown Collector's Edition (USA).json
 developer: Eipix Entertainment
@@ -2737,6 +2749,24 @@ x-playable: Yes
 
 game: Pro Basketball Manager 2026 (USA)
 file: Roms/Computer/Amazon Games/P/Pro Basketball Manager 2026 (USA)/Pro Basketball Manager 2026 (USA).json
+developer: Umix Studios
+publisher: Umix Studios
+genre: Sports;Management;Simulation
+description:
+  Lead your club to greatness in Pro Basketball Manager 2026. The Basketball
+  Champions League arrives with 53 licensed teams. As head coach and architect of
+  a basketball dynasty, you make the decisions on tactics, finances, recruitment
+  and the locker room needed to dominate at home and across the continent.
+  .
+  Manage one of more than 2,000 professional teams in 90 domestic leagues,
+  including 17 women's leagues, or take charge of a national team. Scout everyone
+  from youth prospects to established stars, handle team chemistry and morale,
+  negotiate transfers and dismissals, and develop youth players for the draft.
+  .
+  The graphics were rebuilt in 3D and the interface was redesigned so large tables
+  load much faster. The game ships with a free DataEditor and full Steam Workshop
+  support.
+release: 2025-11-17
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -2796,6 +2826,23 @@ x-playable: Yes
 
 game: Reflections of Life - Dark Architect Collector's Edition (USA)
 file: Roms/Computer/Amazon Games/R/Reflections of Life - Dark Architect Collector's Edition (USA)/Reflections of Life - Dark Architect Collector's Edition (USA).json
+developer: Grandma Studios
+publisher: Big Fish Games
+genre: Hidden Object;Adventure;Puzzle
+description:
+  You've been summoned to save the Fantastic Worlds from evil! A mysterious evil
+  being and his monsters and spies are bent on destruction. With an owl companion
+  and a magical amulet, you must investigate the threat and expose a traitorous
+  plot.
+  .
+  This fantasy hidden-object puzzle adventure, from the studio behind Reflections
+  of Life: Equilibrium, has scenes built around silhouettes, interactive objects
+  and riddles, plus pop-up book style mini-games.
+  .
+  The Collector's Edition adds a full alternate ending, an extra pop-up book game,
+  replayable scenes and mini-games, animated observers and hidden prizes, a built-
+  in strategy guide, and soundtracks, wallpapers and game art.
+release: 2016-01-14
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -3033,6 +3080,7 @@ x-playable: Yes
 
 game: Squirrel with a Gun (USA)
 file: Roms/Computer/Amazon Games/S/Squirrel with a Gun (USA)/Squirrel with a Gun (USA).json
+developer: Dee Dee Creations
 publisher: Maximum Entertainment
 genre: Action;Adventure;Shooter;Sandbox;PlatformTry Action Games
 description:
@@ -3218,6 +3266,8 @@ x-playable: Yes
 
 game: Survival - Fountain of Youth (USA)
 file: Roms/Computer/Amazon Games/S/Survival - Fountain of Youth (USA)/Survival - Fountain of Youth (USA).json
+developer: Odinsoft
+publisher: Twin Sails Interactive
 genre: Action;Adventure;Productivity
 description:
   Survival: Fountain of Youth is a challenging single-player open-world adventure
@@ -3247,6 +3297,24 @@ x-playable: Yes
 
 game: Technotopia (USA)
 file: Roms/Computer/Amazon Games/T/Technotopia (USA)/Technotopia (USA).json
+developer: Yustas
+publisher: Alawar Entertainment
+genre: Strategy;Simulation;Card Game
+description:
+  Welcome to Technotopia, a city-builder card game. You play an AI designed to
+  build the perfect city: build districts, meet the community's needs and balance
+  the demands of rival factions.
+  .
+  Social and economic conflicts have rocked the world, and the authorities created
+  Iris, an AI meant to build a utopia. Use a deck of randomly drawn cards to raise
+  skyscrapers, parks, residential districts and highways, and decide what the
+  ideal city looks like.
+  .
+  Four factions fight for control of the city: capitalists, aristocrats,
+  politicians and the common people. As arbiter, you weigh their demands, deal
+  with crises such as housing fire victims or fighting gangs, and trade favors
+  with hackers, oligarchs, criminals and inventors to keep order.
+release: 2024-10-23
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -3254,6 +3322,8 @@ x-playable: Yes
 
 game: Terraforming Mars (USA)
 file: Roms/Computer/Amazon Games/T/Terraforming Mars (USA)/Terraforming Mars (USA).json
+developer: Luckyhammers
+publisher: Asmodee Digital
 genre: Strategy;Board;Virtual Console
 description:
   In Terraforming Mars, you play a corporation sponsored by the World Government
@@ -3434,6 +3504,24 @@ x-playable: Yes
 
 game: Wall World 2 (USA)
 file: Roms/Computer/Amazon Games/W/Wall World 2 (USA)/Wall World 2 (USA).json
+developer: Alawar Entertainment
+publisher: Alawar Entertainment
+genre: Action;Strategy;Roguelike
+description:
+  The adventure in the mysterious world of the Wall continues! Pilot your
+  robospider into the depths of the Wall, search for lost artifacts and
+  technologies, upgrade your gear and fight off hordes of monsters.
+  .
+  This sequel to the mining rogue-lite expands the mechanics with new challenges
+  and deeper gameplay. Explore procedurally generated mines full of discoveries
+  and dangers, extract resources and use lost technologies to upgrade your
+  robospider and exosuit. The Wall changes over time and holds anomalies that can
+  help or hinder you. The mysterious Hole holds both deadly threats and long-lost
+  answers.
+  .
+  Between expeditions, customize your robospider in the sphere city and meet new
+  characters.
+release: 2025-11-11
 players: 1
 x-co-op: No
 x-playable: Yes
