@@ -1,0 +1,38 @@
+name: Pages
+
+# Publishes the collection website: the category pages JoyBox writes to
+# Published/, plus an index built by scripts/build_site.py. A pull request
+# only checks that the site still builds.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Published/**"
+      - "scripts/build_site.py"
+      - ".github/workflows/pages.yml"
+  pull_request:
+    paths:
+      - "Published/**"
+      - "scripts/build_site.py"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions: {}
+
+# One deployment at a time; a newer one waits instead of cutting off a deploy
+# already under way. Pull requests get a group of their own.
+concurrency:
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'deploy' }}
+  cancel-in-progress: false
+
+jobs:
+  pages:
+    name: Pages
+    uses: NearlyTRex/Workflows/.github/workflows/pages.yml@01297f6eb15be7898ea43c5b0a80d76ab9cd8c6d # v0.2.33
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    with:
+      build-command: python3 scripts/build_site.py Published _site
+      deploy: ${{ github.event_name != 'pull_request' }}
