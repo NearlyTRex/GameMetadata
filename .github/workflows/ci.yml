@@ -16,7 +16,7 @@ concurrency:
 jobs:
   lint:
     name: Lint
-    uses: NearlyTRex/Workflows/.github/workflows/lint.yml@8d2df6641034b3c12bcea6ff8c0f2054e314fd9d # v0.2.32
+    uses: NearlyTRex/Workflows/.github/workflows/lint.yml@01297f6eb15be7898ea43c5b0a80d76ab9cd8c6d # v0.2.33
     permissions:
       contents: read
 
@@ -25,7 +25,7 @@ jobs:
   # to measure, so coverage is off.
   test:
     name: Tests
-    uses: NearlyTRex/Workflows/.github/workflows/python-ci.yml@8d2df6641034b3c12bcea6ff8c0f2054e314fd9d # v0.2.32
+    uses: NearlyTRex/Workflows/.github/workflows/python-ci.yml@01297f6eb15be7898ea43c5b0a80d76ab9cd8c6d # v0.2.33
     permissions:
       contents: read
     with:

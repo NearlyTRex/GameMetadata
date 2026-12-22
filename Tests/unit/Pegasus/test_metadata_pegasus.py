@@ -187,8 +187,10 @@ def test_entry_problems_reports_a_file_on_another_platform():
     """An entry points at JSON under its own platform."""
     entry = {"game": "Game (USA)", "file": "Roms/Sony/Sony PS3/Game (USA)/Game (USA).json"}
     assert entry_problems(entry, "Roms/Sony/Sony PSP/") == [
-        "Game (USA): file Roms/Sony/Sony PS3/Game (USA)/Game (USA).json"
-        " is not under Roms/Sony/Sony PSP/"
+        (
+            "Game (USA): file Roms/Sony/Sony PS3/Game (USA)/Game (USA).json"
+            " is not under Roms/Sony/Sony PSP/"
+        )
     ]
 
 
@@ -196,8 +198,10 @@ def test_entry_problems_reports_a_missing_json_file():
     """An entry's file must exist in the repository."""
     entry = {"game": "Nothing (USA)", "file": "Roms/Sony/Sony PSP/Nothing (USA)/Nothing (USA).json"}
     assert entry_problems(entry, "Roms/Sony/Sony PSP/") == [
-        "Nothing (USA): file Roms/Sony/Sony PSP/Nothing (USA)/Nothing (USA).json"
-        " does not exist under Json/"
+        (
+            "Nothing (USA): file Roms/Sony/Sony PSP/Nothing (USA)/Nothing (USA).json"
+            " does not exist under Json/"
+        )
     ]
 
 
