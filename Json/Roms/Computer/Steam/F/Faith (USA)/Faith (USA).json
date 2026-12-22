@@ -1,0 +1,17 @@
+{
+    "steam": {
+        "appid": "1179080",
+        "appurl": "https://store.steampowered.com/app/1179080",
+        "branchid": "public",
+        "builddate": "1790020267",
+        "buildid": "25416947",
+        "controller_support": "full",
+        "installdir": "STORE_INSTALL_DIR/steamapps/common/FAITH",
+        "keys": [],
+        "name": "FAITH",
+        "paths": [
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1179080",
+            "USER_PROFILE_DIR/AppData/Local/FAITH"
+        ]
+    }
+}

@@ -7,6 +7,9 @@
         "keys": [],
         "name": "Call of Juarez: Bound in Blood",
         "paths": [
+            "GAME_INSTALL_DIR/CoJ2/Out/Settings",
+            "GAME_INSTALL_DIR/CoJ2/Out/profiles",
+            "GAME_INSTALL_DIR/CoJ2/Out/save",
             "USER_PROFILE_DIR/Documents/Call of Juarez - Bound in Blood"
         ]
     }

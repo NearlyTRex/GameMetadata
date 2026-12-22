@@ -8,6 +8,8 @@
         "name": "Saints Row\u00ae: The Third\u2122 Remastered",
         "paths": [
             "GAME_INSTALL_DIR/display.ini",
+            "USER_PROFILE_DIR/AppData/Local/GOG.com/Galaxy/Applications/53610945248137475/Storage/Shared/Files/*.sr3s_pc",
+            "USER_PROFILE_DIR/AppData/Local/GOG.com/Galaxy/Applications/53610945248137475/Storage/Shared/Files/sr3DEF_PROFILE",
             "USER_PROFILE_DIR/AppData/Local/Saints Row The Third/Remastered"
         ]
     }
