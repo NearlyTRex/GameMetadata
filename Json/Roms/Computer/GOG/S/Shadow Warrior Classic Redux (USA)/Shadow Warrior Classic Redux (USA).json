@@ -10,6 +10,7 @@
         "keys": [],
         "name": "Shadow Warrior Classic Redux",
         "paths": [
+            "GAME_INSTALL_DIR/*.sav",
             "GAME_INSTALL_DIR/gameroot/game0_#.sav",
             "GAME_INSTALL_DIR/gameroot/game0_*.sav",
             "GAME_INSTALL_DIR/gameroot/sw-redux-local.cfg",

@@ -7,7 +7,8 @@
         "keys": [],
         "name": "Worms W.M.D",
         "paths": [
-            "GAME_INSTALL_DIR/CommonData/local.cfg"
+            "GAME_INSTALL_DIR/CommonData/local.cfg",
+            "USER_PUBLIC_DIR/Documents/Team17/WormsWMD"
         ]
     }
 }

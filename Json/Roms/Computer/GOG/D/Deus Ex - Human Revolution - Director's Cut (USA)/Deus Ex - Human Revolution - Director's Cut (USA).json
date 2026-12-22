@@ -15,7 +15,9 @@
             "HKEY_CURRENT_USER/Software/Eidos/Deus Ex: HRDC"
         ],
         "name": "Deus Ex: Human Revolution - Director\u2019s Cut",
-        "paths": []
+        "paths": [
+            "USER_PROFILE_DIR/Documents/My Games/Deus Ex HRDC"
+        ]
     },
     "transform_file": "setup_deus_ex_human_revolution_-_directors_cut_2.0_(37758).exe"
 }

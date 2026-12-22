@@ -3,11 +3,13 @@
         "appid": "753660",
         "appurl": "https://store.steampowered.com/app/753660",
         "branchid": "public",
-        "builddate": "1745500477",
-        "buildid": "18224234",
+        "builddate": "1791386766",
+        "buildid": "25781305",
         "controller_support": "partial",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/AtmaSphere",
-        "keys": [],
+        "keys": [
+            "HKEY_CURRENT_USER/Software/MazenGames/AtmaSphereFinal"
+        ],
         "name": "AtmaSphere",
         "paths": [
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/753660"

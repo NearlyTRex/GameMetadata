@@ -34,7 +34,9 @@
             "HKEY_CURRENT_USER/Software/Subterranean Games/War For The Overworld"
         ],
         "name": "War for the Overworld",
-        "paths": []
+        "paths": [
+            "GAME_INSTALL_DIR/GameData/Maps/Saves"
+        ]
     },
     "transform_file": "setup_war_for_the_overworld_v2.1.0f4_(64bit)_(55093).exe"
 }

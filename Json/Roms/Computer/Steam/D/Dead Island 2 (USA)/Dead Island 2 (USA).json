@@ -1,0 +1,18 @@
+{
+    "steam": {
+        "appid": "934700",
+        "appurl": "https://store.steampowered.com/app/934700",
+        "branchid": "public",
+        "builddate": "1790777445",
+        "buildid": "25629748",
+        "controller_support": "full",
+        "installdir": "STORE_INSTALL_DIR/steamapps/common/Dead Island 2",
+        "keys": [],
+        "name": "Dead Island 2",
+        "paths": [
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/934700",
+            "USER_PROFILE_DIR/AppData/Local/DeadIsland",
+            "USER_PROFILE_DIR/AppData/Local/DeadIslandSteam"
+        ]
+    }
+}

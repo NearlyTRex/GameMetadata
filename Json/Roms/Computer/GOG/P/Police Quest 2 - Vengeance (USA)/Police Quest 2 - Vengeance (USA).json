@@ -20,7 +20,8 @@
         "keys": [],
         "name": "Police Quest 2 - Vengeance",
         "paths": [
-            "GAME_INSTALL_DIR/PQ2"
+            "GAME_INSTALL_DIR/PQ2",
+            "GAME_INSTALL_DIR/cloud_saves/PQSG.*"
         ]
     },
     "transform_file": "setup_police_quest_2_-_vengeance_1._002_(28044).exe"
