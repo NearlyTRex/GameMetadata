@@ -954,7 +954,7 @@ x-playable: Yes
 
 game: Arcadia Fallen (USA)
 file: Roms/Computer/Amazon Games/A/Arcadia Fallen (USA)/Arcadia Fallen (USA).json
-developer: Unknown
+developer: Galdra Studios
 publisher: Self-Published
 genre: Adventure;Role-Playing
 description:
@@ -2369,8 +2369,8 @@ x-playable: Yes
 
 game: Lost Eidolons - Veil of the Witch (USA)
 file: Roms/Computer/Amazon Games/L/Lost Eidolons - Veil of the Witch (USA)/Lost Eidolons - Veil of the Witch (USA).json
-developer: Unknown
-publisher: Unknown
+developer: Ocean Drive Studio, Inc.
+publisher: Ocean Drive Studio, Inc.
 genre: Role-Playing;Strategy
 description:
   A roguelite strategy RPG with turn-based combat set in the world of Lost
@@ -3065,16 +3065,16 @@ x-playable: Yes
 
 game: Spray Paint Simulator (USA)
 file: Roms/Computer/Amazon Games/S/Spray Paint Simulator (USA)/Spray Paint Simulator (USA).json
-developer: Unknown
-publisher: Unknown
+developer: North Star Video Games
+publisher: Whitethorn Games
 genre: Life Simulation
 description:
   A painting simulator: restore worn surfaces by giving them a fresh coat with a
   spray tool, covering every inch for a clean finish, alone or with a second
   player in online co-op.
 release: 2025-05-29
-players: 1
-x-co-op: No
+players: 2
+x-co-op: Yes
 x-playable: Yes
 
 
@@ -3282,7 +3282,7 @@ x-playable: Yes
 
 game: Tavern Talk (USA)
 file: Roms/Computer/Amazon Games/T/Tavern Talk (USA)/Tavern Talk (USA).json
-developer: Unknown
+developer: Gentle Troll Entertainment
 publisher: Self-Published
 genre: Adventure;Life Simulation
 description:
