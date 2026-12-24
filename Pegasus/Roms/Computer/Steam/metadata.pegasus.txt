@@ -4292,6 +4292,7 @@ release: 2009-08-14
 players: 1
 assets.boxfront: BoxFront/Darkness Within - In Pursuit of Loath Nolder (USA).jpg
 assets.video: Video/Darkness Within - In Pursuit of Loath Nolder (USA).mp4
+x-url: https://store.steampowered.com/app/298930
 x-co-op: No
 x-playable: Yes
 
@@ -4352,6 +4353,7 @@ release: 2010-05-28
 players: 1
 assets.boxfront: BoxFront/Darkness Within 2 - The Dark Lineage (USA).jpg
 assets.video: Video/Darkness Within 2 - The Dark Lineage (USA).mp4
+x-url: https://store.steampowered.com/app/298950
 x-co-op: No
 x-playable: Yes
 
@@ -8294,6 +8296,7 @@ release: 2022-01-07
 players: 1
 assets.boxfront: BoxFront/Haunted Hotel - Silent Waters Collector's Edition (USA).jpg
 assets.video: Video/Haunted Hotel - Silent Waters Collector's Edition (USA).mp4
+x-url: https://store.steampowered.com/app/1825350
 x-co-op: No
 x-playable: Yes
 
@@ -9066,6 +9069,16 @@ x-playable: Yes
 
 game: Inside (USA)
 file: Roms/Computer/Steam/I/Inside (USA)/Inside (USA).json
+developer: Playdead
+publisher: Playdead
+genre: Action;Adventure;Indie
+description:
+  Hunted and alone, a boy finds himself drawn into the center of a dark project.
+  .
+  INSIDE is a dark, narrative-driven platformer combining intense action with
+  challenging puzzles. It has been critically acclaimed for its moody art style,
+  ambient soundtrack and unsettling atmosphere.
+release: 2016-07-07
 players: 1
 x-url: https://store.steampowered.com/app/304430
 x-co-op: No
@@ -10604,6 +10617,7 @@ release: 2023-11-07
 players: 1
 assets.boxfront: BoxFront/Little Goody Two Shoes (USA).jpg
 assets.video: Video/Little Goody Two Shoes (USA).mp4
+x-url: https://store.steampowered.com/app/1812370
 x-co-op: No
 x-playable: Yes
 
@@ -11517,6 +11531,7 @@ release: 2009-09-28
 players: 1
 assets.boxfront: BoxFront/Midnight Mysteries - The Edgar Allan Poe Conspiracy (USA).jpg
 assets.video: Video/Midnight Mysteries - The Edgar Allan Poe Conspiracy (USA).mp4
+x-url: https://store.steampowered.com/app/32140
 x-co-op: No
 x-playable: Yes
 
@@ -16361,6 +16376,7 @@ release: 2024-10-08
 players: 1
 assets.boxfront: BoxFront/Silent Hill 2 Remake (USA).jpg
 assets.video: Video/Silent Hill 2 Remake (USA).mp4
+x-url: https://store.steampowered.com/app/2124490
 x-co-op: No
 x-playable: Yes
 

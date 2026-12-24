@@ -5,7 +5,7 @@ launch: {env.JOYBOX_LAUNCH_JSON} -c "Computer" -s "Humble Bundle" -n {file.basen
 game: Amnesia - A Machine For Pigs (USA)
 file: Roms/Computer/Humble Bundle/A/Amnesia - A Machine For Pigs (USA)/Amnesia - A Machine For Pigs (USA).json
 developer: The Chinese Room
-publisher: Frictional Games Video Game Reviews
+publisher: Frictional Games
 genre: Adventure;Horror
 description:
   This world is a Machine. A Machine for Pigs. Fit only for the slaughtering of
@@ -550,7 +550,7 @@ x-playable: Yes
 
 game: Eldritch (USA)
 file: Roms/Computer/Humble Bundle/E/Eldritch (USA)/Eldritch (USA).json
-developer: Minor Key Games Video Game Reviews
+developer: Minor Key Games
 publisher: Minor Key Games
 genre: Action
 description:
@@ -558,7 +558,7 @@ description:
   and H. P. Lovecraft. Unearth ancient secrets and find your way to freedom!
   Sneak, fight, and explore strange worlds! Invoke mystical powers to augment your
   play style! Randomly generated levels provide fresh challenges and
-  opportunities!Video Game Reviews
+  opportunities!
 release: 2013-10-21
 players: 1
 x-co-op: No
@@ -567,14 +567,23 @@ x-playable: Yes
 
 game: Everything (USA)
 file: Roms/Computer/Humble Bundle/E/Everything (USA)/Everything (USA).json
-publisher: Team17 Software Limited
-genre: Life Simulation
+developer: David OReilly
+publisher: David OReilly
+genre: Adventure;Simulation
 description:
-  Date Everything! is a sandbox dating simulator set in the comfort of your own
-  home, featuring 100 fully voice acted datable characters! Let the romance flow
-  between your bed, smoke alarm and... Overwhelming Sense of Existential Dread?
-  Are you ready to Date Everything?
-release: 2025-06-17
+  Everything is an interactive experience where every object in the Universe is
+  a playable character - from animals to planets to galaxies and beyond. Travel
+  between outer and inner space, and explore a vast, interconnected universe of
+  things without enforced goals, scores, or tasks to complete. Everything is a
+  procedural, AI-driven simulation of the systems of nature, seen from the
+  points of view of everything in the Universe.
+  .
+  Learn to transform yourself to create worlds within worlds within worlds, or
+  let go any time to allow Everything to take over and produce a never ending
+  documentary about the world you live in. Narrated by the inspiring philosophy
+  of Alan Watts, and featuring a rich score from composer Ben Lukas Boysen,
+  Everything will give you a new perspective on life.
+release: 2017-04-21
 players: 1
 x-co-op: No
 x-playable: Yes
@@ -712,6 +721,7 @@ x-playable: Yes
 game: Full Throttle Remastered (USA)
 file: Roms/Computer/Humble Bundle/F/Full Throttle Remastered (USA)/Full Throttle Remastered (USA).json
 developer: Double Fine Productions, Inc.
+publisher: Double Fine Productions, Inc.
 genre: Adventure
 description:
   Released by LucasArts in 1995, Full Throttle is a classic graphic adventure
@@ -724,7 +734,7 @@ description:
   Players can switch back and forth between classic and remastered modes, and mix
   and match audio, graphics and user interface to their heart's desire. The've
   also included a concept art browser, and recorded a commentary track with the
-  game's original creators. Video Game Reviews
+  game's original creators.
 release: 2017-04-18
 players: 1
 x-co-op: No
@@ -865,7 +875,7 @@ description:
   * Rich worlds and captivating back stories.
   .
   * Explore the worlds of Insanely Twisted Shadow Planet with friends with
-  multiplayer.Video Game Reviews
+  multiplayer.
 release: 2012-04-17
 players: 1
 x-co-op: No
@@ -1261,7 +1271,7 @@ description:
   playthrough, The Novelist gives life to a unique experience each time you play.
   .
   The decisions you make will define the Kaplans' lives, but they may also tell
-  you something about yourself.Video Game Reviews
+  you something about yourself.
 release: 2013-12-10
 players: 1
 x-co-op: No
@@ -1480,7 +1490,7 @@ description:
   common. Space trains carry passengers and goods all across space. A particular
   space train, however, had some very special cargo. Through a series of
   unfortunate events, this space train gets shot out of orbit and crash lands on a
-  mysterious planet.. with one survivor.Video Game Reviews
+  mysterious planet.. with one survivor.
 release: 2013-11-04
 players: 1
 x-co-op: No
@@ -1898,7 +1908,8 @@ x-playable: Yes
 
 game: Tower of Guns (USA)
 file: Roms/Computer/Humble Bundle/T/Tower of Guns (USA)/Tower of Guns (USA).json
-developer: Terrible Posture Games Video Game Reviews
+developer: Terrible Posture Games
+publisher: Terrible Posture Games
 genre: Action;Shooter
 description:
   Tower of Guns is a fast-paced randomized FPS for the twitch gamer, a short burst
@@ -1921,7 +1932,7 @@ description:
   experience.
   .
   "Lunch-Break" style play sessions: the perfect  game for the gamer with not a
-  lot of time.Video Game Reviews
+  lot of time.
 release: 2014-03-04
 players: 1
 x-co-op: No
