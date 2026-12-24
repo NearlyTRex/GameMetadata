@@ -1,0 +1,17 @@
+{
+    "steam": {
+        "appid": "361420",
+        "appurl": "https://store.steampowered.com/app/361420",
+        "branchid": "public",
+        "builddate": "1797443833",
+        "buildid": "27271880",
+        "controller_support": "full",
+        "installdir": "STORE_INSTALL_DIR/steamapps/common/ASTRONEER",
+        "keys": [],
+        "name": "ASTRONEER",
+        "paths": [
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/361420",
+            "USER_PROFILE_DIR/AppData/Local/Astro"
+        ]
+    }
+}

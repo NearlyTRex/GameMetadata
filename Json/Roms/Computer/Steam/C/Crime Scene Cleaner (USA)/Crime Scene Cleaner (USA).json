@@ -1,0 +1,18 @@
+{
+    "steam": {
+        "appid": "1040200",
+        "appurl": "https://store.steampowered.com/app/1040200",
+        "branchid": "public",
+        "builddate": "1792495427",
+        "buildid": "26046462",
+        "controller_support": "full",
+        "installdir": "STORE_INSTALL_DIR/steamapps/common/Crime Scene Cleaner",
+        "keys": [
+            "HKEY_CURRENT_USER/Software/President Studio/CrimeCleaner"
+        ],
+        "name": "Crime Scene Cleaner",
+        "paths": [
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1040200"
+        ]
+    }
+}

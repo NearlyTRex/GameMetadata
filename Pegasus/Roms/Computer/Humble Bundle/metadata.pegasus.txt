@@ -2,6 +2,34 @@ collection: Computer - Humble Bundle
 launch: {env.JOYBOX_LAUNCH_JSON} -c "Computer" -s "Humble Bundle" -n {file.basename}
 
 
+game: Amnesia - A Machine For Pigs (USA)
+file: Roms/Computer/Humble Bundle/A/Amnesia - A Machine For Pigs (USA)/Amnesia - A Machine For Pigs (USA).json
+developer: The Chinese Room
+publisher: Frictional Games Video Game Reviews
+genre: Adventure;Horror
+description:
+  This world is a Machine. A Machine for Pigs. Fit only for the slaughtering of
+  Pigs.
+  .
+  From the creators of Amnesia: The Dark Descent and Dear Esther comes a new
+  first-person horrorgame that will drag you to the depths of greed, power and
+  madness. It will bury its snout into your ribs and it will eat your heart.
+  .
+  The year is 1899
+  .
+  Wealthy industrialist Oswald Mandus awakes in his bed, wracked with fever and
+  haunted by dreams of a dark and hellish engine. Tortured by visions of a
+  disastrous expedition to Mexico, broken on the failing dreams of an industrial
+  utopia, wracked with guilt and tropical disease, he wakes into a nightmare. The
+  house is silent, the ground beneath him shaking at the will of some infernal
+  machine: all he knows is that his children are in grave peril, and it is up to
+  him to save them.
+release: 2013-09-10
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Amnesia - The Dark Descent (USA)
 file: Roms/Computer/Humble Bundle/A/Amnesia - The Dark Descent (USA)/Amnesia - The Dark Descent (USA).json
 developer: Frictional Games
@@ -520,6 +548,38 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Eldritch (USA)
+file: Roms/Computer/Humble Bundle/E/Eldritch (USA)/Eldritch (USA).json
+developer: Minor Key Games Video Game Reviews
+publisher: Minor Key Games
+genre: Action
+description:
+  Eldritch is a first-person action  game inspired by roguelikes, immersive sims,
+  and H. P. Lovecraft. Unearth ancient secrets and find your way to freedom!
+  Sneak, fight, and explore strange worlds! Invoke mystical powers to augment your
+  play style! Randomly generated levels provide fresh challenges and
+  opportunities!Video Game Reviews
+release: 2013-10-21
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Everything (USA)
+file: Roms/Computer/Humble Bundle/E/Everything (USA)/Everything (USA).json
+publisher: Team17 Software Limited
+genre: Life Simulation
+description:
+  Date Everything! is a sandbox dating simulator set in the comfort of your own
+  home, featuring 100 fully voice acted datable characters! Let the romance flow
+  between your bed, smoke alarm and... Overwhelming Sense of Existential Dread?
+  Are you ready to Date Everything?
+release: 2025-06-17
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: FTL - Faster than Light (USA)
 file: Roms/Computer/Humble Bundle/F/FTL - Faster than Light (USA)/FTL - Faster than Light (USA).json
 developer: Subset Games
@@ -649,6 +709,28 @@ x-co-op: Yes
 x-playable: Yes
 
 
+game: Full Throttle Remastered (USA)
+file: Roms/Computer/Humble Bundle/F/Full Throttle Remastered (USA)/Full Throttle Remastered (USA).json
+developer: Double Fine Productions, Inc.
+genre: Adventure
+description:
+  Released by LucasArts in 1995, Full Throttle is a classic graphic adventure
+  game from Tim Schafer, telling the story of Ben Throttle butt-kicking leader of
+  biker gang the Polecats, who gets caught up in a tale of Motorcycles, Mayhem and
+  Murder. Now over 20 years later, Full Throttle is back in a remastered edition
+  featuring all new hand-drawn and 3D high-resolution artwork, with remastered
+  audio and music.
+  .
+  Players can switch back and forth between classic and remastered modes, and mix
+  and match audio, graphics and user interface to their heart's desire. The've
+  also included a concept art browser, and recorded a commentary track with the
+  game's original creators. Video Game Reviews
+release: 2017-04-18
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Grim Fandango Remastered (USA)
 file: Roms/Computer/Humble Bundle/G/Grim Fandango Remastered (USA)/Grim Fandango Remastered (USA).json
 developer: Double Fine Productions, Inc.
@@ -759,6 +841,49 @@ release: 2012-06-01
 players: 1
 assets.boxfront: BoxFront/Home - A Unique Horror Adventure (USA).jpg
 assets.video: Video/Home - A Unique Horror Adventure (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Insanely Twisted Shadow Planet (USA)
+file: Roms/Computer/Humble Bundle/I/Insanely Twisted Shadow Planet (USA)/Insanely Twisted Shadow Planet (USA).json
+developer: Shadow Planet Productions
+publisher: Microsoft Studios
+genre: Action;Adventure
+description:
+  In this Insanely Twisted, 2-D action-adventure  game, explore unique
+  environments and battle bizarre creatures as you make your way toward the centre
+  of the mysterious Shadow Planet! Solve complex puzzles and upgrade your ship
+  with alien technology as you fight to save your home world.
+  .
+  * Striking and appealing visual style by renowned artist Michel Gagne.
+  .
+  * Innovative and intuitive puzzle design mixed with intense action sequences.
+  .
+  * Unique and visually stunning creatures and environments.
+  .
+  * Rich worlds and captivating back stories.
+  .
+  * Explore the worlds of Insanely Twisted Shadow Planet with friends with
+  multiplayer.Video Game Reviews
+release: 2012-04-17
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
+game: Jazzpunk (USA)
+file: Roms/Computer/Humble Bundle/J/Jazzpunk (USA)/Jazzpunk (USA).json
+developer: Necrophone Games
+publisher: Adult Swim Games
+genre: Adventure
+description:
+  Jazzpunk is a comedy adventure set in an alternate reality Cold War World,
+  plagued with corporate espionage, CyberCrime, and sentient martinis. Gameplay is
+  inspired by spoof comedy films and cartoons of yesteryear, with a focus on weird
+  gadgets, exotic locales, and open-world style exploration.
+release: 2014-02-07
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -1112,6 +1237,37 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Novelist, The (USA)
+file: Roms/Computer/Humble Bundle/N/Novelist, The (USA)/Novelist, The (USA).json
+developer: Kent Hudson
+publisher: Kent Hudson
+genre: Adventure
+description:
+  The Novelist asks one central question: can you achieve your dreams without
+  pushing away the people you love? The  game focuses on Dan Kaplan, a novelist
+  struggling to write the most important book of his career while trying to be the
+  best husband and father he can be. The Kaplans have come to a remote coastal
+  home for the summer, unaware that they're sharing the house with a mysterious
+  ghostly presence: you.
+  .
+  Read the family's thoughts. Explore their memories. Uncover their desires and
+  intervene in their lives. But stay out of sight; you can't help the Kaplans if
+  they know there's a ghost in the house. It's up to you to decide how Dan's
+  career and family life will evolve, but choose carefully; there are no easy
+  answers, and every choice has a cost.
+  .
+  Dan's relationships - to his work, his wife, and his son - react and shift in
+  response to your choices. With a different sequence of events in every
+  playthrough, The Novelist gives life to a unique experience each time you play.
+  .
+  The decisions you make will define the Kaplans' lives, but they may also tell
+  you something about yourself.Video Game Reviews
+release: 2013-12-10
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: OddPlanet (USA)
 file: Roms/Computer/Humble Bundle/O/OddPlanet (USA)/OddPlanet (USA).json
 developer: Piotr Krol
@@ -1127,6 +1283,20 @@ release: 2013-04-27
 players: 1
 assets.boxfront: BoxFront/OddPlanet (USA).jpg
 assets.video: Video/OddPlanet (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: OlliOlli (USA)
+file: Roms/Computer/Humble Bundle/O/OlliOlli (USA)/OlliOlli (USA).json
+developer: General Arcade | Roll7
+publisher: Devolver Digital
+genre: Sports
+description:
+  OlliOlli mixes addictive one-life gameplay with over 120 tricks and grinds
+  across 50 deviously crafted levels, 250 Challenges, Spots Mode and Daily Grind.
+release: 2014-07-22
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -1298,6 +1468,25 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Risk of Rain (USA)
+file: Roms/Computer/Humble Bundle/R/Risk of Rain (USA)/Risk of Rain (USA).json
+developer: Hopoo Games
+publisher: Hopoo Games
+genre: Action;Role-Playing
+description:
+  Risk of Rain is an action platformer/adventure  game with randomized
+  elements.While we don't want to spoil the story, we can let a few things
+  through! The game is set in the distant future, where space transportation is
+  common. Space trains carry passengers and goods all across space. A particular
+  space train, however, had some very special cargo. Through a series of
+  unfortunate events, this space train gets shot out of orbit and crash lands on a
+  mysterious planet.. with one survivor.Video Game Reviews
+release: 2013-11-04
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: Rocketbirds - Hardboiled Chicken (USA)
 file: Roms/Computer/Humble Bundle/R/Rocketbirds - Hardboiled Chicken (USA)/Rocketbirds - Hardboiled Chicken (USA).json
 developer: Ratloop Asia
@@ -1401,6 +1590,22 @@ release: 2010-02-03
 players: 1
 assets.boxfront: BoxFront/Secret of the Magic Crystals Complete (USA).jpg
 assets.video: Video/Secret of the Magic Crystals Complete (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Shadowrun Returns (USA)
+file: Roms/Computer/Humble Bundle/S/Shadowrun Returns (USA)/Shadowrun Returns (USA).json
+developer: Harebrained Schemes
+publisher: Harebrained Schemes
+genre: Role-Playing
+description:
+  MAN MEETS MAGIC & MACHINE. The year is 2054. Magic has returned to the world,
+  awakening powerful creatures of myth and legend. Technology merges with flesh
+  and consciousness. Elves, trolls, orks and dwarves walk among us, while ruthless
+  corporations bleed the world dry.
+release: 2013-07-25
+players: 1
 x-co-op: No
 x-playable: Yes
 
@@ -1617,6 +1822,23 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Tales From Space - Mutant Blobs Attack (USA)
+file: Roms/Computer/Humble Bundle/T/Tales From Space - Mutant Blobs Attack (USA)/Tales From Space - Mutant Blobs Attack (USA).json
+developer: DrinkBox Studios
+publisher: Drinkbox Studios
+genre: Action
+description:
+  Tales from Space: Mutant Blobs Attack is a sci-fi puzzle-platformer of
+  cataclysmic proportions. You're a Blob of alien origin with mutant powers and an
+  insatiable appetite. To the great horror of your former captors (and all of
+  humanity), you have escaped into the world. Consume Everything!!! Regret
+  Nothing!!!!
+release: 2012-08-15
+players: 1
+x-co-op: No
+x-playable: Yes
+
+
 game: TinyKeep (USA)
 file: Roms/Computer/Humble Bundle/T/TinyKeep (USA)/TinyKeep (USA).json
 developer: Phigames
@@ -1670,6 +1892,38 @@ release: 2014-09-29
 players: 1
 assets.boxfront: BoxFront/TinyKeep (USA).jpg
 assets.video: Video/TinyKeep (USA).mp4
+x-co-op: No
+x-playable: Yes
+
+
+game: Tower of Guns (USA)
+file: Roms/Computer/Humble Bundle/T/Tower of Guns (USA)/Tower of Guns (USA).json
+developer: Terrible Posture Games Video Game Reviews
+genre: Action;Shooter
+description:
+  Tower of Guns is a fast-paced randomized FPS for the twitch gamer, a short burst
+  "Lunch Break FPS" not unlike FTL or Binding of Isaac mixed with Doom 2. If
+  you're gonna win, you're gonna do it within an hour. That's a big if though...
+  it won't be easy.
+  .
+  With random enemies, random power ups, random bosses, tons of unlockable items
+  and weapons...and even random-level composition - you never know what to expect!
+  So grab a rocket-launcher, slap a shotgun-modifier on it, pick up a hundred
+  stackable 'double jumps' (or centuple jumps at that point, I suppose) and get to
+  conquering the Tower of Guns!
+  .
+  Tower of Guns was made by a guy named Joe (with his brother Mike composing the
+  music).
+  .
+  A gratuitous amount of bullets and projectiles!
+  .
+  Randomized levels, enemies, loot, and mobs makes for a highly replayable
+  experience.
+  .
+  "Lunch-Break" style play sessions: the perfect  game for the gamer with not a
+  lot of time.Video Game Reviews
+release: 2014-03-04
+players: 1
 x-co-op: No
 x-playable: Yes
 
