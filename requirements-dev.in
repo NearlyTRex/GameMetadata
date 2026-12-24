@@ -2,4 +2,4 @@
 #   pip-compile --generate-hashes --allow-unsafe --strip-extras -o requirements-dev.txt requirements-dev.in
 pytest
 # The meta suite: test layout and quality rules, pylint and ruff over the tests
-pytest-testrex
+pytest-testrex>=0.1.16

@@ -28,7 +28,7 @@ concurrency:
 jobs:
   pages:
     name: Pages
-    uses: NearlyTRex/Workflows/.github/workflows/pages.yml@01297f6eb15be7898ea43c5b0a80d76ab9cd8c6d # v0.2.33
+    uses: NearlyTRex/Workflows/.github/workflows/pages.yml@4bcb85e6203f80865d6c513e006b60c9c70c86a1 # v0.2.38
     permissions:
       contents: read
       pages: write
