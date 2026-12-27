@@ -1,0 +1,17 @@
+{
+    "steam": {
+        "appid": "1159690",
+        "appurl": "https://store.steampowered.com/app/1159690",
+        "branchid": "public",
+        "builddate": "1791806607",
+        "buildid": "25830337",
+        "controller_support": "partial",
+        "installdir": "STORE_INSTALL_DIR/steamapps/common/Voidtrain",
+        "keys": [],
+        "name": "Voidtrain",
+        "paths": [
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1159690",
+            "USER_PROFILE_DIR/AppData/Local/VoidTrain"
+        ]
+    }
+}

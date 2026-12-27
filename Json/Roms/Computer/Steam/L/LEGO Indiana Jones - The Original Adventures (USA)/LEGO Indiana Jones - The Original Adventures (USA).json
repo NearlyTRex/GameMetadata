@@ -1,0 +1,17 @@
+{
+    "steam": {
+        "appid": "32330",
+        "appurl": "https://store.steampowered.com/app/32330",
+        "branchid": "public",
+        "builddate": "unknown",
+        "buildid": "65836",
+        "controller_support": "full",
+        "installdir": "STORE_INSTALL_DIR/steamapps/common/LEGO Indiana Jones The Original Adventures",
+        "keys": [],
+        "name": "LEGO\u24c7 Indiana Jones\u2122: The Original Adventures",
+        "paths": [
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/32330",
+            "USER_PROFILE_DIR/AppData/Local/LucasArts/LEGOIndianaJones"
+        ]
+    }
+}
