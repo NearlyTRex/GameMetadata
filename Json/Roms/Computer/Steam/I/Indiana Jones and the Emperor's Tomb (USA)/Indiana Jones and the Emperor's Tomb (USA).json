@@ -5,11 +5,13 @@
         "branchid": "public",
         "builddate": "1482376838",
         "buildid": "1535441",
+        "cloud_saves": "saves",
         "controller_support": "partial",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Indiana Jones and the Emperors Tomb",
         "keys": [],
         "name": "Indiana Jones\u00ae and the Emperor's Tomb\u2122",
         "paths": [
+            "GAME_INSTALL_DIR/GameData/indy/saves",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/560430"
         ]
     }

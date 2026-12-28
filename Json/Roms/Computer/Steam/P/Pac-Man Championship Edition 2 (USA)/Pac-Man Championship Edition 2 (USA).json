@@ -8,11 +8,14 @@
         "branchid": "public",
         "builddate": "1477649565",
         "buildid": "1400224",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/FLUID",
         "keys": [],
         "name": "PAC-MAN\u2122 CHAMPIONSHIP EDITION 2",
         "paths": [
+            "GAME_INSTALL_DIR/Replay/**/*.dat",
+            "GAME_INSTALL_DIR/SavesDir",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/441380",
             "USER_PROFILE_DIR/AppData/Roaming/Pac-man CE2"
         ]

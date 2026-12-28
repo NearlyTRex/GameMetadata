@@ -10,11 +10,13 @@
         "branchid": "public",
         "builddate": "1710021486",
         "buildid": "13643430",
+        "cloud_saves": "saves",
         "controller_support": "partial",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Unfortunate Spacemen",
         "keys": [],
         "name": "Unfortunate Spacemen",
         "paths": [
+            "GAME_INSTALL_DIR/UnfortunateSpacemen/Config/DefaultInput.ini",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/408900",
             "USER_PROFILE_DIR/AppData/Local/UnfortunateSpacemen"
         ]

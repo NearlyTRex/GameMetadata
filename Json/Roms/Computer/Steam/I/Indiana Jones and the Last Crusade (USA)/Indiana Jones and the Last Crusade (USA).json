@@ -5,11 +5,13 @@
         "branchid": "public",
         "builddate": "unknown",
         "buildid": "19289",
+        "cloud_saves": "saves",
         "controller_support": "unknown",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Indiana Jones and the Last Crusade",
         "keys": [],
         "name": "Indiana Jones and the Last Crusade",
         "paths": [
+            "GAME_INSTALL_DIR/INDY3/savegame.___",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/32310",
             "USER_PROFILE_DIR/AppData/Roaming/LucasArts/Indiana Jones and the Last Crusade"
         ]

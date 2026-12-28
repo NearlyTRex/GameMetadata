@@ -5,12 +5,14 @@
         "branchid": "public",
         "builddate": "1762207230",
         "buildid": "20655265",
+        "cloud_saves": "saves",
         "controller_support": "partial",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Paranormal Cleanup",
         "keys": [],
         "name": "Paranormal Cleanup",
         "paths": [
-            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/2197890"
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/2197890",
+            "USER_PROFILE_DIR/AppData/Local/aCleaningHorror/Saved"
         ]
     }
 }

@@ -5,12 +5,14 @@
         "branchid": "public",
         "builddate": "1675696040",
         "buildid": "10339209",
+        "cloud_saves": "saves",
         "controller_support": "unknown",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/The Dark Pictures Anthology - Little Hope",
         "keys": [],
         "name": "The Dark Pictures Anthology: Little Hope - Friend's Pass",
         "paths": [
-            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1537710"
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1537710",
+            "USER_PROFILE_DIR/AppData/Local/LittleHope"
         ]
     }
 }

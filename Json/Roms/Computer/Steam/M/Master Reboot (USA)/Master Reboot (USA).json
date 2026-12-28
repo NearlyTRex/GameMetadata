@@ -5,11 +5,14 @@
         "branchid": "public",
         "builddate": "unknown",
         "buildid": "160169",
+        "cloud_saves": "saves",
         "controller_support": "partial",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/MasterReboot",
         "keys": [],
         "name": "Master Reboot",
         "paths": [
+            "GAME_INSTALL_DIR/Binaries/Win32/OptionsData.bin",
+            "GAME_INSTALL_DIR/Binaries/Win32/SaveData.bin",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/251850"
         ]
     }

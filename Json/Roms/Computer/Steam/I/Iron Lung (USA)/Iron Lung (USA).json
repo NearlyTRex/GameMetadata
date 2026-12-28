@@ -5,11 +5,13 @@
         "branchid": "public",
         "builddate": "1698084620",
         "buildid": "12439138",
+        "cloud_saves": "saves",
         "controller_support": "partial",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Iron Lung",
         "keys": [],
         "name": "Iron Lung",
         "paths": [
+            "GAME_INSTALL_DIR/save",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1846170"
         ]
     }

@@ -5,12 +5,14 @@
         "branchid": "public",
         "builddate": "1763451868",
         "buildid": "20590049",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/LEGO Voyagers",
         "keys": [],
         "name": "LEGO\u00ae Voyagers",
         "paths": [
-            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1538550"
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1538550",
+            "USER_PROFILE_DIR/AppData/LocalLow/LightBrick/LEGO Voyagers"
         ]
     }
 }

@@ -8,6 +8,7 @@
         "branchid": "public",
         "builddate": "1711504060",
         "buildid": "13861932",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Typoman",
         "keys": [
@@ -15,6 +16,7 @@
         ],
         "name": "Typoman",
         "paths": [
+            "GAME_INSTALL_DIR/SavesDir",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/336240"
         ]
     },
