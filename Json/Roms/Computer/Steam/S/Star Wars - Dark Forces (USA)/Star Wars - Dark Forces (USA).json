@@ -8,11 +8,13 @@
         "branchid": "public",
         "builddate": "1521501762",
         "buildid": "2293941",
+        "cloud_saves": "config",
         "controller_support": "unknown",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Dark Forces",
         "keys": [],
         "name": "STAR WARS\u2122: Dark Forces",
         "paths": [
+            "GAME_INSTALL_DIR/Game/*.CFG",
             "STORE_INSTALL_DIR/steamapps/common/Dark Forces/Game/DARKPILO.CFG",
             "STORE_INSTALL_DIR/steamapps/common/Dark Forces/Game/JEDI.CFG",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/32400"

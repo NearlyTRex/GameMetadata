@@ -5,12 +5,15 @@
         "branchid": "public",
         "builddate": "1792766212",
         "buildid": "26162904",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Metro 2033 Redux",
         "keys": [],
         "name": "Metro 2033 Redux",
         "paths": [
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/286690",
+            "USER_PROFILE_DIR/AppData/Local/4A Games/Metro 2033",
+            "USER_PROFILE_DIR/Documents/4A Games/Metro 2033",
             "USER_PROFILE_DIR/Documents/4A Games/Metro Redux"
         ]
     }

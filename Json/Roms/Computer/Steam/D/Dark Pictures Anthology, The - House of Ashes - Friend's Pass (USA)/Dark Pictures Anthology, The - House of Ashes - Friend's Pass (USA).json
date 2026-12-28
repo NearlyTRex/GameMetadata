@@ -5,12 +5,14 @@
         "branchid": "public",
         "builddate": "1643366623",
         "buildid": "8099365",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/The Dark Pictures Anthology - House of Ashes",
         "keys": [],
         "name": "The Dark Pictures Anthology: House of Ashes - Friend's Pass",
         "paths": [
-            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1775270"
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1775270",
+            "USER_PROFILE_DIR/AppData/Local/HouseOfAshes"
         ]
     }
 }

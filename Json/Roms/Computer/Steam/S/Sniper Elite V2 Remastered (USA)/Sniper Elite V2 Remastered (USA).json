@@ -5,12 +5,14 @@
         "branchid": "public",
         "builddate": "1568020004",
         "buildid": "4159680",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Sniper Elite V2 Remastered",
         "keys": [],
         "name": "Sniper Elite V2 Remastered",
         "paths": [
-            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/728740"
+            "STORE_INSTALL_DIR/userdata/STORE_USER_ID/728740",
+            "USER_PROFILE_DIR/AppData/Local/Sniper Elite V2 Remastered"
         ]
     }
 }

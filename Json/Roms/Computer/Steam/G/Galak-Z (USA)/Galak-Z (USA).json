@@ -8,6 +8,7 @@
         "branchid": "public",
         "builddate": "1477290886",
         "buildid": "1409397",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Galak-Z",
         "keys": [
@@ -15,6 +16,7 @@
         ],
         "name": "GALAK-Z",
         "paths": [
+            "GAME_INSTALL_DIR/*.dat",
             "STORE_INSTALL_DIR/steamapps/common/Galak-Z/SaveData.dat",
             "STORE_INSTALL_DIR/steamapps/common/Galak-Z/steam_autocloud.vdf",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/300580"

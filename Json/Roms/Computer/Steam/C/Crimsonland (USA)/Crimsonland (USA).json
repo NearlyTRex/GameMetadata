@@ -8,11 +8,14 @@
         "branchid": "public",
         "builddate": "1669037307",
         "buildid": "9959747",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Crimsonland",
         "keys": [],
         "name": "Crimsonland",
         "paths": [
+            "GAME_INSTALL_DIR/crimsonland-2003-classic/*.cfg",
+            "GAME_INSTALL_DIR/crimsonland-2003-classic/scores5",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/262830",
             "USER_PROFILE_DIR/AppData/Roaming/10tons/Crimsonland"
         ]

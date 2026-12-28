@@ -5,6 +5,7 @@
         "branchid": "public",
         "builddate": "1531858347",
         "buildid": "2953519",
+        "cloud_saves": "saves",
         "controller_support": "partial",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Indiana Jones and the Infernal Machine",
         "keys": [
@@ -13,6 +14,7 @@
         ],
         "name": "Indiana Jones\u00ae and the Infernal Machine\u2122",
         "paths": [
+            "GAME_INSTALL_DIR/SaveGames",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/904540"
         ]
     }

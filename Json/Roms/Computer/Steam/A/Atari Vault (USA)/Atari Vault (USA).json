@@ -8,13 +8,14 @@
         "branchid": "public",
         "builddate": "1578539826",
         "buildid": "4553289",
+        "cloud_saves": "none",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Atari Vault",
         "keys": [],
         "name": "Atari Vault",
         "paths": [
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/400020",
-            "USER_PROFILE_DIR/AppData/LocalLow/Atari+/Atari Vault"
+            "USER_PROFILE_DIR/AppData/LocalLow/Atari+"
         ]
     },
     "transform_file": "Atari Vault (USA) (4553289).7z"

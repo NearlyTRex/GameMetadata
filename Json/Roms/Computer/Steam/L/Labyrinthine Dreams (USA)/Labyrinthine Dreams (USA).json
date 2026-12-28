@@ -8,11 +8,13 @@
         "branchid": "public",
         "builddate": "unknown",
         "buildid": "661466",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Labyrinthine Dreams",
         "keys": [],
         "name": "Labyrinthine Dreams",
         "paths": [
+            "GAME_INSTALL_DIR/*.rvdata2",
             "STORE_INSTALL_DIR/steamapps/common/Labyrinthine Dreams/AutoSave.rvdata2",
             "STORE_INSTALL_DIR/steamapps/common/Labyrinthine Dreams/Game.ini",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/278570"

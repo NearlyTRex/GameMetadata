@@ -5,11 +5,13 @@
         "branchid": "public",
         "builddate": "1760813241",
         "buildid": "20449401",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Slay the Princess",
         "keys": [],
         "name": "Slay the Princess \u2014 The Pristine Cut",
         "paths": [
+            "GAME_INSTALL_DIR/game/saves",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1989270",
             "USER_PROFILE_DIR/AppData/Roaming/RenPy/SlaythePrincess-1651597024"
         ]

@@ -8,11 +8,13 @@
         "branchid": "public",
         "builddate": "unknown",
         "buildid": "817494",
+        "cloud_saves": "saves",
         "controller_support": "partial",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Knights of the Old Republic II",
         "keys": [],
         "name": "STAR WARS\u2122 Knights of the Old Republic\u2122 II: The Sith Lords\u2122",
         "paths": [
+            "GAME_INSTALL_DIR/cloudsaves",
             "STORE_INSTALL_DIR/steamapps/common/Knights of the Old Republic II/Saves",
             "STORE_INSTALL_DIR/steamapps/common/Knights of the Old Republic II/swkotor2.ini",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/208580"

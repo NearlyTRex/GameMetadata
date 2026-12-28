@@ -8,11 +8,13 @@
         "branchid": "public",
         "builddate": "unknown",
         "buildid": "636599",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/MouseCraft",
         "keys": [],
         "name": "MouseCraft",
         "paths": [
+            "GAME_INSTALL_DIR/User Data/*.xml",
             "STORE_INSTALL_DIR/steamapps/common/MouseCraft/User Data/save.xml",
             "STORE_INSTALL_DIR/steamapps/common/MouseCraft/User Data/settings.xml",
             "STORE_INSTALL_DIR/steamapps/common/MouseCraft/User Data/steam_autocloud.vdf",

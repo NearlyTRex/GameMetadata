@@ -5,6 +5,7 @@
         "branchid": "public",
         "builddate": "1797862877",
         "buildid": "27500607",
+        "cloud_saves": "saves",
         "controller_support": "full",
         "installdir": "STORE_INSTALL_DIR/steamapps/common/Vampire Survivors",
         "keys": [
@@ -12,8 +13,11 @@
         ],
         "name": "Vampire Survivors",
         "paths": [
+            "GAME_INSTALL_DIR/resources/app/.webpack/renderer/*.sav",
             "STORE_INSTALL_DIR/userdata/STORE_USER_ID/1794680",
-            "USER_PROFILE_DIR/AppData/Roaming/Vampire_Survivors"
+            "USER_PROFILE_DIR/AppData/Roaming/Vampire_Survivors",
+            "USER_PROFILE_DIR/AppData/Roaming/Vampire_Survivors_Data",
+            "USER_PROFILE_DIR/AppData/Roaming/Vampire_Survivors_STORE_USER_ID"
         ]
     }
 }
