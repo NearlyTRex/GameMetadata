@@ -1030,7 +1030,6 @@ description:
 release: 2021-04-03
 players: 1
 assets.boxfront: BoxFront/Anamnesis (USA).jpg
-assets.video: Video/Anamnesis (USA).mp4
 x-url: https://blinkingbirchgames.itch.io/anamnesis
 x-co-op: No
 x-playable: Yes
@@ -1473,7 +1472,6 @@ description:
 release: 2019-05-30
 players: 1
 assets.boxfront: BoxFront/Arch Angel Dating Simulator (USA).jpg
-assets.video: Video/Arch Angel Dating Simulator (USA).mp4
 x-url: https://mariabumby.itch.io/arch-angel-dating-simulator
 x-co-op: No
 x-playable: Yes
@@ -1956,7 +1954,6 @@ description:
 release: 2019-09-02
 players: 1
 assets.boxfront: BoxFront/BALIKBAYAN - Returning Home (USA).jpg
-assets.video: Video/BALIKBAYAN - Returning Home (USA).mp4
 x-url: https://temporalhiccup.itch.io/balikbayan
 x-co-op: No
 x-playable: Yes
@@ -1992,7 +1989,6 @@ description:
 release: 2019-10-31
 players: 1
 assets.boxfront: BoxFront/Bad Moon (USA).jpg
-assets.video: Video/Bad Moon (USA).mp4
 x-url: https://adira.itch.io/bad-moon
 x-co-op: No
 x-playable: Yes
@@ -2226,7 +2222,6 @@ description:
 release: 2018-12-30
 players: 1
 assets.boxfront: BoxFront/Behind the Magic (USA).jpg
-assets.video: Video/Behind the Magic (USA).mp4
 x-url: https://randylubin.itch.io/behind-the-magic
 x-co-op: No
 x-playable: Yes
@@ -4149,7 +4144,6 @@ description:
 release: 2019-09-06
 players: 1
 assets.boxfront: BoxFront/Camp Flying Moose for Girls of All Kinds (USA).jpg
-assets.video: Video/Camp Flying Moose for Girls of All Kinds (USA).mp4
 x-url: https://afurness.itch.io/camp-flying-moose
 x-co-op: No
 x-playable: Yes
@@ -5942,7 +5936,6 @@ description:
 release: 2021-05-18
 players: 1
 assets.boxfront: BoxFront/Cut Up Solo - Triplanetary Lensman (USA).jpg
-assets.video: Video/Cut Up Solo - Triplanetary Lensman (USA).mp4
 x-url: https://parts-per-million.itch.io/cut-up-solo-triplanetary-lensman
 x-co-op: No
 x-playable: Yes
@@ -6171,6 +6164,46 @@ release: 2019-11-25
 players: 1
 assets.boxfront: BoxFront/Dark Below, The (USA).jpg
 x-url: https://annalandin.itch.io/the-dark-below
+x-co-op: No
+x-playable: Yes
+
+
+game: Darkspace (USA)
+file: Roms/Computer/Itchio Tabletop/D/Darkspace (USA)/Darkspace (USA).json
+developer: Arcana Games
+publisher: Arcana Games
+genre: Role Playing
+description:
+  Darkspace is an immersive sci-fi experience.
+  .
+  It is the year 2271. Humanity has spread across the solar system, terraforming
+  our moon and many others. You are the crew of the freighter ship Triton, bound
+  for Earth from a mining colony on Charon at the edge of inhabited space. Though
+  the journey takes nearly a decade, you and the rest of the crew will pass most
+  of it in the dreamless sleep of your cryogenic pods...
+  .
+  Five players take on the roles of the crew of the Triton, an ill-fated cargo
+  ship alone in dark space.
+  .
+  The captain, the doctor, the mercenary, the corpo, the synth - one of you is a
+  murderer.
+  .
+  Will you solve the mystery of the Triton before the ship's life support fails?
+  .
+  Darkspace can be played using  any video conferencing software. The screens that
+  will separate you and your fellow crew members are part of the game.
+  .
+  Unlike most murder mysteries no game master or non-player facilitator is needed.
+  Just grab yourself and four friends and you are ready to play. The game file
+  includes character backgrounds, secret information, and over an hour of custom
+  audio to guide your experience.
+  .
+  Warning: Darkspace is intended to be an immersive experience that emulates an
+  intense and stressful situation.
+release: 2021-03-22
+players: 1
+assets.boxfront: BoxFront/Darkspace (USA).jpg
+x-url: https://arcanagames.itch.io/darkspace
 x-co-op: No
 x-playable: Yes
 
@@ -7349,7 +7382,6 @@ description:
 release: 2021-07-14
 players: 1
 assets.boxfront: BoxFront/Drain, The (USA).jpg
-assets.video: Video/Drain, The (USA).mp4
 x-url: https://anodyne-printware.itch.io/the-drain
 x-co-op: No
 x-playable: Yes
@@ -9059,6 +9091,85 @@ x-co-op: No
 x-playable: Yes
 
 
+game: Ex Novo (USA)
+file: Roms/Computer/Itchio Tabletop/E/Ex Novo (USA)/Ex Novo (USA).json
+developer: Sharkbomb Studios, Martin Nerurkar, Konstantinos D.
+publisher: Sharkbomb Studios, Martin Nerurkar, Konstantinos D.
+genre: Role Playing
+description:
+  Ex Novo is a playable city-generator that helps you construct, and populate
+  fictional villages, towns, and cities. This physical game can be played solo or
+  with up to 3 friends. Playtime ranges from 1 to 3 hours.
+  .
+  Meet with your friends, and collaboratively draw the map of your city as you
+  explore the history of its founding, and the forces, factions, and events that
+  shape its development.
+  .
+  Ex Novo is both a fun game, and a tool that helps you build memorable
+  settlements ready for further creative use; the cities generated can for example
+  be used in any sort of narrative endeavors or as settings for pen and paper
+  role-playing game adventures.
+  .
+  Please share your cities with us using the hashtag #ExNovoCity.
+  .
+  Created by Martin Nerurkar and Konstantinos Dimopoulos.
+  .
+  Playing Ex Novo
+  .
+  You (and up to three friends) take on the role of the guardian spirit of a
+  freshly founded settlement. Its founding, in fact, conjured you into existence,
+  and imbued you with purpose: to witness the settlement grow, shepherd its
+  development, inspire its factions, and remember its stories.
+  .
+  During play you will make sense of the events happening as you roll dice, plan
+  and draw on a collaborative map of your settlement, and influence its changing
+  shape. You will flesh out a living place complete with landmarks, districts,
+  resources, and people, and in the end create your own, unique, fictional town. A
+  town with a true sense of history and place.
+  .
+  Sequence of Play
+  .
+  Play begins with a brief discussion phase, where each player shares their
+  assumptions and expectations. The age and size of the city-to-be are also
+  determined, and with them the expected duration of the game.
+  .
+  Next up is the founding phase. Taking turns, players define such fundamentals
+  features of the settlement as the surrounding terrain or its original founding
+  purpose. Every feature is described by the acting player, who will then have to
+  draw it on the map. Following Ex Novo's initial sequence of turns, players will
+  have an interesting starting situation in their hands.
+  .
+  The following phase, the development phase, is the core of the game. Each turn
+  in this phase provides with an event brought forth  by the roll of three dice.
+  These events need to be interpreted, and sketched by the active player. During
+  the development phase the settlement will grow, change or even shrink; factions
+  will rise and fall, populations will move, old neighborhoods will decline, and
+  mighty edifices will be built. This is where the exciting history of your city
+  will be played out, where its structure will evolve, and where the game map will
+  get both bigger and richer.
+  .
+  The final phase is the topping out phase. These few quick turns are all that's
+  needed to wrap up the development of the city, and tie up any loose ends.
+  Dominant landmarks might even get named as your settlement's finishing touches
+  are applied.
+  .
+  Finally your creation will be ready for you to admire, illustrate, show off or
+  use as a jumping off point for something entirely new: a new RPG campaign, a
+  video game setting, a novel fantasy or a even short story.
+  .
+  Other Sharkbomb Games
+  .
+  Ex Umbra by Sharkbomb Studios, Martin Nerurkar The Mending Circle by Sharkbomb
+  Studios, Martin Nerurkar Goblin Errands by Sharkbomb Studios
+release: 2020-04-30
+players: 1
+assets.boxfront: BoxFront/Ex Novo (USA).jpg
+assets.video: Video/Ex Novo (USA).mp4
+x-url: https://sharkbombs.itch.io/ex-novo
+x-co-op: No
+x-playable: Yes
+
+
 game: Exit, Pursued by a Bear (USA)
 file: Roms/Computer/Itchio Tabletop/E/Exit, Pursued by a Bear (USA)/Exit, Pursued by a Bear (USA).json
 developer: Chris Bissette
@@ -10366,7 +10477,6 @@ description:
 release: 2021-09-20
 players: 1
 assets.boxfront: BoxFront/Forget-Me-Not - Myosotis (USA).jpg
-assets.video: Video/Forget-Me-Not - Myosotis (USA).mp4
 x-url: https://kinasten.itch.io/myosotis
 x-co-op: No
 x-playable: Yes
@@ -17095,7 +17205,6 @@ description:
 release: 2021-12-02
 players: 1
 assets.boxfront: BoxFront/Loot the Plutes (USA).jpg
-assets.video: Video/Loot the Plutes (USA).mp4
 x-url: https://penflower-ink.itch.io/loot-the-plutes
 x-co-op: No
 x-playable: Yes
@@ -19211,7 +19320,6 @@ description:
 release: 2020-06-01
 players: 1
 assets.boxfront: BoxFront/Mother's Love, A (USA).jpg
-assets.video: Video/Mother's Love, A (USA).mp4
 x-url: https://magnificentjake.itch.io/a-mothers-love
 x-co-op: No
 x-playable: Yes
@@ -20695,7 +20803,6 @@ description:
 release: 2020-01-15
 players: 1
 assets.boxfront: BoxFront/One Page Dungeons (USA).jpg
-assets.video: Video/One Page Dungeons (USA).mp4
 x-url: https://fishinthepot.itch.io/onepagedungeons
 x-co-op: No
 x-playable: Yes
@@ -22832,7 +22939,6 @@ description:
 release: 2020-08-07
 players: 1
 assets.boxfront: BoxFront/Prole (USA).jpg
-assets.video: Video/Prole (USA).mp4
 x-url: https://natetreme.itch.io/prole
 x-co-op: No
 x-playable: Yes
@@ -25323,7 +25429,6 @@ description:
 release: 2019-12-17
 players: 1
 assets.boxfront: BoxFront/Savior (USA).jpg
-assets.video: Video/Savior (USA).mp4
 x-url: https://bluestockings.itch.io/savior
 x-co-op: No
 x-playable: Yes
@@ -28658,7 +28763,6 @@ description:
 release: 2019-03-11
 players: 1
 assets.boxfront: BoxFront/Succulent Sorcerers! (USA).jpg
-assets.video: Video/Succulent Sorcerers! (USA).mp4
 x-url: https://diwatamnl.itch.io/succulentsorcerers
 x-co-op: No
 x-playable: Yes
@@ -34430,7 +34534,6 @@ description:
 release: 2021-06-21
 players: 1
 assets.boxfront: BoxFront/World of Wyldrvir - Anniversary Edition (USA).jpg
-assets.video: Video/World of Wyldrvir - Anniversary Edition (USA).mp4
 x-url: https://world-of-wyldrvir.itch.io/world-of-wyldrvir-anniversary-edition
 x-co-op: No
 x-playable: Yes
